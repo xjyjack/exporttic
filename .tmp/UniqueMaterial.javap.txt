@@ -1,0 +1,894 @@
+Compiled from "UniqueMaterial.java"
+public class com.existingeevee.moretcon.materials.UniqueMaterial extends slimeknights.tconstruct.library.materials.Material {
+  public static final java.util.Map<java.lang.String, com.existingeevee.moretcon.other.BiValue<com.existingeevee.moretcon.materials.UniqueMaterial, java.lang.String>> uniqueMaterials;
+
+  private java.lang.String toolResLoc;
+
+  private java.lang.String partResLoc;
+
+  private java.util.function.Supplier<net.minecraft.item.ItemStack> crafterSupplier;
+
+  private java.lang.String craftingDescKey;
+
+  public com.existingeevee.moretcon.materials.UniqueMaterial(java.lang.String, int, slimeknights.tconstruct.library.tools.ToolPart, slimeknights.tconstruct.library.tools.ToolCore, java.util.function.Supplier<net.minecraft.item.ItemStack>, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: aload_3
+       4: aload         4
+       6: invokespecial #37                 // Method "<init>":(Ljava/lang/String;ILslimeknights/tconstruct/library/tools/ToolPart;Lslimeknights/tconstruct/library/tools/ToolCore;)V
+       9: aload_0
+      10: aload         5
+      12: putfield      #39                 // Field crafterSupplier:Ljava/util/function/Supplier;
+      15: aload_0
+      16: aload         6
+      18: putfield      #41                 // Field craftingDescKey:Ljava/lang/String;
+      21: return
+
+  public com.existingeevee.moretcon.materials.UniqueMaterial(java.lang.String, int, java.lang.String, java.lang.String, java.util.function.Supplier<net.minecraft.item.ItemStack>, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: aload_3
+       4: aload         4
+       6: invokespecial #55                 // Method "<init>":(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+       9: aload_0
+      10: aload         5
+      12: putfield      #39                 // Field crafterSupplier:Ljava/util/function/Supplier;
+      15: aload_0
+      16: aload         6
+      18: putfield      #41                 // Field craftingDescKey:Ljava/lang/String;
+      21: return
+
+  public com.existingeevee.moretcon.materials.UniqueMaterial(java.lang.String, int, slimeknights.tconstruct.library.tools.ToolPart, slimeknights.tconstruct.library.tools.ToolCore);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #58                 // Method "<init>":(Ljava/lang/String;I)V
+       6: aload_0
+       7: aload_3
+       8: invokevirtual #64                 // Method slimeknights/tconstruct/library/tools/ToolPart.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      11: invokevirtual #70                 // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      14: putfield      #72                 // Field partResLoc:Ljava/lang/String;
+      17: aload_0
+      18: aload         4
+      20: invokevirtual #75                 // Method slimeknights/tconstruct/library/tools/ToolCore.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      23: invokevirtual #70                 // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      26: putfield      #77                 // Field toolResLoc:Ljava/lang/String;
+      29: getstatic     #79                 // Field uniqueMaterials:Ljava/util/Map;
+      32: aload_0
+      33: getfield      #81                 // Field identifier:Ljava/lang/String;
+      36: new           #83                 // class com/existingeevee/moretcon/other/BiValue
+      39: dup
+      40: aload_0
+      41: aload_3
+      42: invokevirtual #64                 // Method slimeknights/tconstruct/library/tools/ToolPart.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      45: invokevirtual #70                 // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      48: invokespecial #86                 // Method com/existingeevee/moretcon/other/BiValue."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+      51: invokeinterface #92,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      56: pop
+      57: return
+
+  public com.existingeevee.moretcon.materials.UniqueMaterial(java.lang.String, int, java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #58                 // Method "<init>":(Ljava/lang/String;I)V
+       6: aload_0
+       7: new           #66                 // class net/minecraft/util/ResourceLocation
+      10: dup
+      11: aload_3
+      12: invokespecial #95                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+      15: invokevirtual #70                 // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      18: putfield      #72                 // Field partResLoc:Ljava/lang/String;
+      21: aload_0
+      22: new           #66                 // class net/minecraft/util/ResourceLocation
+      25: dup
+      26: aload         4
+      28: invokespecial #95                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+      31: invokevirtual #70                 // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      34: putfield      #77                 // Field toolResLoc:Ljava/lang/String;
+      37: getstatic     #79                 // Field uniqueMaterials:Ljava/util/Map;
+      40: aload_0
+      41: getfield      #81                 // Field identifier:Ljava/lang/String;
+      44: new           #83                 // class com/existingeevee/moretcon/other/BiValue
+      47: dup
+      48: aload_0
+      49: aload_3
+      50: invokespecial #86                 // Method com/existingeevee/moretcon/other/BiValue."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+      53: invokeinterface #92,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      58: pop
+      59: return
+
+  private com.existingeevee.moretcon.materials.UniqueMaterial(java.lang.String, int);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: iconst_0
+       4: invokespecial #98                 // Method slimeknights/tconstruct/library/materials/Material."<init>":(Ljava/lang/String;IZ)V
+       7: aload_0
+       8: invokedynamic #117,  0            // InvokeDynamic #0:get:()Ljava/util/function/Supplier;
+      13: putfield      #39                 // Field crafterSupplier:Ljava/util/function/Supplier;
+      16: aload_0
+      17: ldc           #119                // String crafting_table
+      19: putfield      #41                 // Field craftingDescKey:Ljava/lang/String;
+      22: getstatic     #125                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+      25: aload_0
+      26: invokevirtual #131                // Method net/minecraftforge/fml/common/eventhandler/EventBus.register:(Ljava/lang/Object;)V
+      29: aload_0
+      30: iconst_0
+      31: invokevirtual #135                // Method setCastable:(Z)Lslimeknights/tconstruct/library/materials/Material;
+      34: pop
+      35: aload_0
+      36: iconst_0
+      37: invokevirtual #138                // Method setCraftable:(Z)Lslimeknights/tconstruct/library/materials/Material;
+      40: pop
+      41: return
+
+  public net.minecraft.item.ItemStack getUniqueToolPart();
+    Code:
+       0: aload_0
+       1: getfield      #81                 // Field identifier:Ljava/lang/String;
+       4: invokestatic  #145                // Method slimeknights/tconstruct/library/TinkerRegistry.getMaterial:(Ljava/lang/String;)Lslimeknights/tconstruct/library/materials/Material;
+       7: ifnull        49
+      10: aload_0
+      11: getfield      #81                 // Field identifier:Ljava/lang/String;
+      14: invokestatic  #145                // Method slimeknights/tconstruct/library/TinkerRegistry.getMaterial:(Ljava/lang/String;)Lslimeknights/tconstruct/library/materials/Material;
+      17: invokevirtual #148                // Method slimeknights/tconstruct/library/materials/Material.getIdentifier:()Ljava/lang/String;
+      20: getstatic     #152                // Field slimeknights/tconstruct/library/materials/Material.UNKNOWN:Lslimeknights/tconstruct/library/materials/Material;
+      23: invokevirtual #148                // Method slimeknights/tconstruct/library/materials/Material.getIdentifier:()Ljava/lang/String;
+      26: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      29: ifne          49
+      32: new           #66                 // class net/minecraft/util/ResourceLocation
+      35: dup
+      36: aload_0
+      37: getfield      #77                 // Field toolResLoc:Ljava/lang/String;
+      40: invokespecial #95                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+      43: invokestatic  #162                // Method getToolFromResourceLocation:(Lnet/minecraft/util/ResourceLocation;)Lslimeknights/tconstruct/library/tools/ToolCore;
+      46: ifnonnull     53
+      49: getstatic     #168                // Field net/minecraft/item/ItemStack.field_190927_a:Lnet/minecraft/item/ItemStack;
+      52: areturn
+      53: aload_0
+      54: invokevirtual #172                // Method getPartType:()Lslimeknights/tconstruct/library/tools/ToolPart;
+      57: astore_1
+      58: aload_1
+      59: ifnull        68
+      62: aload_1
+      63: aload_0
+      64: invokevirtual #176                // Method slimeknights/tconstruct/library/tools/ToolPart.getItemstackWithMaterial:(Lslimeknights/tconstruct/library/materials/Material;)Lnet/minecraft/item/ItemStack;
+      67: areturn
+      68: getstatic     #168                // Field net/minecraft/item/ItemStack.field_190927_a:Lnet/minecraft/item/ItemStack;
+      71: areturn
+
+  public slimeknights.tconstruct.library.tools.ToolPart getPartType();
+    Code:
+       0: new           #66                 // class net/minecraft/util/ResourceLocation
+       3: dup
+       4: aload_0
+       5: getfield      #72                 // Field partResLoc:Ljava/lang/String;
+       8: invokespecial #95                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+      11: invokestatic  #180                // Method getToolPartFromResourceLocation:(Lnet/minecraft/util/ResourceLocation;)Lslimeknights/tconstruct/library/tools/ToolPart;
+      14: areturn
+
+  public java.lang.String getLocalizedName();
+    Code:
+       0: invokestatic  #189                // Method java/lang/Thread.currentThread:()Ljava/lang/Thread;
+       3: invokevirtual #193                // Method java/lang/Thread.getStackTrace:()[Ljava/lang/StackTraceElement;
+       6: astore_1
+       7: aload_1
+       8: iconst_3
+       9: aaload
+      10: invokevirtual #198                // Method java/lang/StackTraceElement.getClassName:()Ljava/lang/String;
+      13: ldc           #200                // class slimeknights/tconstruct/library/book/sectiontransformer/AbstractMaterialSectionTransformer
+      15: invokevirtual #205                // Method java/lang/Class.getName:()Ljava/lang/String;
+      18: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      21: ifeq          38
+      24: aload_1
+      25: iconst_3
+      26: aaload
+      27: invokevirtual #208                // Method java/lang/StackTraceElement.getMethodName:()Ljava/lang/String;
+      30: ldc           #210                // String transform
+      32: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      35: ifne          69
+      38: aload_1
+      39: iconst_3
+      40: aaload
+      41: invokevirtual #198                // Method java/lang/StackTraceElement.getClassName:()Ljava/lang/String;
+      44: ldc           #214                // class slimeknights/tconstruct/library/book/content/ContentMaterial
+      46: invokevirtual #205                // Method java/lang/Class.getName:()Ljava/lang/String;
+      49: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      52: ifeq          131
+      55: aload_1
+      56: iconst_3
+      57: aaload
+      58: invokevirtual #208                // Method java/lang/StackTraceElement.getMethodName:()Ljava/lang/String;
+      61: ldc           #216                // String build
+      63: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      66: ifeq          131
+      69: new           #218                // class java/lang/StringBuilder
+      72: dup
+      73: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+      76: ldc           #223                // String material.uniquetoolpart.name
+      78: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+      81: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      84: ldc           #235                // String  (
+      86: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      89: new           #218                // class java/lang/StringBuilder
+      92: dup
+      93: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+      96: ldc           #237                // String uniquetoolpart.
+      98: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     101: aload_0
+     102: invokevirtual #238                // Method getIdentifier:()Ljava/lang/String;
+     105: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     108: ldc           #240                // String .name
+     110: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     113: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     116: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     119: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     122: ldc           #243                // String )
+     124: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     127: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     130: areturn
+     131: aload_1
+     132: iconst_2
+     133: aaload
+     134: invokevirtual #198                // Method java/lang/StackTraceElement.getClassName:()Ljava/lang/String;
+     137: ldc           #245                // class slimeknights/tconstruct/tools/modifiers/ModExtraTrait
+     139: invokevirtual #205                // Method java/lang/Class.getName:()Ljava/lang/String;
+     142: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     145: ifeq          260
+     148: aload_1
+     149: iconst_2
+     150: aaload
+     151: invokevirtual #208                // Method java/lang/StackTraceElement.getMethodName:()Ljava/lang/String;
+     154: ldc           #247                // String getLocalizedDesc
+     156: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     159: ifeq          260
+     162: new           #218                // class java/lang/StringBuilder
+     165: dup
+     166: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     169: ldc           #249                // String text.misc.one_of
+     171: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     174: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     177: new           #218                // class java/lang/StringBuilder
+     180: dup
+     181: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     184: ldc           #237                // String uniquetoolpart.
+     186: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     189: aload_0
+     190: invokevirtual #238                // Method getIdentifier:()Ljava/lang/String;
+     193: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     196: ldc           #240                // String .name
+     198: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     201: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     204: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     207: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     210: ldc           #251                // String
+     212: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     215: new           #218                // class java/lang/StringBuilder
+     218: dup
+     219: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     222: new           #66                 // class net/minecraft/util/ResourceLocation
+     225: dup
+     226: aload_0
+     227: getfield      #72                 // Field partResLoc:Ljava/lang/String;
+     230: invokespecial #95                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     233: invokestatic  #180                // Method getToolPartFromResourceLocation:(Lnet/minecraft/util/ResourceLocation;)Lslimeknights/tconstruct/library/tools/ToolPart;
+     236: invokevirtual #254                // Method slimeknights/tconstruct/library/tools/ToolPart.func_77658_a:()Ljava/lang/String;
+     239: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     242: ldc           #240                // String .name
+     244: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     247: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     250: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     253: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     256: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     259: areturn
+     260: aload_1
+     261: iconst_2
+     262: aaload
+     263: invokevirtual #198                // Method java/lang/StackTraceElement.getClassName:()Ljava/lang/String;
+     266: ldc           #245                // class slimeknights/tconstruct/tools/modifiers/ModExtraTrait
+     268: invokevirtual #205                // Method java/lang/Class.getName:()Ljava/lang/String;
+     271: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     274: ifeq          322
+     277: aload_1
+     278: iconst_2
+     279: aaload
+     280: invokevirtual #208                // Method java/lang/StackTraceElement.getMethodName:()Ljava/lang/String;
+     283: ldc           #255                // String getLocalizedName
+     285: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     288: ifeq          322
+     291: new           #218                // class java/lang/StringBuilder
+     294: dup
+     295: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     298: ldc           #237                // String uniquetoolpart.
+     300: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     303: aload_0
+     304: invokevirtual #238                // Method getIdentifier:()Ljava/lang/String;
+     307: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     310: ldc           #240                // String .name
+     312: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     315: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     318: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     321: areturn
+     322: aload_1
+     323: iconst_2
+     324: aaload
+     325: invokevirtual #198                // Method java/lang/StackTraceElement.getClassName:()Ljava/lang/String;
+     328: ldc_w         #257                // class com/existingeevee/moretcon/traits/modifiers/ModExtraTrait2
+     331: invokevirtual #205                // Method java/lang/Class.getName:()Ljava/lang/String;
+     334: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     337: ifeq          452
+     340: aload_1
+     341: iconst_2
+     342: aaload
+     343: invokevirtual #208                // Method java/lang/StackTraceElement.getMethodName:()Ljava/lang/String;
+     346: ldc           #247                // String getLocalizedDesc
+     348: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     351: ifeq          452
+     354: new           #218                // class java/lang/StringBuilder
+     357: dup
+     358: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     361: ldc           #249                // String text.misc.one_of
+     363: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     366: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     369: new           #218                // class java/lang/StringBuilder
+     372: dup
+     373: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     376: ldc           #237                // String uniquetoolpart.
+     378: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     381: aload_0
+     382: invokevirtual #238                // Method getIdentifier:()Ljava/lang/String;
+     385: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     388: ldc           #240                // String .name
+     390: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     393: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     396: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     399: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     402: ldc           #251                // String
+     404: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     407: new           #218                // class java/lang/StringBuilder
+     410: dup
+     411: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     414: new           #66                 // class net/minecraft/util/ResourceLocation
+     417: dup
+     418: aload_0
+     419: getfield      #72                 // Field partResLoc:Ljava/lang/String;
+     422: invokespecial #95                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     425: invokestatic  #180                // Method getToolPartFromResourceLocation:(Lnet/minecraft/util/ResourceLocation;)Lslimeknights/tconstruct/library/tools/ToolPart;
+     428: invokevirtual #254                // Method slimeknights/tconstruct/library/tools/ToolPart.func_77658_a:()Ljava/lang/String;
+     431: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     434: ldc           #240                // String .name
+     436: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     439: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     442: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     445: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     448: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     451: areturn
+     452: aload_1
+     453: iconst_2
+     454: aaload
+     455: invokevirtual #198                // Method java/lang/StackTraceElement.getClassName:()Ljava/lang/String;
+     458: ldc_w         #257                // class com/existingeevee/moretcon/traits/modifiers/ModExtraTrait2
+     461: invokevirtual #205                // Method java/lang/Class.getName:()Ljava/lang/String;
+     464: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     467: ifeq          515
+     470: aload_1
+     471: iconst_2
+     472: aaload
+     473: invokevirtual #208                // Method java/lang/StackTraceElement.getMethodName:()Ljava/lang/String;
+     476: ldc           #255                // String getLocalizedName
+     478: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     481: ifeq          515
+     484: new           #218                // class java/lang/StringBuilder
+     487: dup
+     488: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     491: ldc           #237                // String uniquetoolpart.
+     493: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     496: aload_0
+     497: invokevirtual #238                // Method getIdentifier:()Ljava/lang/String;
+     500: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     503: ldc           #240                // String .name
+     505: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     508: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     511: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     514: areturn
+     515: aload_1
+     516: iconst_3
+     517: aaload
+     518: invokevirtual #198                // Method java/lang/StackTraceElement.getClassName:()Ljava/lang/String;
+     521: ldc           #60                 // class slimeknights/tconstruct/library/tools/ToolPart
+     523: invokevirtual #205                // Method java/lang/Class.getName:()Ljava/lang/String;
+     526: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     529: ifeq          624
+     532: aload_1
+     533: iconst_3
+     534: aaload
+     535: invokevirtual #208                // Method java/lang/StackTraceElement.getMethodName:()Ljava/lang/String;
+     538: ldc_w         #259                // String getItemStackDisplayName
+     541: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     544: ifne          562
+     547: aload_1
+     548: iconst_3
+     549: aaload
+     550: invokevirtual #208                // Method java/lang/StackTraceElement.getMethodName:()Ljava/lang/String;
+     553: ldc_w         #261                // String func_77653_i
+     556: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     559: ifeq          624
+     562: new           #218                // class java/lang/StringBuilder
+     565: dup
+     566: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     569: ldc           #223                // String material.uniquetoolpart.name
+     571: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     574: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     577: ldc           #235                // String  (
+     579: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     582: new           #218                // class java/lang/StringBuilder
+     585: dup
+     586: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     589: ldc           #237                // String uniquetoolpart.
+     591: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     594: aload_0
+     595: invokevirtual #238                // Method getIdentifier:()Ljava/lang/String;
+     598: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     601: ldc           #240                // String .name
+     603: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     606: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     609: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     612: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     615: ldc           #243                // String )
+     617: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     620: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     623: areturn
+     624: aload_1
+     625: iconst_3
+     626: aaload
+     627: invokevirtual #198                // Method java/lang/StackTraceElement.getClassName:()Ljava/lang/String;
+     630: ldc_w         #263                // class slimeknights/tconstruct/library/book/sectiontransformer/BowMaterialSectionTransformer
+     633: invokevirtual #205                // Method java/lang/Class.getName:()Ljava/lang/String;
+     636: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     639: ifeq          719
+     642: aload_1
+     643: iconst_3
+     644: aaload
+     645: invokevirtual #208                // Method java/lang/StackTraceElement.getMethodName:()Ljava/lang/String;
+     648: ldc_w         #265                // String generateContent
+     651: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     654: ifeq          719
+     657: new           #218                // class java/lang/StringBuilder
+     660: dup
+     661: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     664: ldc           #223                // String material.uniquetoolpart.name
+     666: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     669: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     672: ldc           #235                // String  (
+     674: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     677: new           #218                // class java/lang/StringBuilder
+     680: dup
+     681: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     684: ldc           #237                // String uniquetoolpart.
+     686: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     689: aload_0
+     690: invokevirtual #238                // Method getIdentifier:()Ljava/lang/String;
+     693: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     696: ldc           #240                // String .name
+     698: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     701: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     704: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     707: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     710: ldc           #243                // String )
+     712: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     715: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     718: areturn
+     719: aload_1
+     720: iconst_3
+     721: aaload
+     722: invokevirtual #198                // Method java/lang/StackTraceElement.getClassName:()Ljava/lang/String;
+     725: ldc_w         #267                // class slimeknights/tconstruct/library/book/content/ContentSingleStatMultMaterial
+     728: invokevirtual #205                // Method java/lang/Class.getName:()Ljava/lang/String;
+     731: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     734: ifeq          813
+     737: aload_1
+     738: iconst_3
+     739: aaload
+     740: invokevirtual #208                // Method java/lang/StackTraceElement.getMethodName:()Ljava/lang/String;
+     743: ldc           #216                // String build
+     745: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     748: ifeq          813
+     751: new           #218                // class java/lang/StringBuilder
+     754: dup
+     755: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     758: ldc           #223                // String material.uniquetoolpart.name
+     760: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     763: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     766: ldc           #235                // String  (
+     768: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     771: new           #218                // class java/lang/StringBuilder
+     774: dup
+     775: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     778: ldc           #237                // String uniquetoolpart.
+     780: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     783: aload_0
+     784: invokevirtual #238                // Method getIdentifier:()Ljava/lang/String;
+     787: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     790: ldc           #240                // String .name
+     792: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     795: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     798: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     801: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     804: ldc           #243                // String )
+     806: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     809: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     812: areturn
+     813: goto          817
+     816: astore_1
+     817: ldc           #223                // String material.uniquetoolpart.name
+     819: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     822: areturn
+    Exception table:
+       from    to  target type
+           0   130   816   Class java/lang/ArrayIndexOutOfBoundsException
+         131   259   816   Class java/lang/ArrayIndexOutOfBoundsException
+         260   321   816   Class java/lang/ArrayIndexOutOfBoundsException
+         322   451   816   Class java/lang/ArrayIndexOutOfBoundsException
+         452   514   816   Class java/lang/ArrayIndexOutOfBoundsException
+         515   623   816   Class java/lang/ArrayIndexOutOfBoundsException
+         624   718   816   Class java/lang/ArrayIndexOutOfBoundsException
+         719   812   816   Class java/lang/ArrayIndexOutOfBoundsException
+
+  public static slimeknights.tconstruct.library.tools.ToolPart getToolPart(java.lang.String);
+    Code:
+       0: new           #66                 // class net/minecraft/util/ResourceLocation
+       3: dup
+       4: aload_0
+       5: invokespecial #95                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+       8: invokestatic  #180                // Method getToolPartFromResourceLocation:(Lnet/minecraft/util/ResourceLocation;)Lslimeknights/tconstruct/library/tools/ToolPart;
+      11: areturn
+
+  public static slimeknights.tconstruct.library.tools.ToolPart getToolPartFromResourceLocation(net.minecraft.util.ResourceLocation);
+    Code:
+       0: invokestatic  #275                // Method slimeknights/tconstruct/library/TinkerRegistry.getToolParts:()Ljava/util/Set;
+       3: invokeinterface #281,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+       8: astore_1
+       9: aload_1
+      10: invokeinterface #287,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      15: ifeq          57
+      18: aload_1
+      19: invokeinterface #290,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      24: checkcast     #292                // class slimeknights/tconstruct/library/tools/IToolPart
+      27: astore_2
+      28: aload_2
+      29: instanceof    #60                 // class slimeknights/tconstruct/library/tools/ToolPart
+      32: ifeq          54
+      35: aload_2
+      36: checkcast     #60                 // class slimeknights/tconstruct/library/tools/ToolPart
+      39: invokevirtual #64                 // Method slimeknights/tconstruct/library/tools/ToolPart.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      42: aload_0
+      43: invokevirtual #293                // Method net/minecraft/util/ResourceLocation.equals:(Ljava/lang/Object;)Z
+      46: ifeq          54
+      49: aload_2
+      50: checkcast     #60                 // class slimeknights/tconstruct/library/tools/ToolPart
+      53: areturn
+      54: goto          9
+      57: aconst_null
+      58: areturn
+
+  public static slimeknights.tconstruct.library.tools.ToolCore getToolFromResourceLocation(net.minecraft.util.ResourceLocation);
+    Code:
+       0: invokestatic  #298                // Method slimeknights/tconstruct/library/TinkerRegistry.getTools:()Ljava/util/Set;
+       3: invokeinterface #281,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+       8: astore_1
+       9: aload_1
+      10: invokeinterface #287,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      15: ifeq          44
+      18: aload_1
+      19: invokeinterface #290,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      24: checkcast     #74                 // class slimeknights/tconstruct/library/tools/ToolCore
+      27: astore_2
+      28: aload_2
+      29: invokevirtual #75                 // Method slimeknights/tconstruct/library/tools/ToolCore.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      32: aload_0
+      33: invokevirtual #293                // Method net/minecraft/util/ResourceLocation.equals:(Ljava/lang/Object;)Z
+      36: ifeq          41
+      39: aload_2
+      40: areturn
+      41: goto          9
+      44: aconst_null
+      45: areturn
+
+  public static void onPostInit();
+    Code:
+       0: getstatic     #79                 // Field uniqueMaterials:Ljava/util/Map;
+       3: invokeinterface #303,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+       8: invokeinterface #306,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      13: astore_0
+      14: aload_0
+      15: invokeinterface #287,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      20: ifeq          95
+      23: aload_0
+      24: invokeinterface #290,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      29: checkcast     #83                 // class com/existingeevee/moretcon/other/BiValue
+      32: astore_1
+      33: aload_1
+      34: invokevirtual #309                // Method com/existingeevee/moretcon/other/BiValue.getA:()Ljava/lang/Object;
+      37: instanceof    #2                  // class com/existingeevee/moretcon/materials/UniqueMaterial
+      40: ifeq          92
+      43: aload_1
+      44: invokevirtual #309                // Method com/existingeevee/moretcon/other/BiValue.getA:()Ljava/lang/Object;
+      47: checkcast     #2                  // class com/existingeevee/moretcon/materials/UniqueMaterial
+      50: invokevirtual #238                // Method getIdentifier:()Ljava/lang/String;
+      53: invokestatic  #145                // Method slimeknights/tconstruct/library/TinkerRegistry.getMaterial:(Ljava/lang/String;)Lslimeknights/tconstruct/library/materials/Material;
+      56: invokevirtual #148                // Method slimeknights/tconstruct/library/materials/Material.getIdentifier:()Ljava/lang/String;
+      59: getstatic     #152                // Field slimeknights/tconstruct/library/materials/Material.UNKNOWN:Lslimeknights/tconstruct/library/materials/Material;
+      62: invokevirtual #148                // Method slimeknights/tconstruct/library/materials/Material.getIdentifier:()Ljava/lang/String;
+      65: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      68: ifne          92
+      71: aload_1
+      72: invokevirtual #309                // Method com/existingeevee/moretcon/other/BiValue.getA:()Ljava/lang/Object;
+      75: checkcast     #2                  // class com/existingeevee/moretcon/materials/UniqueMaterial
+      78: invokevirtual #311                // Method getUniqueToolPart:()Lnet/minecraft/item/ItemStack;
+      81: aload_1
+      82: invokevirtual #309                // Method com/existingeevee/moretcon/other/BiValue.getA:()Ljava/lang/Object;
+      85: checkcast     #4                  // class slimeknights/tconstruct/library/materials/Material
+      88: invokestatic  #317                // Method com/existingeevee/moretcon/other/utils/MaterialUtils.forceSetRepItem:(Lnet/minecraft/item/ItemStack;Lslimeknights/tconstruct/library/materials/Material;)Lslimeknights/tconstruct/library/materials/Material;
+      91: pop
+      92: goto          14
+      95: return
+
+  public final boolean isCraftable();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public final boolean isCastable();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public net.minecraft.item.ItemStack getCrafter();
+    Code:
+       0: aload_0
+       1: getfield      #39                 // Field crafterSupplier:Ljava/util/function/Supplier;
+       4: invokeinterface #327,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+       9: checkcast     #164                // class net/minecraft/item/ItemStack
+      12: areturn
+
+  public java.lang.String getCrafterString();
+    Code:
+       0: aload_0
+       1: getfield      #41                 // Field craftingDescKey:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String getToolResLoc();
+    Code:
+       0: aload_0
+       1: getfield      #77                 // Field toolResLoc:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String getPartResLoc();
+    Code:
+       0: aload_0
+       1: getfield      #72                 // Field partResLoc:Ljava/lang/String;
+       4: areturn
+
+  public void handleUniqueToolParts(slimeknights.tconstruct.library.events.TinkerCraftingEvent$ToolCraftingEvent);
+    Code:
+       0: aload_1
+       1: invokevirtual #339                // Method slimeknights/tconstruct/library/events/TinkerCraftingEvent$ToolCraftingEvent.getToolParts:()Lnet/minecraft/util/NonNullList;
+       4: invokevirtual #342                // Method net/minecraft/util/NonNullList.iterator:()Ljava/util/Iterator;
+       7: astore_2
+       8: aload_2
+       9: invokeinterface #287,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      14: ifeq          71
+      17: aload_2
+      18: invokeinterface #290,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      23: checkcast     #164                // class net/minecraft/item/ItemStack
+      26: astore_3
+      27: aload_3
+      28: invokestatic  #348                // Method slimeknights/tconstruct/library/utils/TinkerUtil.getMaterialFromStack:(Lnet/minecraft/item/ItemStack;)Lslimeknights/tconstruct/library/materials/Material;
+      31: aload_0
+      32: if_acmpne     68
+      35: aload_1
+      36: invokevirtual #351                // Method slimeknights/tconstruct/library/events/TinkerCraftingEvent$ToolCraftingEvent.getItemStack:()Lnet/minecraft/item/ItemStack;
+      39: invokevirtual #355                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      42: invokevirtual #358                // Method net/minecraft/item/Item.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      45: invokevirtual #70                 // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      48: aload_0
+      49: invokevirtual #360                // Method getToolResLoc:()Ljava/lang/String;
+      52: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      55: ifne          68
+      58: aload_1
+      59: ldc_w         #362                // String text.err.unique.not_correct_tool
+      62: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+      65: invokevirtual #365                // Method slimeknights/tconstruct/library/events/TinkerCraftingEvent$ToolCraftingEvent.setCanceled:(Ljava/lang/String;)V
+      68: goto          8
+      71: return
+
+  public void handleUniqueToolParts(slimeknights.tconstruct.library.events.TinkerCraftingEvent$ToolPartReplaceEvent);
+    Code:
+       0: aload_1
+       1: invokevirtual #369                // Method slimeknights/tconstruct/library/events/TinkerCraftingEvent$ToolPartReplaceEvent.getToolParts:()Lnet/minecraft/util/NonNullList;
+       4: invokevirtual #342                // Method net/minecraft/util/NonNullList.iterator:()Ljava/util/Iterator;
+       7: astore_2
+       8: aload_2
+       9: invokeinterface #287,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      14: ifeq          71
+      17: aload_2
+      18: invokeinterface #290,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      23: checkcast     #164                // class net/minecraft/item/ItemStack
+      26: astore_3
+      27: aload_3
+      28: invokestatic  #348                // Method slimeknights/tconstruct/library/utils/TinkerUtil.getMaterialFromStack:(Lnet/minecraft/item/ItemStack;)Lslimeknights/tconstruct/library/materials/Material;
+      31: aload_0
+      32: if_acmpne     68
+      35: aload_1
+      36: invokevirtual #370                // Method slimeknights/tconstruct/library/events/TinkerCraftingEvent$ToolPartReplaceEvent.getItemStack:()Lnet/minecraft/item/ItemStack;
+      39: invokevirtual #355                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      42: invokevirtual #358                // Method net/minecraft/item/Item.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      45: invokevirtual #70                 // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      48: aload_0
+      49: invokevirtual #360                // Method getToolResLoc:()Ljava/lang/String;
+      52: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      55: ifne          68
+      58: aload_1
+      59: ldc_w         #362                // String text.err.unique.not_correct_tool
+      62: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+      65: invokevirtual #371                // Method slimeknights/tconstruct/library/events/TinkerCraftingEvent$ToolPartReplaceEvent.setCanceled:(Ljava/lang/String;)V
+      68: goto          8
+      71: return
+
+  public void handleToolModifyEvent(slimeknights.tconstruct.library.events.TinkerCraftingEvent$ToolModifyEvent);
+    Code:
+       0: aload_1
+       1: invokevirtual #377                // Method slimeknights/tconstruct/library/events/TinkerCraftingEvent$ToolModifyEvent.getToolBeforeModification:()Lnet/minecraft/item/ItemStack;
+       4: invokestatic  #383                // Method com/existingeevee/moretcon/other/utils/MiscUtils.getUniqueEmbossments:(Lnet/minecraft/item/ItemStack;)Ljava/util/List;
+       7: astore_2
+       8: aload_1
+       9: invokevirtual #384                // Method slimeknights/tconstruct/library/events/TinkerCraftingEvent$ToolModifyEvent.getItemStack:()Lnet/minecraft/item/ItemStack;
+      12: invokestatic  #383                // Method com/existingeevee/moretcon/other/utils/MiscUtils.getUniqueEmbossments:(Lnet/minecraft/item/ItemStack;)Ljava/util/List;
+      15: astore_3
+      16: aload_2
+      17: aload_0
+      18: invokeinterface #389,  2          // InterfaceMethod java/util/List.contains:(Ljava/lang/Object;)Z
+      23: ifne          79
+      26: aload_3
+      27: aload_0
+      28: invokeinterface #389,  2          // InterfaceMethod java/util/List.contains:(Ljava/lang/Object;)Z
+      33: ifeq          79
+      36: new           #66                 // class net/minecraft/util/ResourceLocation
+      39: dup
+      40: aload_0
+      41: invokevirtual #360                // Method getToolResLoc:()Ljava/lang/String;
+      44: invokespecial #95                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+      47: invokestatic  #162                // Method getToolFromResourceLocation:(Lnet/minecraft/util/ResourceLocation;)Lslimeknights/tconstruct/library/tools/ToolCore;
+      50: invokevirtual #75                 // Method slimeknights/tconstruct/library/tools/ToolCore.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      53: aload_1
+      54: invokevirtual #384                // Method slimeknights/tconstruct/library/events/TinkerCraftingEvent$ToolModifyEvent.getItemStack:()Lnet/minecraft/item/ItemStack;
+      57: invokevirtual #355                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      60: invokevirtual #358                // Method net/minecraft/item/Item.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      63: invokevirtual #293                // Method net/minecraft/util/ResourceLocation.equals:(Ljava/lang/Object;)Z
+      66: ifne          79
+      69: aload_1
+      70: ldc_w         #362                // String text.err.unique.not_correct_tool
+      73: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+      76: invokevirtual #390                // Method slimeknights/tconstruct/library/events/TinkerCraftingEvent$ToolModifyEvent.setCanceled:(Ljava/lang/String;)V
+      79: return
+
+  public void handleToolTips(net.minecraftforge.event.entity.player.ItemTooltipEvent);
+    Code:
+       0: aload_1
+       1: invokevirtual #407                // Method net/minecraftforge/event/entity/player/ItemTooltipEvent.getItemStack:()Lnet/minecraft/item/ItemStack;
+       4: invokevirtual #355                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+       7: instanceof    #60                 // class slimeknights/tconstruct/library/tools/ToolPart
+      10: ifeq          225
+      13: aload_1
+      14: invokevirtual #407                // Method net/minecraftforge/event/entity/player/ItemTooltipEvent.getItemStack:()Lnet/minecraft/item/ItemStack;
+      17: invokestatic  #348                // Method slimeknights/tconstruct/library/utils/TinkerUtil.getMaterialFromStack:(Lnet/minecraft/item/ItemStack;)Lslimeknights/tconstruct/library/materials/Material;
+      20: aload_0
+      21: if_acmpne     225
+      24: new           #66                 // class net/minecraft/util/ResourceLocation
+      27: dup
+      28: aload_0
+      29: invokevirtual #360                // Method getToolResLoc:()Ljava/lang/String;
+      32: invokespecial #95                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+      35: invokestatic  #162                // Method getToolFromResourceLocation:(Lnet/minecraft/util/ResourceLocation;)Lslimeknights/tconstruct/library/tools/ToolCore;
+      38: ifnull        225
+      41: iconst_1
+      42: istore_2
+      43: aload_1
+      44: invokevirtual #411                // Method net/minecraftforge/event/entity/player/ItemTooltipEvent.getToolTip:()Ljava/util/List;
+      47: iload_2
+      48: iinc          2, 1
+      51: ldc_w         #413                // String
+      54: invokeinterface #417,  3          // InterfaceMethod java/util/List.add:(ILjava/lang/Object;)V
+      59: aload_0
+      60: invokevirtual #419                // Method getPartResLoc:()Ljava/lang/String;
+      63: aload_1
+      64: invokevirtual #407                // Method net/minecraftforge/event/entity/player/ItemTooltipEvent.getItemStack:()Lnet/minecraft/item/ItemStack;
+      67: invokevirtual #355                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      70: invokevirtual #358                // Method net/minecraft/item/Item.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      73: invokevirtual #70                 // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      76: invokevirtual #158                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      79: ifne          148
+      82: aload_1
+      83: invokevirtual #411                // Method net/minecraftforge/event/entity/player/ItemTooltipEvent.getToolTip:()Ljava/util/List;
+      86: iload_2
+      87: iinc          2, 1
+      90: new           #218                // class java/lang/StringBuilder
+      93: dup
+      94: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+      97: ldc_w         #413                // String
+     100: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     103: getstatic     #425                // Field com/mojang/realmsclient/gui/ChatFormatting.RED:Lcom/mojang/realmsclient/gui/ChatFormatting;
+     106: invokevirtual #428                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     109: getstatic     #431                // Field com/mojang/realmsclient/gui/ChatFormatting.BOLD:Lcom/mojang/realmsclient/gui/ChatFormatting;
+     112: invokevirtual #428                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     115: ldc_w         #433                // String text.err.unique.unobtainable
+     118: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     121: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     124: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     127: invokeinterface #417,  3          // InterfaceMethod java/util/List.add:(ILjava/lang/Object;)V
+     132: aload_1
+     133: invokevirtual #411                // Method net/minecraftforge/event/entity/player/ItemTooltipEvent.getToolTip:()Ljava/util/List;
+     136: iload_2
+     137: iinc          2, 1
+     140: ldc_w         #413                // String
+     143: invokeinterface #417,  3          // InterfaceMethod java/util/List.add:(ILjava/lang/Object;)V
+     148: aload_1
+     149: invokevirtual #411                // Method net/minecraftforge/event/entity/player/ItemTooltipEvent.getToolTip:()Ljava/util/List;
+     152: iload_2
+     153: iinc          2, 1
+     156: new           #218                // class java/lang/StringBuilder
+     159: dup
+     160: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     163: getstatic     #436                // Field com/mojang/realmsclient/gui/ChatFormatting.GRAY:Lcom/mojang/realmsclient/gui/ChatFormatting;
+     166: invokevirtual #428                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     169: ldc_w         #438                // String text.err.unique.only_make
+     172: invokestatic  #229                // Method net/minecraft/util/text/translation/I18n.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+     175: ldc_w         #440                // String __s__
+     178: new           #66                 // class net/minecraft/util/ResourceLocation
+     181: dup
+     182: aload_0
+     183: invokevirtual #360                // Method getToolResLoc:()Ljava/lang/String;
+     186: invokespecial #95                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     189: invokestatic  #162                // Method getToolFromResourceLocation:(Lnet/minecraft/util/ResourceLocation;)Lslimeknights/tconstruct/library/tools/ToolCore;
+     192: invokevirtual #442                // Method slimeknights/tconstruct/library/tools/ToolCore.getLocalizedName:()Ljava/lang/String;
+     195: invokevirtual #446                // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     198: invokevirtual #233                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     201: invokevirtual #241                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     204: invokeinterface #417,  3          // InterfaceMethod java/util/List.add:(ILjava/lang/Object;)V
+     209: aload_1
+     210: invokevirtual #411                // Method net/minecraftforge/event/entity/player/ItemTooltipEvent.getToolTip:()Ljava/util/List;
+     213: iload_2
+     214: iinc          2, 1
+     217: ldc_w         #413                // String
+     220: invokeinterface #417,  3          // InterfaceMethod java/util/List.add:(ILjava/lang/Object;)V
+     225: goto          229
+     228: astore_2
+     229: return
+    Exception table:
+       from    to  target type
+           0   225   228   Class java/lang/NullPointerException
+
+  private static net.minecraft.item.ItemStack lambda$new$0();
+    Code:
+       0: new           #164                // class net/minecraft/item/ItemStack
+       3: dup
+       4: getstatic     #454                // Field net/minecraft/init/Blocks.field_150462_ai:Lnet/minecraft/block/Block;
+       7: invokespecial #457                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/block/Block;)V
+      10: areturn
+
+  static {};
+    Code:
+       0: new           #460                // class java/util/HashMap
+       3: dup
+       4: invokespecial #461                // Method java/util/HashMap."<init>":()V
+       7: putstatic     #79                 // Field uniqueMaterials:Ljava/util/Map;
+      10: return
+}

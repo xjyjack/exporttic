@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "exporttic",
+    "name": "Tinkers Material Exporter",
+    "description": "Exports all Tinkers' Construct materials: id, localized name, all stat values and all traits (name + desc).",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "authorList": ["exporttic"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": ["tconstruct", "mantle"]
+  }
+]

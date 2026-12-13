@@ -1,0 +1,325 @@
+Compiled from "ModelRegisterUtil.java"
+public final class slimeknights.tconstruct.common.ModelRegisterUtil {
+  public static final java.lang.String VARIANT_INVENTORY;
+
+  public static void registerItemModel(net.minecraft.item.ItemStack, net.minecraft.util.ResourceLocation);
+    Code:
+       0: aload_0
+       1: invokevirtual #23                 // Method net/minecraft/item/ItemStack.func_190926_b:()Z
+       4: ifne          47
+       7: aload_1
+       8: ifnull        47
+      11: aload_0
+      12: invokevirtual #27                 // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      15: iconst_1
+      16: anewarray     #29                 // class net/minecraft/util/ResourceLocation
+      19: dup
+      20: iconst_0
+      21: aload_1
+      22: aastore
+      23: invokestatic  #35                 // Method net/minecraftforge/client/model/ModelLoader.registerItemVariants:(Lnet/minecraft/item/Item;[Lnet/minecraft/util/ResourceLocation;)V
+      26: aload_0
+      27: invokevirtual #27                 // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      30: aload_0
+      31: invokevirtual #39                 // Method net/minecraft/item/ItemStack.func_77960_j:()I
+      34: new           #41                 // class net/minecraft/client/renderer/block/model/ModelResourceLocation
+      37: dup
+      38: aload_1
+      39: ldc           #15                 // String inventory
+      41: invokespecial #45                 // Method net/minecraft/client/renderer/block/model/ModelResourceLocation."<init>":(Lnet/minecraft/util/ResourceLocation;Ljava/lang/String;)V
+      44: invokestatic  #49                 // Method net/minecraftforge/client/model/ModelLoader.setCustomModelResourceLocation:(Lnet/minecraft/item/Item;ILnet/minecraft/client/renderer/block/model/ModelResourceLocation;)V
+      47: return
+
+  public static net.minecraft.util.ResourceLocation registerItemModel(net.minecraft.item.Item);
+    Code:
+       0: aconst_null
+       1: astore_1
+       2: aload_0
+       3: ifnull        11
+       6: aload_0
+       7: invokevirtual #60                 // Method net/minecraft/item/Item.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      10: astore_1
+      11: aload_1
+      12: ifnull        21
+      15: aload_0
+      16: aload_1
+      17: invokestatic  #64                 // Method registerIt:(Lnet/minecraft/item/Item;Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/util/ResourceLocation;
+      20: astore_1
+      21: aload_1
+      22: areturn
+
+  public static net.minecraft.util.ResourceLocation registerItemModel(net.minecraft.block.Block);
+    Code:
+       0: aload_0
+       1: invokestatic  #72                 // Method net/minecraft/item/Item.func_150898_a:(Lnet/minecraft/block/Block;)Lnet/minecraft/item/Item;
+       4: invokestatic  #74                 // Method registerItemModel:(Lnet/minecraft/item/Item;)Lnet/minecraft/util/ResourceLocation;
+       7: areturn
+
+  public static void registerItemBlockMeta(net.minecraft.block.Block);
+    Code:
+       0: aload_0
+       1: ifnull        56
+       4: aload_0
+       5: invokestatic  #72                 // Method net/minecraft/item/Item.func_150898_a:(Lnet/minecraft/block/Block;)Lnet/minecraft/item/Item;
+       8: astore_1
+       9: aload_1
+      10: instanceof    #80                 // class slimeknights/mantle/item/ItemBlockMeta
+      13: ifeq          26
+      16: aload_1
+      17: checkcast     #80                 // class slimeknights/mantle/item/ItemBlockMeta
+      20: invokevirtual #84                 // Method slimeknights/mantle/item/ItemBlockMeta.registerItemModels:()V
+      23: goto          56
+      26: getstatic     #90                 // Field slimeknights/tconstruct/TConstruct.log:Lorg/apache/logging/log4j/Logger;
+      29: new           #92                 // class java/lang/StringBuilder
+      32: dup
+      33: invokespecial #94                 // Method java/lang/StringBuilder."<init>":()V
+      36: ldc           #96                 // String Trying to register an ItemBlockMeta model for a non itemblockmeta block:
+      38: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      41: aload_0
+      42: invokevirtual #103                // Method net/minecraft/block/Block.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      45: invokevirtual #106                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+      48: invokevirtual #110                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      51: invokeinterface #116,  2          // InterfaceMethod org/apache/logging/log4j/Logger.error:(Ljava/lang/String;)V
+      56: return
+
+  public static void registerItemModel(net.minecraft.item.Item, int);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: ldc           #15                 // String inventory
+       4: invokestatic  #120                // Method registerItemModel:(Lnet/minecraft/item/Item;ILjava/lang/String;)V
+       7: return
+
+  public static void registerItemModel(net.minecraft.item.Item, int, java.lang.String);
+    Code:
+       0: aload_0
+       1: ifnull        14
+       4: aload_0
+       5: iload_1
+       6: aload_0
+       7: invokevirtual #60                 // Method net/minecraft/item/Item.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      10: aload_2
+      11: invokestatic  #125                // Method registerItemModel:(Lnet/minecraft/item/Item;ILnet/minecraft/util/ResourceLocation;Ljava/lang/String;)V
+      14: return
+
+  public static void registerItemModel(net.minecraft.item.Item, int, net.minecraft.util.ResourceLocation, java.lang.String);
+    Code:
+       0: aload_0
+       1: ifnull        28
+       4: aload_3
+       5: invokestatic  #132                // Method net/minecraft/util/StringUtils.func_151246_b:(Ljava/lang/String;)Z
+       8: ifne          28
+      11: aload_0
+      12: iload_1
+      13: new           #41                 // class net/minecraft/client/renderer/block/model/ModelResourceLocation
+      16: dup
+      17: aload_0
+      18: invokevirtual #60                 // Method net/minecraft/item/Item.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      21: aload_3
+      22: invokespecial #45                 // Method net/minecraft/client/renderer/block/model/ModelResourceLocation."<init>":(Lnet/minecraft/util/ResourceLocation;Ljava/lang/String;)V
+      25: invokestatic  #49                 // Method net/minecraftforge/client/model/ModelLoader.setCustomModelResourceLocation:(Lnet/minecraft/item/Item;ILnet/minecraft/client/renderer/block/model/ModelResourceLocation;)V
+      28: return
+
+  public static net.minecraft.util.ResourceLocation registerToolModel(slimeknights.tconstruct.library.tools.ToolCore);
+    Code:
+       0: aload_0
+       1: ifnull        11
+       4: aload_0
+       5: invokevirtual #138                // Method slimeknights/tconstruct/library/tools/ToolCore.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+       8: ifnonnull     13
+      11: aconst_null
+      12: areturn
+      13: aload_0
+      14: invokevirtual #138                // Method slimeknights/tconstruct/library/tools/ToolCore.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      17: astore_1
+      18: new           #92                 // class java/lang/StringBuilder
+      21: dup
+      22: invokespecial #94                 // Method java/lang/StringBuilder."<init>":()V
+      25: ldc           #140                // String tools/
+      27: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      30: aload_1
+      31: invokevirtual #143                // Method net/minecraft/util/ResourceLocation.func_110623_a:()Ljava/lang/String;
+      34: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      37: getstatic     #148                // Field slimeknights/tconstruct/library/client/model/ToolModelLoader.EXTENSION:Ljava/lang/String;
+      40: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      43: invokevirtual #110                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      46: astore_2
+      47: new           #29                 // class net/minecraft/util/ResourceLocation
+      50: dup
+      51: aload_1
+      52: invokevirtual #151                // Method net/minecraft/util/ResourceLocation.func_110624_b:()Ljava/lang/String;
+      55: aload_2
+      56: invokespecial #154                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      59: astore_3
+      60: aload_3
+      61: aload_0
+      62: invokestatic  #158                // Method slimeknights/tconstruct/library/client/model/ToolModelLoader.addPartMapping:(Lnet/minecraft/util/ResourceLocation;Lslimeknights/tconstruct/library/tools/ToolCore;)V
+      65: aload_0
+      66: aload_3
+      67: invokestatic  #160                // Method registerToolModel:(Lnet/minecraft/item/Item;Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/util/ResourceLocation;
+      70: areturn
+
+  public static net.minecraft.util.ResourceLocation registerToolModel(net.minecraft.item.Item, net.minecraft.util.ResourceLocation);
+    Code:
+       0: aload_1
+       1: invokevirtual #143                // Method net/minecraft/util/ResourceLocation.func_110623_a:()Ljava/lang/String;
+       4: getstatic     #148                // Field slimeknights/tconstruct/library/client/model/ToolModelLoader.EXTENSION:Ljava/lang/String;
+       7: invokevirtual #168                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+      10: ifne          59
+      13: getstatic     #90                 // Field slimeknights/tconstruct/TConstruct.log:Lorg/apache/logging/log4j/Logger;
+      16: new           #92                 // class java/lang/StringBuilder
+      19: dup
+      20: invokespecial #94                 // Method java/lang/StringBuilder."<init>":()V
+      23: ldc           #170                // String The material-model
+      25: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      28: aload_1
+      29: invokevirtual #171                // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      32: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      35: ldc           #173                // String  does not end with '
+      37: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      40: getstatic     #148                // Field slimeknights/tconstruct/library/client/model/ToolModelLoader.EXTENSION:Ljava/lang/String;
+      43: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      46: ldc           #175                // String ' and will therefore not be loaded by the custom model loader!
+      48: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      51: invokevirtual #110                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      54: invokeinterface #116,  2          // InterfaceMethod org/apache/logging/log4j/Logger.error:(Ljava/lang/String;)V
+      59: aload_0
+      60: aload_1
+      61: invokestatic  #64                 // Method registerIt:(Lnet/minecraft/item/Item;Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/util/ResourceLocation;
+      64: areturn
+
+  public static <T extends net.minecraft.item.Item & slimeknights.tconstruct.library.tools.IToolPart> net.minecraft.util.ResourceLocation registerPartModel(T);
+    Code:
+       0: aload_0
+       1: ifnull        11
+       4: aload_0
+       5: invokevirtual #60                 // Method net/minecraft/item/Item.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+       8: ifnonnull     13
+      11: aconst_null
+      12: areturn
+      13: aload_0
+      14: invokevirtual #60                 // Method net/minecraft/item/Item.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      17: astore_1
+      18: new           #92                 // class java/lang/StringBuilder
+      21: dup
+      22: invokespecial #94                 // Method java/lang/StringBuilder."<init>":()V
+      25: ldc           #179                // String parts/
+      27: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      30: aload_1
+      31: invokevirtual #143                // Method net/minecraft/util/ResourceLocation.func_110623_a:()Ljava/lang/String;
+      34: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      37: getstatic     #182                // Field slimeknights/tconstruct/library/client/model/MaterialModelLoader.EXTENSION:Ljava/lang/String;
+      40: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      43: invokevirtual #110                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      46: astore_2
+      47: new           #29                 // class net/minecraft/util/ResourceLocation
+      50: dup
+      51: aload_1
+      52: invokevirtual #151                // Method net/minecraft/util/ResourceLocation.func_110624_b:()Ljava/lang/String;
+      55: aload_2
+      56: invokespecial #154                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      59: astore_3
+      60: aload_3
+      61: aload_0
+      62: checkcast     #184                // class slimeknights/tconstruct/library/tools/IToolPart
+      65: invokestatic  #187                // Method slimeknights/tconstruct/library/client/model/MaterialModelLoader.addPartMapping:(Lnet/minecraft/util/ResourceLocation;Lslimeknights/tconstruct/library/tools/IToolPart;)V
+      68: aload_0
+      69: aload_3
+      70: invokestatic  #190                // Method registerMaterialModel:(Lnet/minecraft/item/Item;Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/util/ResourceLocation;
+      73: areturn
+
+  public static net.minecraft.util.ResourceLocation registerMaterialItemModel(net.minecraft.item.Item);
+    Code:
+       0: aload_0
+       1: ifnull        11
+       4: aload_0
+       5: invokevirtual #60                 // Method net/minecraft/item/Item.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+       8: ifnonnull     13
+      11: aconst_null
+      12: areturn
+      13: aload_0
+      14: invokevirtual #60                 // Method net/minecraft/item/Item.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      17: astore_1
+      18: new           #29                 // class net/minecraft/util/ResourceLocation
+      21: dup
+      22: aload_1
+      23: invokevirtual #151                // Method net/minecraft/util/ResourceLocation.func_110624_b:()Ljava/lang/String;
+      26: new           #92                 // class java/lang/StringBuilder
+      29: dup
+      30: invokespecial #94                 // Method java/lang/StringBuilder."<init>":()V
+      33: aload_1
+      34: invokevirtual #143                // Method net/minecraft/util/ResourceLocation.func_110623_a:()Ljava/lang/String;
+      37: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      40: getstatic     #182                // Field slimeknights/tconstruct/library/client/model/MaterialModelLoader.EXTENSION:Ljava/lang/String;
+      43: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      46: invokevirtual #110                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      49: invokespecial #154                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      52: astore_1
+      53: aload_0
+      54: aload_1
+      55: invokestatic  #190                // Method registerMaterialModel:(Lnet/minecraft/item/Item;Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/util/ResourceLocation;
+      58: areturn
+
+  static net.minecraft.util.ResourceLocation registerMaterialModel(net.minecraft.item.Item, net.minecraft.util.ResourceLocation);
+    Code:
+       0: aload_1
+       1: invokevirtual #143                // Method net/minecraft/util/ResourceLocation.func_110623_a:()Ljava/lang/String;
+       4: getstatic     #182                // Field slimeknights/tconstruct/library/client/model/MaterialModelLoader.EXTENSION:Ljava/lang/String;
+       7: invokevirtual #168                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+      10: ifne          59
+      13: getstatic     #90                 // Field slimeknights/tconstruct/TConstruct.log:Lorg/apache/logging/log4j/Logger;
+      16: new           #92                 // class java/lang/StringBuilder
+      19: dup
+      20: invokespecial #94                 // Method java/lang/StringBuilder."<init>":()V
+      23: ldc           #170                // String The material-model
+      25: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      28: aload_1
+      29: invokevirtual #171                // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      32: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      35: ldc           #173                // String  does not end with '
+      37: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      40: getstatic     #182                // Field slimeknights/tconstruct/library/client/model/MaterialModelLoader.EXTENSION:Ljava/lang/String;
+      43: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      46: ldc           #175                // String ' and will therefore not be loaded by the custom model loader!
+      48: invokevirtual #100                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      51: invokevirtual #110                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      54: invokeinterface #116,  2          // InterfaceMethod org/apache/logging/log4j/Logger.error:(Ljava/lang/String;)V
+      59: aload_0
+      60: aload_1
+      61: invokestatic  #64                 // Method registerIt:(Lnet/minecraft/item/Item;Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/util/ResourceLocation;
+      64: areturn
+
+  public static void registerModifierModel(slimeknights.tconstruct.library.modifiers.IModifier, net.minecraft.util.ResourceLocation);
+    Code:
+       0: getstatic     #200                // Field slimeknights/tconstruct/common/ClientProxy.modifierLoader:Lslimeknights/tconstruct/library/client/model/ModifierModelLoader;
+       3: aload_0
+       4: invokeinterface #205,  1          // InterfaceMethod slimeknights/tconstruct/library/modifiers/IModifier.getIdentifier:()Ljava/lang/String;
+       9: aload_1
+      10: invokevirtual #211                // Method slimeknights/tconstruct/library/client/model/ModifierModelLoader.registerModifierFile:(Ljava/lang/String;Lnet/minecraft/util/ResourceLocation;)V
+      13: return
+
+  private static net.minecraft.util.ResourceLocation registerIt(net.minecraft.item.Item, net.minecraft.util.ResourceLocation);
+    Code:
+       0: aload_0
+       1: new           #11                 // class slimeknights/tconstruct/common/ModelRegisterUtil$1
+       4: dup
+       5: aload_1
+       6: invokespecial #216                // Method slimeknights/tconstruct/common/ModelRegisterUtil$1."<init>":(Lnet/minecraft/util/ResourceLocation;)V
+       9: invokestatic  #220                // Method net/minecraftforge/client/model/ModelLoader.setCustomMeshDefinition:(Lnet/minecraft/item/Item;Lnet/minecraft/client/renderer/ItemMeshDefinition;)V
+      12: aload_0
+      13: iconst_1
+      14: anewarray     #29                 // class net/minecraft/util/ResourceLocation
+      17: dup
+      18: iconst_0
+      19: aload_1
+      20: aastore
+      21: invokestatic  #35                 // Method net/minecraftforge/client/model/ModelLoader.registerItemVariants:(Lnet/minecraft/item/Item;[Lnet/minecraft/util/ResourceLocation;)V
+      24: aload_1
+      25: areturn
+
+  private slimeknights.tconstruct.common.ModelRegisterUtil();
+    Code:
+       0: aload_0
+       1: invokespecial #221                // Method java/lang/Object."<init>":()V
+       4: return
+}

@@ -1,0 +1,1310 @@
+Compiled from "MiscUtils.java"
+public class com.existingeevee.moretcon.other.utils.MiscUtils {
+  private static final com.google.gson.Gson GSON;
+
+  public static final java.lang.reflect.Method getDeathSound$EntityLivingBase;
+
+  public static final java.lang.reflect.Method getSoundVolume$EntityLivingBase;
+
+  public static final java.lang.reflect.Method getSoundPitch$EntityLivingBase;
+
+  public static final java.lang.reflect.Method checkTotemDeathProtection$EntityLivingBase;
+
+  private static java.util.Map<java.lang.String, slimeknights.tconstruct.tools.modifiers.ModExtraTrait> extratrait;
+
+  private static java.util.Map<java.lang.String, com.existingeevee.moretcon.traits.modifiers.ModExtraTrait2> extratrait2;
+
+  private static final java.lang.reflect.Field material$ModExtraTrait;
+
+  public com.existingeevee.moretcon.other.utils.MiscUtils();
+    Code:
+       0: aload_0
+       1: invokespecial #50                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static boolean isClass(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokestatic  #62                 // Method java/lang/Class.forName:(Ljava/lang/String;)Ljava/lang/Class;
+       4: pop
+       5: iconst_1
+       6: ireturn
+       7: astore_1
+       8: iconst_0
+       9: ireturn
+    Exception table:
+       from    to  target type
+           0     6     7   Class java/lang/ClassNotFoundException
+
+  public static void trueDamage(net.minecraft.entity.EntityLivingBase, float, net.minecraft.util.DamageSource, boolean);
+    Code:
+       0: aload_0
+       1: invokevirtual #78                 // Method net/minecraft/entity/EntityLivingBase.func_110143_aJ:()F
+       4: fconst_0
+       5: fcmpg
+       6: ifle          29
+       9: aload_0
+      10: instanceof    #80                 // class net/minecraft/entity/player/EntityPlayer
+      13: ifeq          30
+      16: aload_0
+      17: checkcast     #80                 // class net/minecraft/entity/player/EntityPlayer
+      20: getfield      #84                 // Field net/minecraft/entity/player/EntityPlayer.field_71075_bZ:Lnet/minecraft/entity/player/PlayerCapabilities;
+      23: getfield      #90                 // Field net/minecraft/entity/player/PlayerCapabilities.field_75098_d:Z
+      26: ifeq          30
+      29: return
+      30: iload_3
+      31: ifne          43
+      34: aload_0
+      35: aload_2
+      36: invokevirtual #94                 // Method net/minecraft/entity/EntityLivingBase.func_180431_b:(Lnet/minecraft/util/DamageSource;)Z
+      39: ifeq          43
+      42: return
+      43: aload_0
+      44: invokevirtual #78                 // Method net/minecraft/entity/EntityLivingBase.func_110143_aJ:()F
+      47: fstore        4
+      49: aload_0
+      50: invokevirtual #98                 // Method net/minecraft/entity/EntityLivingBase.func_110142_aN:()Lnet/minecraft/util/CombatTracker;
+      53: aload_2
+      54: fload         4
+      56: fload_1
+      57: invokevirtual #104                // Method net/minecraft/util/CombatTracker.func_94547_a:(Lnet/minecraft/util/DamageSource;FF)V
+      60: aload_0
+      61: fload         4
+      63: fload_1
+      64: fsub
+      65: invokevirtual #108                // Method net/minecraft/entity/EntityLivingBase.func_70606_j:(F)V
+      68: aload_0
+      69: invokevirtual #78                 // Method net/minecraft/entity/EntityLivingBase.func_110143_aJ:()F
+      72: fconst_0
+      73: fcmpg
+      74: ifgt          177
+      77: getstatic     #110                // Field checkTotemDeathProtection$EntityLivingBase:Ljava/lang/reflect/Method;
+      80: aload_0
+      81: iconst_1
+      82: anewarray     #4                  // class java/lang/Object
+      85: dup
+      86: iconst_0
+      87: aload_2
+      88: aastore
+      89: invokevirtual #116                // Method java/lang/reflect/Method.invoke:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+      92: checkcast     #118                // class java/lang/Boolean
+      95: invokevirtual #122                // Method java/lang/Boolean.booleanValue:()Z
+      98: ifne          167
+     101: getstatic     #124                // Field getDeathSound$EntityLivingBase:Ljava/lang/reflect/Method;
+     104: aload_0
+     105: iconst_0
+     106: anewarray     #4                  // class java/lang/Object
+     109: invokevirtual #116                // Method java/lang/reflect/Method.invoke:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+     112: checkcast     #126                // class net/minecraft/util/SoundEvent
+     115: astore        5
+     117: aload         5
+     119: ifnull        162
+     122: aload_0
+     123: aload         5
+     125: getstatic     #128                // Field getSoundVolume$EntityLivingBase:Ljava/lang/reflect/Method;
+     128: aload_0
+     129: iconst_0
+     130: anewarray     #4                  // class java/lang/Object
+     133: invokevirtual #116                // Method java/lang/reflect/Method.invoke:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+     136: checkcast     #130                // class java/lang/Float
+     139: invokevirtual #133                // Method java/lang/Float.floatValue:()F
+     142: getstatic     #135                // Field getSoundPitch$EntityLivingBase:Ljava/lang/reflect/Method;
+     145: aload_0
+     146: iconst_0
+     147: anewarray     #4                  // class java/lang/Object
+     150: invokevirtual #116                // Method java/lang/reflect/Method.invoke:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+     153: checkcast     #130                // class java/lang/Float
+     156: invokevirtual #133                // Method java/lang/Float.floatValue:()F
+     159: invokevirtual #139                // Method net/minecraft/entity/EntityLivingBase.func_184185_a:(Lnet/minecraft/util/SoundEvent;FF)V
+     162: aload_0
+     163: aload_2
+     164: invokevirtual #143                // Method net/minecraft/entity/EntityLivingBase.func_70645_a:(Lnet/minecraft/util/DamageSource;)V
+     167: goto          177
+     170: astore        5
+     172: aload         5
+     174: invokevirtual #148                // Method java/lang/ReflectiveOperationException.printStackTrace:()V
+     177: return
+    Exception table:
+       from    to  target type
+          77   167   170   Class java/lang/IllegalAccessException
+          77   167   170   Class java/lang/reflect/InvocationTargetException
+
+  public static <T extends net.minecraft.block.Block> T getBlockTypeInBB(net.minecraft.world.World, net.minecraft.util.math.AxisAlignedBB, java.lang.Class<T>);
+    Code:
+       0: aload_1
+       1: getfield      #168                // Field net/minecraft/util/math/AxisAlignedBB.field_72340_a:D
+       4: invokestatic  #174                // Method net/minecraft/util/math/MathHelper.func_76128_c:(D)I
+       7: istore_3
+       8: aload_1
+       9: getfield      #177                // Field net/minecraft/util/math/AxisAlignedBB.field_72336_d:D
+      12: invokestatic  #180                // Method net/minecraft/util/math/MathHelper.func_76143_f:(D)I
+      15: istore        4
+      17: aload_1
+      18: getfield      #183                // Field net/minecraft/util/math/AxisAlignedBB.field_72338_b:D
+      21: invokestatic  #174                // Method net/minecraft/util/math/MathHelper.func_76128_c:(D)I
+      24: istore        5
+      26: aload_1
+      27: getfield      #186                // Field net/minecraft/util/math/AxisAlignedBB.field_72337_e:D
+      30: invokestatic  #180                // Method net/minecraft/util/math/MathHelper.func_76143_f:(D)I
+      33: istore        6
+      35: aload_1
+      36: getfield      #189                // Field net/minecraft/util/math/AxisAlignedBB.field_72339_c:D
+      39: invokestatic  #174                // Method net/minecraft/util/math/MathHelper.func_76128_c:(D)I
+      42: istore        7
+      44: aload_1
+      45: getfield      #192                // Field net/minecraft/util/math/AxisAlignedBB.field_72334_f:D
+      48: invokestatic  #180                // Method net/minecraft/util/math/MathHelper.func_76143_f:(D)I
+      51: istore        8
+      53: invokestatic  #196                // Method net/minecraft/util/math/BlockPos$PooledMutableBlockPos.func_185346_s:()Lnet/minecraft/util/math/BlockPos$PooledMutableBlockPos;
+      56: astore        9
+      58: iload_3
+      59: istore        10
+      61: iload         10
+      63: iload         4
+      65: if_icmpge     152
+      68: iload         5
+      70: istore        11
+      72: iload         11
+      74: iload         6
+      76: if_icmpge     146
+      79: iload         7
+      81: istore        12
+      83: iload         12
+      85: iload         8
+      87: if_icmpge     140
+      90: aload_0
+      91: aload         9
+      93: iload         10
+      95: iload         11
+      97: iload         12
+      99: invokevirtual #202                // Method net/minecraft/util/math/BlockPos$PooledMutableBlockPos.func_181079_c:(III)Lnet/minecraft/util/math/BlockPos$PooledMutableBlockPos;
+     102: invokevirtual #206                // Method net/minecraft/world/World.func_180495_p:(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/block/state/IBlockState;
+     105: astore        13
+     107: aload_2
+     108: aload         13
+     110: invokeinterface #212,  1          // InterfaceMethod net/minecraft/block/state/IBlockState.func_177230_c:()Lnet/minecraft/block/Block;
+     115: invokevirtual #216                // Method java/lang/Class.isInstance:(Ljava/lang/Object;)Z
+     118: ifeq          134
+     121: aload         9
+     123: invokevirtual #219                // Method net/minecraft/util/math/BlockPos$PooledMutableBlockPos.func_185344_t:()V
+     126: aload         13
+     128: invokeinterface #212,  1          // InterfaceMethod net/minecraft/block/state/IBlockState.func_177230_c:()Lnet/minecraft/block/Block;
+     133: areturn
+     134: iinc          12, 1
+     137: goto          83
+     140: iinc          11, 1
+     143: goto          72
+     146: iinc          10, 1
+     149: goto          61
+     152: aload         9
+     154: invokevirtual #219                // Method net/minecraft/util/math/BlockPos$PooledMutableBlockPos.func_185344_t:()V
+     157: aconst_null
+     158: areturn
+
+  public static void penetratingDamage(net.minecraft.entity.EntityLivingBase, int, net.minecraft.util.DamageSource, boolean);
+    Code:
+       0: aload_0
+       1: getfield      #245                // Field net/minecraft/entity/EntityLivingBase.field_70172_ad:I
+       4: istore        4
+       6: iload_3
+       7: ifeq          15
+      10: aload_0
+      11: iconst_0
+      12: putfield      #245                // Field net/minecraft/entity/EntityLivingBase.field_70172_ad:I
+      15: getstatic     #247                // Field GSON:Lcom/google/gson/Gson;
+      18: getstatic     #247                // Field GSON:Lcom/google/gson/Gson;
+      21: aload_2
+      22: invokevirtual #253                // Method com/google/gson/Gson.toJson:(Ljava/lang/Object;)Ljava/lang/String;
+      25: aload_2
+      26: invokevirtual #257                // Method java/lang/Object.getClass:()Ljava/lang/Class;
+      29: invokevirtual #261                // Method com/google/gson/Gson.fromJson:(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
+      32: checkcast     #263                // class net/minecraft/util/DamageSource
+      35: invokevirtual #267                // Method net/minecraft/util/DamageSource.func_76348_h:()Lnet/minecraft/util/DamageSource;
+      38: astore        5
+      40: aload_0
+      41: aload         5
+      43: iload_1
+      44: i2f
+      45: invokevirtual #271                // Method net/minecraft/entity/EntityLivingBase.func_70097_a:(Lnet/minecraft/util/DamageSource;F)Z
+      48: pop
+      49: iload_3
+      50: ifeq          59
+      53: aload_0
+      54: iload         4
+      56: putfield      #245                // Field net/minecraft/entity/EntityLivingBase.field_70172_ad:I
+      59: return
+
+  public static net.minecraft.util.math.Vec3d convertToEntityPos(net.minecraft.util.math.BlockPos);
+    Code:
+       0: aload_0
+       1: invokevirtual #279                // Method net/minecraft/util/math/BlockPos.func_177958_n:()I
+       4: i2d
+       5: ldc2_w        #280                // double 0.5d
+       8: dadd
+       9: dstore_1
+      10: aload_0
+      11: invokevirtual #284                // Method net/minecraft/util/math/BlockPos.func_177956_o:()I
+      14: i2d
+      15: dstore_3
+      16: aload_0
+      17: invokevirtual #287                // Method net/minecraft/util/math/BlockPos.func_177952_p:()I
+      20: i2d
+      21: ldc2_w        #280                // double 0.5d
+      24: dadd
+      25: dstore        5
+      27: new           #289                // class net/minecraft/util/math/Vec3d
+      30: dup
+      31: dload_1
+      32: dload_3
+      33: dload         5
+      35: invokespecial #292                // Method net/minecraft/util/math/Vec3d."<init>":(DDD)V
+      38: areturn
+
+  public static boolean isClient();
+    Code:
+       0: iconst_1
+       1: istore_0
+       2: invokestatic  #303                // Method emptyClientFunc:()V
+       5: goto          11
+       8: astore_1
+       9: iconst_0
+      10: istore_0
+      11: iload_0
+      12: ireturn
+    Exception table:
+       from    to  target type
+           2     5     8   Class java/lang/NoSuchMethodError
+
+  private static void emptyClientFunc();
+    Code:
+       0: return
+
+  public static slimeknights.tconstruct.library.client.MaterialRenderInfo$BlockTexture createMaterialRenderInfoSafe(slimeknights.tconstruct.library.materials.Material);
+    Code:
+       0: aload_0
+       1: invokestatic  #318                // Method com/existingeevee/moretcon/other/utils/ClientUtils.createMaterialRenderInfo:(Lslimeknights/tconstruct/library/materials/Material;)Lslimeknights/tconstruct/library/client/MaterialRenderInfo$BlockTexture;
+       4: areturn
+       5: astore_1
+       6: aconst_null
+       7: areturn
+    Exception table:
+       from    to  target type
+           0     4     5   Class java/lang/NoClassDefFoundError
+
+  public static java.lang.String fileread(java.lang.String);
+    Code:
+       0: ldc_w         #327                // String
+       3: astore_1
+       4: new           #329                // class java/io/File
+       7: dup
+       8: new           #331                // class java/lang/StringBuilder
+      11: dup
+      12: invokespecial #332                // Method java/lang/StringBuilder."<init>":()V
+      15: new           #329                // class java/io/File
+      18: dup
+      19: invokestatic  #338                // Method java/lang/ClassLoader.getSystemClassLoader:()Ljava/lang/ClassLoader;
+      22: ldc_w         #340                // String .
+      25: invokevirtual #344                // Method java/lang/ClassLoader.getResource:(Ljava/lang/String;)Ljava/net/URL;
+      28: invokevirtual #350                // Method java/net/URL.getPath:()Ljava/lang/String;
+      31: invokespecial #353                // Method java/io/File."<init>":(Ljava/lang/String;)V
+      34: invokevirtual #356                // Method java/io/File.getAbsolutePath:()Ljava/lang/String;
+      37: ldc_w         #358                // String %20
+      40: ldc_w         #360                // String
+      43: invokevirtual #366                // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      46: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      49: ldc_w         #372                // String /
+      52: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      55: aload_0
+      56: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      59: invokevirtual #375                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      62: invokespecial #353                // Method java/io/File."<init>":(Ljava/lang/String;)V
+      65: astore_2
+      66: new           #377                // class java/util/Scanner
+      69: dup
+      70: aload_2
+      71: invokespecial #380                // Method java/util/Scanner."<init>":(Ljava/io/File;)V
+      74: astore_3
+      75: aload_3
+      76: invokevirtual #383                // Method java/util/Scanner.hasNextLine:()Z
+      79: ifeq          117
+      82: aload_3
+      83: invokevirtual #386                // Method java/util/Scanner.nextLine:()Ljava/lang/String;
+      86: astore        4
+      88: new           #331                // class java/lang/StringBuilder
+      91: dup
+      92: invokespecial #332                // Method java/lang/StringBuilder."<init>":()V
+      95: aload_1
+      96: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      99: aload         4
+     101: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     104: ldc_w         #388                // String \n
+     107: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     110: invokevirtual #375                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     113: astore_1
+     114: goto          75
+     117: aload_3
+     118: invokevirtual #391                // Method java/util/Scanner.close:()V
+     121: goto          127
+     124: astore_2
+     125: aconst_null
+     126: areturn
+     127: aload_1
+     128: areturn
+    Exception table:
+       from    to  target type
+           4   121   124   Class java/io/FileNotFoundException
+
+  public static java.lang.String createNonConflictiveName(java.lang.String);
+    Code:
+       0: new           #331                // class java/lang/StringBuilder
+       3: dup
+       4: invokespecial #332                // Method java/lang/StringBuilder."<init>":()V
+       7: ldc_w         #402                // String moretcon.
+      10: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      13: aload_0
+      14: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      17: invokevirtual #375                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      20: areturn
+
+  public static void init();
+    Code:
+       0: getstatic     #409                // Field slimeknights/tconstruct/tools/TinkerModifiers.extraTraitMods:Ljava/util/List;
+       3: invokeinterface #415,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+       8: astore_0
+       9: aload_0
+      10: invokeinterface #420,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      15: ifeq          48
+      18: aload_0
+      19: invokeinterface #424,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      24: checkcast     #426                // class slimeknights/tconstruct/library/modifiers/Modifier
+      27: astore_1
+      28: getstatic     #428                // Field extratrait:Ljava/util/Map;
+      31: aload_1
+      32: invokevirtual #431                // Method slimeknights/tconstruct/library/modifiers/Modifier.getIdentifier:()Ljava/lang/String;
+      35: aload_1
+      36: checkcast     #433                // class slimeknights/tconstruct/tools/modifiers/ModExtraTrait
+      39: invokeinterface #439,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      44: pop
+      45: goto          9
+      48: getstatic     #442                // Field com/existingeevee/moretcon/traits/ModTraits.extraTraitMods:Ljava/util/List;
+      51: invokeinterface #415,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      56: astore_0
+      57: aload_0
+      58: invokeinterface #420,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      63: ifeq          96
+      66: aload_0
+      67: invokeinterface #424,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      72: checkcast     #426                // class slimeknights/tconstruct/library/modifiers/Modifier
+      75: astore_1
+      76: getstatic     #444                // Field extratrait2:Ljava/util/Map;
+      79: aload_1
+      80: invokevirtual #431                // Method slimeknights/tconstruct/library/modifiers/Modifier.getIdentifier:()Ljava/lang/String;
+      83: aload_1
+      84: checkcast     #446                // class com/existingeevee/moretcon/traits/modifiers/ModExtraTrait2
+      87: invokeinterface #439,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      92: pop
+      93: goto          57
+      96: return
+
+  public static java.util.List<com.existingeevee.moretcon.materials.UniqueMaterial> getUniqueEmbossments(net.minecraft.item.ItemStack);
+    Code:
+       0: aload_0
+       1: invokestatic  #454                // Method getEmbossments:(Lnet/minecraft/item/ItemStack;)Ljava/util/List;
+       4: invokeinterface #458,  1          // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+       9: invokedynamic #476,  0            // InvokeDynamic #0:test:()Ljava/util/function/Predicate;
+      14: invokeinterface #482,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      19: invokedynamic #494,  0            // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+      24: invokeinterface #498,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      29: invokestatic  #504                // Method java/util/stream/Collectors.toList:()Ljava/util/stream/Collector;
+      32: invokeinterface #508,  2          // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+      37: checkcast     #411                // class java/util/List
+      40: areturn
+
+  public static java.util.List<slimeknights.tconstruct.library.materials.Material> getEmbossments(net.minecraft.item.ItemStack);
+    Code:
+       0: new           #513                // class java/util/ArrayList
+       3: dup
+       4: invokespecial #514                // Method java/util/ArrayList."<init>":()V
+       7: astore_1
+       8: aload_0
+       9: invokestatic  #520                // Method slimeknights/tconstruct/library/utils/TagUtil.getBaseModifiersTagList:(Lnet/minecraft/item/ItemStack;)Lnet/minecraft/nbt/NBTTagList;
+      12: astore_2
+      13: aload_2
+      14: invokevirtual #523                // Method net/minecraft/nbt/NBTTagList.iterator:()Ljava/util/Iterator;
+      17: astore_3
+      18: aload_3
+      19: invokeinterface #420,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      24: ifeq          151
+      27: aload_3
+      28: invokeinterface #424,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      33: checkcast     #525                // class net/minecraft/nbt/NBTBase
+      36: astore        4
+      38: aload         4
+      40: checkcast     #527                // class net/minecraft/nbt/NBTTagString
+      43: invokevirtual #530                // Method net/minecraft/nbt/NBTTagString.func_150285_a_:()Ljava/lang/String;
+      46: astore        5
+      48: aload         5
+      50: getstatic     #533                // Field com/existingeevee/moretcon/traits/modifiers/ModExtraTrait2.EXTRA_TRAIT_IDENTIFIER:Ljava/lang/String;
+      53: invokevirtual #536                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      56: ifeq          94
+      59: getstatic     #444                // Field extratrait2:Ljava/util/Map;
+      62: aload         5
+      64: invokeinterface #539,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      69: checkcast     #446                // class com/existingeevee/moretcon/traits/modifiers/ModExtraTrait2
+      72: astore        6
+      74: aload         6
+      76: ifnull        91
+      79: aload_1
+      80: aload         6
+      82: getfield      #542                // Field com/existingeevee/moretcon/traits/modifiers/ModExtraTrait2.material:Lslimeknights/tconstruct/library/materials/Material;
+      85: invokeinterface #545,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      90: pop
+      91: goto          148
+      94: aload         5
+      96: ldc_w         #546                // String extratrait
+      99: invokevirtual #536                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+     102: ifeq          148
+     105: getstatic     #428                // Field extratrait:Ljava/util/Map;
+     108: aload         5
+     110: invokeinterface #539,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+     115: checkcast     #433                // class slimeknights/tconstruct/tools/modifiers/ModExtraTrait
+     118: astore        6
+     120: aload         6
+     122: ifnull        148
+     125: aload_1
+     126: getstatic     #548                // Field material$ModExtraTrait:Ljava/lang/reflect/Field;
+     129: aload         6
+     131: invokevirtual #551                // Method java/lang/reflect/Field.get:(Ljava/lang/Object;)Ljava/lang/Object;
+     134: checkcast     #553                // class slimeknights/tconstruct/library/materials/Material
+     137: invokeinterface #545,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     142: pop
+     143: goto          148
+     146: astore        7
+     148: goto          18
+     151: aload_1
+     152: areturn
+    Exception table:
+       from    to  target type
+         125   143   146   Class java/lang/IllegalAccessException
+
+  public static java.util.List<slimeknights.tconstruct.library.materials.Material> getMaterials(net.minecraft.item.ItemStack);
+    Code:
+       0: aload_0
+       1: invokestatic  #568                // Method slimeknights/tconstruct/library/utils/TagUtil.getBaseMaterialsTagList:(Lnet/minecraft/item/ItemStack;)Lnet/minecraft/nbt/NBTTagList;
+       4: astore_1
+       5: new           #513                // class java/util/ArrayList
+       8: dup
+       9: invokespecial #514                // Method java/util/ArrayList."<init>":()V
+      12: astore_2
+      13: aload_1
+      14: invokevirtual #523                // Method net/minecraft/nbt/NBTTagList.iterator:()Ljava/util/Iterator;
+      17: astore_3
+      18: aload_3
+      19: invokeinterface #420,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      24: ifeq          72
+      27: aload_3
+      28: invokeinterface #424,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      33: checkcast     #525                // class net/minecraft/nbt/NBTBase
+      36: astore        4
+      38: aload         4
+      40: checkcast     #527                // class net/minecraft/nbt/NBTTagString
+      43: astore        5
+      45: aload         5
+      47: invokevirtual #530                // Method net/minecraft/nbt/NBTTagString.func_150285_a_:()Ljava/lang/String;
+      50: invokestatic  #574                // Method slimeknights/tconstruct/library/TinkerRegistry.getMaterial:(Ljava/lang/String;)Lslimeknights/tconstruct/library/materials/Material;
+      53: astore        6
+      55: aload         6
+      57: ifnull        69
+      60: aload_2
+      61: aload         6
+      63: invokeinterface #545,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      68: pop
+      69: goto          18
+      72: aload_2
+      73: areturn
+
+  public static void registerBlockNuggetIngotRecipeOre(java.lang.String, net.minecraftforge.event.RegistryEvent$Register<net.minecraft.item.crafting.IRecipe>);
+    Code:
+       0: new           #331                // class java/lang/StringBuilder
+       3: dup
+       4: invokespecial #332                // Method java/lang/StringBuilder."<init>":()V
+       7: ldc_w         #584                // String block
+      10: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      13: aload_0
+      14: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      17: invokevirtual #375                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      20: new           #331                // class java/lang/StringBuilder
+      23: dup
+      24: invokespecial #332                // Method java/lang/StringBuilder."<init>":()V
+      27: ldc_w         #586                // String ingot
+      30: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      33: aload_0
+      34: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      37: invokevirtual #375                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      40: new           #331                // class java/lang/StringBuilder
+      43: dup
+      44: invokespecial #332                // Method java/lang/StringBuilder."<init>":()V
+      47: ldc_w         #588                // String nugget
+      50: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      53: aload_0
+      54: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      57: invokevirtual #375                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      60: aload_1
+      61: invokestatic  #591                // Method registerBlockNuggetIngotRecipeOre:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lnet/minecraftforge/event/RegistryEvent$Register;)V
+      64: return
+
+  public static void registerBlockNuggetIngotRecipeOre(java.lang.String, java.lang.String, java.lang.String, net.minecraftforge.event.RegistryEvent$Register<net.minecraft.item.crafting.IRecipe>);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: aload_3
+       3: invokestatic  #600                // Method register9x9Recipes:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraftforge/event/RegistryEvent$Register;)V
+       6: aload_2
+       7: aload_1
+       8: aload_3
+       9: invokestatic  #600                // Method register9x9Recipes:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraftforge/event/RegistryEvent$Register;)V
+      12: return
+
+  public static void registerBlockNuggetIngotRecipe(net.minecraft.item.ItemStack, net.minecraft.item.ItemStack, net.minecraft.item.ItemStack, net.minecraftforge.event.RegistryEvent$Register<net.minecraft.item.crafting.IRecipe>);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: aload_3
+       3: invokestatic  #606                // Method register9x9Recipes:(Lnet/minecraft/item/ItemStack;Lnet/minecraft/item/ItemStack;Lnet/minecraftforge/event/RegistryEvent$Register;)V
+       6: aload_2
+       7: aload_1
+       8: aload_3
+       9: invokestatic  #606                // Method register9x9Recipes:(Lnet/minecraft/item/ItemStack;Lnet/minecraft/item/ItemStack;Lnet/minecraftforge/event/RegistryEvent$Register;)V
+      12: return
+
+  public static void register9x9Recipes(net.minecraft.item.ItemStack, net.minecraft.item.ItemStack, net.minecraftforge.event.RegistryEvent$Register<net.minecraft.item.crafting.IRecipe>);
+    Code:
+       0: aload_2
+       1: invokevirtual #611                // Method net/minecraftforge/event/RegistryEvent$Register.getRegistry:()Lnet/minecraftforge/registries/IForgeRegistry;
+       4: new           #613                // class net/minecraft/item/crafting/ShapedRecipes
+       7: dup
+       8: ldc_w         #615                // String moretcon
+      11: iconst_3
+      12: iconst_3
+      13: iconst_1
+      14: anewarray     #555                // class net/minecraft/item/ItemStack
+      17: dup
+      18: iconst_0
+      19: getstatic     #618                // Field net/minecraft/item/ItemStack.field_190927_a:Lnet/minecraft/item/ItemStack;
+      22: aastore
+      23: invokestatic  #624                // Method net/minecraft/item/crafting/Ingredient.func_193369_a:([Lnet/minecraft/item/ItemStack;)Lnet/minecraft/item/crafting/Ingredient;
+      26: bipush        9
+      28: anewarray     #620                // class net/minecraft/item/crafting/Ingredient
+      31: dup
+      32: iconst_0
+      33: iconst_1
+      34: anewarray     #555                // class net/minecraft/item/ItemStack
+      37: dup
+      38: iconst_0
+      39: aload_0
+      40: invokevirtual #628                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+      43: aastore
+      44: invokestatic  #624                // Method net/minecraft/item/crafting/Ingredient.func_193369_a:([Lnet/minecraft/item/ItemStack;)Lnet/minecraft/item/crafting/Ingredient;
+      47: aastore
+      48: dup
+      49: iconst_1
+      50: iconst_1
+      51: anewarray     #555                // class net/minecraft/item/ItemStack
+      54: dup
+      55: iconst_0
+      56: aload_0
+      57: invokevirtual #628                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+      60: aastore
+      61: invokestatic  #624                // Method net/minecraft/item/crafting/Ingredient.func_193369_a:([Lnet/minecraft/item/ItemStack;)Lnet/minecraft/item/crafting/Ingredient;
+      64: aastore
+      65: dup
+      66: iconst_2
+      67: iconst_1
+      68: anewarray     #555                // class net/minecraft/item/ItemStack
+      71: dup
+      72: iconst_0
+      73: aload_0
+      74: invokevirtual #628                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+      77: aastore
+      78: invokestatic  #624                // Method net/minecraft/item/crafting/Ingredient.func_193369_a:([Lnet/minecraft/item/ItemStack;)Lnet/minecraft/item/crafting/Ingredient;
+      81: aastore
+      82: dup
+      83: iconst_3
+      84: iconst_1
+      85: anewarray     #555                // class net/minecraft/item/ItemStack
+      88: dup
+      89: iconst_0
+      90: aload_0
+      91: invokevirtual #628                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+      94: aastore
+      95: invokestatic  #624                // Method net/minecraft/item/crafting/Ingredient.func_193369_a:([Lnet/minecraft/item/ItemStack;)Lnet/minecraft/item/crafting/Ingredient;
+      98: aastore
+      99: dup
+     100: iconst_4
+     101: iconst_1
+     102: anewarray     #555                // class net/minecraft/item/ItemStack
+     105: dup
+     106: iconst_0
+     107: aload_0
+     108: invokevirtual #628                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+     111: aastore
+     112: invokestatic  #624                // Method net/minecraft/item/crafting/Ingredient.func_193369_a:([Lnet/minecraft/item/ItemStack;)Lnet/minecraft/item/crafting/Ingredient;
+     115: aastore
+     116: dup
+     117: iconst_5
+     118: iconst_1
+     119: anewarray     #555                // class net/minecraft/item/ItemStack
+     122: dup
+     123: iconst_0
+     124: aload_0
+     125: invokevirtual #628                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+     128: aastore
+     129: invokestatic  #624                // Method net/minecraft/item/crafting/Ingredient.func_193369_a:([Lnet/minecraft/item/ItemStack;)Lnet/minecraft/item/crafting/Ingredient;
+     132: aastore
+     133: dup
+     134: bipush        6
+     136: iconst_1
+     137: anewarray     #555                // class net/minecraft/item/ItemStack
+     140: dup
+     141: iconst_0
+     142: aload_0
+     143: invokevirtual #628                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+     146: aastore
+     147: invokestatic  #624                // Method net/minecraft/item/crafting/Ingredient.func_193369_a:([Lnet/minecraft/item/ItemStack;)Lnet/minecraft/item/crafting/Ingredient;
+     150: aastore
+     151: dup
+     152: bipush        7
+     154: iconst_1
+     155: anewarray     #555                // class net/minecraft/item/ItemStack
+     158: dup
+     159: iconst_0
+     160: aload_0
+     161: invokevirtual #628                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+     164: aastore
+     165: invokestatic  #624                // Method net/minecraft/item/crafting/Ingredient.func_193369_a:([Lnet/minecraft/item/ItemStack;)Lnet/minecraft/item/crafting/Ingredient;
+     168: aastore
+     169: dup
+     170: bipush        8
+     172: iconst_1
+     173: anewarray     #555                // class net/minecraft/item/ItemStack
+     176: dup
+     177: iconst_0
+     178: aload_0
+     179: invokevirtual #628                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+     182: aastore
+     183: invokestatic  #624                // Method net/minecraft/item/crafting/Ingredient.func_193369_a:([Lnet/minecraft/item/ItemStack;)Lnet/minecraft/item/crafting/Ingredient;
+     186: aastore
+     187: invokestatic  #634                // Method net/minecraft/util/NonNullList.func_193580_a:(Ljava/lang/Object;[Ljava/lang/Object;)Lnet/minecraft/util/NonNullList;
+     190: aload_1
+     191: invokevirtual #628                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+     194: invokespecial #637                // Method net/minecraft/item/crafting/ShapedRecipes."<init>":(Ljava/lang/String;IILnet/minecraft/util/NonNullList;Lnet/minecraft/item/ItemStack;)V
+     197: new           #331                // class java/lang/StringBuilder
+     200: dup
+     201: invokespecial #332                // Method java/lang/StringBuilder."<init>":()V
+     204: aload_0
+     205: invokevirtual #640                // Method net/minecraft/item/ItemStack.func_77977_a:()Ljava/lang/String;
+     208: invokevirtual #643                // Method java/lang/String.toLowerCase:()Ljava/lang/String;
+     211: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     214: ldc_w         #645                // String _to_
+     217: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     220: aload_1
+     221: invokevirtual #640                // Method net/minecraft/item/ItemStack.func_77977_a:()Ljava/lang/String;
+     224: invokevirtual #643                // Method java/lang/String.toLowerCase:()Ljava/lang/String;
+     227: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     230: invokevirtual #375                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     233: invokevirtual #649                // Method net/minecraft/item/crafting/ShapedRecipes.setRegistryName:(Ljava/lang/String;)Lnet/minecraftforge/registries/IForgeRegistryEntry;
+     236: invokeinterface #655,  2          // InterfaceMethod net/minecraftforge/registries/IForgeRegistry.register:(Lnet/minecraftforge/registries/IForgeRegistryEntry;)V
+     241: aload_0
+     242: invokevirtual #628                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+     245: astore_3
+     246: aload_3
+     247: bipush        9
+     249: invokevirtual #659                // Method net/minecraft/item/ItemStack.func_190920_e:(I)V
+     252: aload_2
+     253: invokevirtual #611                // Method net/minecraftforge/event/RegistryEvent$Register.getRegistry:()Lnet/minecraftforge/registries/IForgeRegistry;
+     256: new           #661                // class net/minecraft/item/crafting/ShapelessRecipes
+     259: dup
+     260: ldc_w         #615                // String moretcon
+     263: aload_3
+     264: iconst_1
+     265: anewarray     #555                // class net/minecraft/item/ItemStack
+     268: dup
+     269: iconst_0
+     270: getstatic     #618                // Field net/minecraft/item/ItemStack.field_190927_a:Lnet/minecraft/item/ItemStack;
+     273: aastore
+     274: invokestatic  #624                // Method net/minecraft/item/crafting/Ingredient.func_193369_a:([Lnet/minecraft/item/ItemStack;)Lnet/minecraft/item/crafting/Ingredient;
+     277: iconst_1
+     278: anewarray     #620                // class net/minecraft/item/crafting/Ingredient
+     281: dup
+     282: iconst_0
+     283: iconst_1
+     284: anewarray     #555                // class net/minecraft/item/ItemStack
+     287: dup
+     288: iconst_0
+     289: aload_1
+     290: invokevirtual #628                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+     293: aastore
+     294: invokestatic  #624                // Method net/minecraft/item/crafting/Ingredient.func_193369_a:([Lnet/minecraft/item/ItemStack;)Lnet/minecraft/item/crafting/Ingredient;
+     297: aastore
+     298: invokestatic  #634                // Method net/minecraft/util/NonNullList.func_193580_a:(Ljava/lang/Object;[Ljava/lang/Object;)Lnet/minecraft/util/NonNullList;
+     301: invokespecial #664                // Method net/minecraft/item/crafting/ShapelessRecipes."<init>":(Ljava/lang/String;Lnet/minecraft/item/ItemStack;Lnet/minecraft/util/NonNullList;)V
+     304: new           #331                // class java/lang/StringBuilder
+     307: dup
+     308: invokespecial #332                // Method java/lang/StringBuilder."<init>":()V
+     311: aload_1
+     312: invokevirtual #640                // Method net/minecraft/item/ItemStack.func_77977_a:()Ljava/lang/String;
+     315: invokevirtual #643                // Method java/lang/String.toLowerCase:()Ljava/lang/String;
+     318: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     321: ldc_w         #645                // String _to_
+     324: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     327: aload_0
+     328: invokevirtual #640                // Method net/minecraft/item/ItemStack.func_77977_a:()Ljava/lang/String;
+     331: invokevirtual #643                // Method java/lang/String.toLowerCase:()Ljava/lang/String;
+     334: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     337: invokevirtual #375                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     340: invokevirtual #665                // Method net/minecraft/item/crafting/ShapelessRecipes.setRegistryName:(Ljava/lang/String;)Lnet/minecraftforge/registries/IForgeRegistryEntry;
+     343: invokeinterface #655,  2          // InterfaceMethod net/minecraftforge/registries/IForgeRegistry.register:(Lnet/minecraftforge/registries/IForgeRegistryEntry;)V
+     348: return
+
+  public static net.minecraft.util.math.Vec3d getCenter(net.minecraft.util.math.AxisAlignedBB);
+    Code:
+       0: new           #289                // class net/minecraft/util/math/Vec3d
+       3: dup
+       4: aload_0
+       5: getfield      #168                // Field net/minecraft/util/math/AxisAlignedBB.field_72340_a:D
+       8: aload_0
+       9: getfield      #177                // Field net/minecraft/util/math/AxisAlignedBB.field_72336_d:D
+      12: aload_0
+      13: getfield      #168                // Field net/minecraft/util/math/AxisAlignedBB.field_72340_a:D
+      16: dsub
+      17: ldc2_w        #280                // double 0.5d
+      20: dmul
+      21: dadd
+      22: aload_0
+      23: getfield      #183                // Field net/minecraft/util/math/AxisAlignedBB.field_72338_b:D
+      26: aload_0
+      27: getfield      #186                // Field net/minecraft/util/math/AxisAlignedBB.field_72337_e:D
+      30: aload_0
+      31: getfield      #183                // Field net/minecraft/util/math/AxisAlignedBB.field_72338_b:D
+      34: dsub
+      35: ldc2_w        #280                // double 0.5d
+      38: dmul
+      39: dadd
+      40: aload_0
+      41: getfield      #189                // Field net/minecraft/util/math/AxisAlignedBB.field_72339_c:D
+      44: aload_0
+      45: getfield      #192                // Field net/minecraft/util/math/AxisAlignedBB.field_72334_f:D
+      48: aload_0
+      49: getfield      #189                // Field net/minecraft/util/math/AxisAlignedBB.field_72339_c:D
+      52: dsub
+      53: ldc2_w        #280                // double 0.5d
+      56: dmul
+      57: dadd
+      58: invokespecial #292                // Method net/minecraft/util/math/Vec3d."<init>":(DDD)V
+      61: areturn
+
+  public static void register9x9Recipes(java.lang.String, java.lang.String, net.minecraftforge.event.RegistryEvent$Register<net.minecraft.item.crafting.IRecipe>);
+    Code:
+       0: aload_0
+       1: invokestatic  #677                // Method net/minecraftforge/oredict/OreDictionary.getOres:(Ljava/lang/String;)Lnet/minecraft/util/NonNullList;
+       4: invokevirtual #680                // Method net/minecraft/util/NonNullList.size:()I
+       7: ifeq          20
+      10: aload_1
+      11: invokestatic  #677                // Method net/minecraftforge/oredict/OreDictionary.getOres:(Ljava/lang/String;)Lnet/minecraft/util/NonNullList;
+      14: invokevirtual #680                // Method net/minecraft/util/NonNullList.size:()I
+      17: ifne          21
+      20: return
+      21: aload_0
+      22: invokestatic  #677                // Method net/minecraftforge/oredict/OreDictionary.getOres:(Ljava/lang/String;)Lnet/minecraft/util/NonNullList;
+      25: iconst_0
+      26: invokevirtual #683                // Method net/minecraft/util/NonNullList.get:(I)Ljava/lang/Object;
+      29: checkcast     #555                // class net/minecraft/item/ItemStack
+      32: astore_3
+      33: aload_1
+      34: invokestatic  #677                // Method net/minecraftforge/oredict/OreDictionary.getOres:(Ljava/lang/String;)Lnet/minecraft/util/NonNullList;
+      37: iconst_0
+      38: invokevirtual #683                // Method net/minecraft/util/NonNullList.get:(I)Ljava/lang/Object;
+      41: checkcast     #555                // class net/minecraft/item/ItemStack
+      44: astore        4
+      46: aload_2
+      47: invokevirtual #611                // Method net/minecraftforge/event/RegistryEvent$Register.getRegistry:()Lnet/minecraftforge/registries/IForgeRegistry;
+      50: new           #613                // class net/minecraft/item/crafting/ShapedRecipes
+      53: dup
+      54: ldc_w         #615                // String moretcon
+      57: iconst_3
+      58: iconst_3
+      59: iconst_1
+      60: anewarray     #555                // class net/minecraft/item/ItemStack
+      63: dup
+      64: iconst_0
+      65: getstatic     #618                // Field net/minecraft/item/ItemStack.field_190927_a:Lnet/minecraft/item/ItemStack;
+      68: aastore
+      69: invokestatic  #624                // Method net/minecraft/item/crafting/Ingredient.func_193369_a:([Lnet/minecraft/item/ItemStack;)Lnet/minecraft/item/crafting/Ingredient;
+      72: bipush        9
+      74: anewarray     #620                // class net/minecraft/item/crafting/Ingredient
+      77: dup
+      78: iconst_0
+      79: new           #685                // class net/minecraftforge/oredict/OreIngredient
+      82: dup
+      83: aload_0
+      84: invokespecial #686                // Method net/minecraftforge/oredict/OreIngredient."<init>":(Ljava/lang/String;)V
+      87: aastore
+      88: dup
+      89: iconst_1
+      90: new           #685                // class net/minecraftforge/oredict/OreIngredient
+      93: dup
+      94: aload_0
+      95: invokespecial #686                // Method net/minecraftforge/oredict/OreIngredient."<init>":(Ljava/lang/String;)V
+      98: aastore
+      99: dup
+     100: iconst_2
+     101: new           #685                // class net/minecraftforge/oredict/OreIngredient
+     104: dup
+     105: aload_0
+     106: invokespecial #686                // Method net/minecraftforge/oredict/OreIngredient."<init>":(Ljava/lang/String;)V
+     109: aastore
+     110: dup
+     111: iconst_3
+     112: new           #685                // class net/minecraftforge/oredict/OreIngredient
+     115: dup
+     116: aload_0
+     117: invokespecial #686                // Method net/minecraftforge/oredict/OreIngredient."<init>":(Ljava/lang/String;)V
+     120: aastore
+     121: dup
+     122: iconst_4
+     123: new           #685                // class net/minecraftforge/oredict/OreIngredient
+     126: dup
+     127: aload_0
+     128: invokespecial #686                // Method net/minecraftforge/oredict/OreIngredient."<init>":(Ljava/lang/String;)V
+     131: aastore
+     132: dup
+     133: iconst_5
+     134: new           #685                // class net/minecraftforge/oredict/OreIngredient
+     137: dup
+     138: aload_0
+     139: invokespecial #686                // Method net/minecraftforge/oredict/OreIngredient."<init>":(Ljava/lang/String;)V
+     142: aastore
+     143: dup
+     144: bipush        6
+     146: new           #685                // class net/minecraftforge/oredict/OreIngredient
+     149: dup
+     150: aload_0
+     151: invokespecial #686                // Method net/minecraftforge/oredict/OreIngredient."<init>":(Ljava/lang/String;)V
+     154: aastore
+     155: dup
+     156: bipush        7
+     158: new           #685                // class net/minecraftforge/oredict/OreIngredient
+     161: dup
+     162: aload_0
+     163: invokespecial #686                // Method net/minecraftforge/oredict/OreIngredient."<init>":(Ljava/lang/String;)V
+     166: aastore
+     167: dup
+     168: bipush        8
+     170: new           #685                // class net/minecraftforge/oredict/OreIngredient
+     173: dup
+     174: aload_0
+     175: invokespecial #686                // Method net/minecraftforge/oredict/OreIngredient."<init>":(Ljava/lang/String;)V
+     178: aastore
+     179: invokestatic  #634                // Method net/minecraft/util/NonNullList.func_193580_a:(Ljava/lang/Object;[Ljava/lang/Object;)Lnet/minecraft/util/NonNullList;
+     182: aload         4
+     184: invokevirtual #628                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+     187: invokespecial #637                // Method net/minecraft/item/crafting/ShapedRecipes."<init>":(Ljava/lang/String;IILnet/minecraft/util/NonNullList;Lnet/minecraft/item/ItemStack;)V
+     190: new           #331                // class java/lang/StringBuilder
+     193: dup
+     194: invokespecial #332                // Method java/lang/StringBuilder."<init>":()V
+     197: ldc_w         #688                // String od_
+     200: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     203: aload_0
+     204: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     207: ldc_w         #645                // String _to_
+     210: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     213: aload_1
+     214: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     217: invokevirtual #375                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     220: invokevirtual #649                // Method net/minecraft/item/crafting/ShapedRecipes.setRegistryName:(Ljava/lang/String;)Lnet/minecraftforge/registries/IForgeRegistryEntry;
+     223: invokeinterface #655,  2          // InterfaceMethod net/minecraftforge/registries/IForgeRegistry.register:(Lnet/minecraftforge/registries/IForgeRegistryEntry;)V
+     228: aload_3
+     229: invokevirtual #628                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+     232: astore        5
+     234: aload         5
+     236: bipush        9
+     238: invokevirtual #659                // Method net/minecraft/item/ItemStack.func_190920_e:(I)V
+     241: aload_2
+     242: invokevirtual #611                // Method net/minecraftforge/event/RegistryEvent$Register.getRegistry:()Lnet/minecraftforge/registries/IForgeRegistry;
+     245: new           #661                // class net/minecraft/item/crafting/ShapelessRecipes
+     248: dup
+     249: ldc_w         #615                // String moretcon
+     252: aload         5
+     254: iconst_1
+     255: anewarray     #555                // class net/minecraft/item/ItemStack
+     258: dup
+     259: iconst_0
+     260: getstatic     #618                // Field net/minecraft/item/ItemStack.field_190927_a:Lnet/minecraft/item/ItemStack;
+     263: aastore
+     264: invokestatic  #624                // Method net/minecraft/item/crafting/Ingredient.func_193369_a:([Lnet/minecraft/item/ItemStack;)Lnet/minecraft/item/crafting/Ingredient;
+     267: iconst_1
+     268: anewarray     #620                // class net/minecraft/item/crafting/Ingredient
+     271: dup
+     272: iconst_0
+     273: new           #685                // class net/minecraftforge/oredict/OreIngredient
+     276: dup
+     277: aload_1
+     278: invokespecial #686                // Method net/minecraftforge/oredict/OreIngredient."<init>":(Ljava/lang/String;)V
+     281: aastore
+     282: invokestatic  #634                // Method net/minecraft/util/NonNullList.func_193580_a:(Ljava/lang/Object;[Ljava/lang/Object;)Lnet/minecraft/util/NonNullList;
+     285: invokespecial #664                // Method net/minecraft/item/crafting/ShapelessRecipes."<init>":(Ljava/lang/String;Lnet/minecraft/item/ItemStack;Lnet/minecraft/util/NonNullList;)V
+     288: new           #331                // class java/lang/StringBuilder
+     291: dup
+     292: invokespecial #332                // Method java/lang/StringBuilder."<init>":()V
+     295: ldc_w         #688                // String od_
+     298: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     301: aload_1
+     302: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     305: ldc_w         #645                // String _to_
+     308: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     311: aload_0
+     312: invokevirtual #370                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     315: invokevirtual #375                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     318: invokevirtual #665                // Method net/minecraft/item/crafting/ShapelessRecipes.setRegistryName:(Ljava/lang/String;)Lnet/minecraftforge/registries/IForgeRegistryEntry;
+     321: invokeinterface #655,  2          // InterfaceMethod net/minecraftforge/registries/IForgeRegistry.register:(Lnet/minecraftforge/registries/IForgeRegistryEntry;)V
+     326: return
+
+  public static void executeInNTicks(java.lang.Runnable, int);
+    Code:
+       0: new           #7                  // class com/existingeevee/moretcon/other/utils/MiscUtils$1
+       3: dup
+       4: aload_0
+       5: invokespecial #695                // Method com/existingeevee/moretcon/other/utils/MiscUtils$1."<init>":(Ljava/lang/Runnable;)V
+       8: iload_1
+       9: invokevirtual #698                // Method com/existingeevee/moretcon/other/utils/MiscUtils$1.start:(I)V
+      12: return
+
+  public static double randomN1T1();
+    Code:
+       0: invokestatic  #708                // Method java/lang/Math.random:()D
+       3: ldc2_w        #709                // double 2.0d
+       6: dmul
+       7: dconst_1
+       8: dsub
+       9: dreturn
+
+  public static void resetRightClickDelay();
+    Code:
+       0: invokestatic  #713                // Method isClient:()Z
+       3: ifeq          22
+       6: ldc_w         #715                // class net/minecraft/client/Minecraft
+       9: invokestatic  #719                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      12: iconst_0
+      13: invokestatic  #725                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      16: ldc_w         #727                // String field_71467_ac
+      19: invokestatic  #733                // Method net/minecraftforge/fml/common/ObfuscationReflectionHelper.setPrivateValue:(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/String;)V
+      22: return
+
+  public static net.minecraft.util.math.RayTraceResult rayTrace(net.minecraft.entity.EntityLivingBase, double, java.util.List<net.minecraft.entity.Entity>);
+    Code:
+       0: aload_0
+       1: dload_1
+       2: aload_3
+       3: iconst_1
+       4: invokestatic  #739                // Method rayTrace:(Lnet/minecraft/entity/EntityLivingBase;DLjava/util/List;Z)Lnet/minecraft/util/math/RayTraceResult;
+       7: areturn
+
+  public static net.minecraft.util.math.RayTraceResult rayTrace(net.minecraft.entity.EntityLivingBase, double, java.util.List<net.minecraft.entity.Entity>, boolean);
+    Code:
+       0: aload_0
+       1: ldc_w         #745                // float 0.5f
+       4: invokevirtual #749                // Method net/minecraft/entity/EntityLivingBase.func_174824_e:(F)Lnet/minecraft/util/math/Vec3d;
+       7: astore        5
+       9: aload_0
+      10: invokevirtual #753                // Method net/minecraft/entity/EntityLivingBase.func_70040_Z:()Lnet/minecraft/util/math/Vec3d;
+      13: astore        6
+      15: aload_3
+      16: ifnonnull     29
+      19: new           #513                // class java/util/ArrayList
+      22: dup
+      23: invokespecial #514                // Method java/util/ArrayList."<init>":()V
+      26: goto          37
+      29: new           #513                // class java/util/ArrayList
+      32: dup
+      33: aload_3
+      34: invokespecial #756                // Method java/util/ArrayList."<init>":(Ljava/util/Collection;)V
+      37: astore_3
+      38: aload_3
+      39: aload_0
+      40: invokeinterface #545,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      45: pop
+      46: aload         5
+      48: aload         6
+      50: aload_0
+      51: getfield      #759                // Field net/minecraft/entity/EntityLivingBase.field_70170_p:Lnet/minecraft/world/World;
+      54: dload_1
+      55: aload_3
+      56: iload         4
+      58: iconst_0
+      59: invokestatic  #762                // Method rayTrace:(Lnet/minecraft/util/math/Vec3d;Lnet/minecraft/util/math/Vec3d;Lnet/minecraft/world/World;DLjava/util/List;ZZ)Lnet/minecraft/util/math/RayTraceResult;
+      62: areturn
+
+  public static net.minecraft.util.math.RayTraceResult rayTrace(net.minecraft.util.math.Vec3d, net.minecraft.util.math.Vec3d, net.minecraft.world.World, double, java.util.List<net.minecraft.entity.Entity>, boolean, boolean);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: dload_3
+       3: invokevirtual #770                // Method net/minecraft/util/math/Vec3d.func_186678_a:(D)Lnet/minecraft/util/math/Vec3d;
+       6: invokevirtual #774                // Method net/minecraft/util/math/Vec3d.func_178787_e:(Lnet/minecraft/util/math/Vec3d;)Lnet/minecraft/util/math/Vec3d;
+       9: astore        8
+      11: iload         6
+      13: ifeq          30
+      16: aload_2
+      17: aload_0
+      18: aload         8
+      20: iconst_0
+      21: iload         7
+      23: iconst_1
+      24: invokevirtual #778                // Method net/minecraft/world/World.func_147447_a:(Lnet/minecraft/util/math/Vec3d;Lnet/minecraft/util/math/Vec3d;ZZZ)Lnet/minecraft/util/math/RayTraceResult;
+      27: goto          31
+      30: aconst_null
+      31: astore        9
+      33: new           #164                // class net/minecraft/util/math/AxisAlignedBB
+      36: dup
+      37: aload_0
+      38: aload         9
+      40: ifnull        51
+      43: aload         9
+      45: getfield      #781                // Field net/minecraft/util/math/RayTraceResult.field_72307_f:Lnet/minecraft/util/math/Vec3d;
+      48: goto          53
+      51: aload         8
+      53: invokespecial #784                // Method net/minecraft/util/math/AxisAlignedBB."<init>":(Lnet/minecraft/util/math/Vec3d;Lnet/minecraft/util/math/Vec3d;)V
+      56: astore        10
+      58: aload_2
+      59: aconst_null
+      60: aload         10
+      62: invokevirtual #788                // Method net/minecraft/world/World.func_72839_b:(Lnet/minecraft/entity/Entity;Lnet/minecraft/util/math/AxisAlignedBB;)Ljava/util/List;
+      65: astore        11
+      67: aconst_null
+      68: astore        12
+      70: ldc2_w        #789                // double 1.7976931348623157E308d
+      73: dstore        13
+      75: aload         11
+      77: invokeinterface #415,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      82: astore        15
+      84: aload         15
+      86: invokeinterface #420,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      91: ifeq          182
+      94: aload         15
+      96: invokeinterface #424,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     101: checkcast     #792                // class net/minecraft/entity/Entity
+     104: astore        16
+     106: aload         16
+     108: instanceof    #74                 // class net/minecraft/entity/EntityLivingBase
+     111: ifeq          84
+     114: aload         5
+     116: ifnull        134
+     119: aload         5
+     121: aload         16
+     123: invokeinterface #795,  2          // InterfaceMethod java/util/List.contains:(Ljava/lang/Object;)Z
+     128: ifeq          134
+     131: goto          84
+     134: aload         16
+     136: invokevirtual #799                // Method net/minecraft/entity/Entity.func_174813_aQ:()Lnet/minecraft/util/math/AxisAlignedBB;
+     139: aload_0
+     140: aload         8
+     142: invokevirtual #803                // Method net/minecraft/util/math/AxisAlignedBB.func_72327_a:(Lnet/minecraft/util/math/Vec3d;Lnet/minecraft/util/math/Vec3d;)Lnet/minecraft/util/math/RayTraceResult;
+     145: astore        17
+     147: aload         17
+     149: ifnull        179
+     152: aload         17
+     154: getfield      #781                // Field net/minecraft/util/math/RayTraceResult.field_72307_f:Lnet/minecraft/util/math/Vec3d;
+     157: aload_0
+     158: invokevirtual #807                // Method net/minecraft/util/math/Vec3d.func_72436_e:(Lnet/minecraft/util/math/Vec3d;)D
+     161: dstore        18
+     163: dload         13
+     165: dload         18
+     167: dcmpl
+     168: ifle          179
+     171: aload         16
+     173: astore        12
+     175: dload         18
+     177: dstore        13
+     179: goto          84
+     182: aload         12
+     184: ifnull        197
+     187: new           #26                 // class net/minecraft/util/math/RayTraceResult
+     190: dup
+     191: aload         12
+     193: invokespecial #810                // Method net/minecraft/util/math/RayTraceResult."<init>":(Lnet/minecraft/entity/Entity;)V
+     196: areturn
+     197: aload         9
+     199: ifnull        205
+     202: aload         9
+     204: areturn
+     205: new           #26                 // class net/minecraft/util/math/RayTraceResult
+     208: dup
+     209: getstatic     #814                // Field net/minecraft/util/math/RayTraceResult$Type.MISS:Lnet/minecraft/util/math/RayTraceResult$Type;
+     212: aload         8
+     214: getstatic     #820                // Field net/minecraft/util/EnumFacing.DOWN:Lnet/minecraft/util/EnumFacing;
+     217: new           #11                 // class net/minecraft/util/math/BlockPos
+     220: dup
+     221: aload         8
+     223: invokespecial #823                // Method net/minecraft/util/math/BlockPos."<init>":(Lnet/minecraft/util/math/Vec3d;)V
+     226: invokespecial #826                // Method net/minecraft/util/math/RayTraceResult."<init>":(Lnet/minecraft/util/math/RayTraceResult$Type;Lnet/minecraft/util/math/Vec3d;Lnet/minecraft/util/EnumFacing;Lnet/minecraft/util/math/BlockPos;)V
+     229: areturn
+
+  public static double quadraticArc(double, double, double);
+    Code:
+       0: dload_0
+       1: dneg
+       2: dload_2
+       3: ddiv
+       4: dstore        6
+       6: dload         6
+       8: dload         4
+      10: dmul
+      11: dload         4
+      13: dload_2
+      14: dsub
+      15: dmul
+      16: dreturn
+
+  public static org.apache.commons.lang3.tuple.Pair<java.lang.Double, java.lang.Double> getPitchYaw(net.minecraft.util.math.Vec3d);
+    Code:
+       0: aload_0
+       1: invokevirtual #850                // Method net/minecraft/util/math/Vec3d.func_189985_c:()D
+       4: dconst_1
+       5: dcmpl
+       6: ifeq          14
+       9: aload_0
+      10: invokevirtual #853                // Method net/minecraft/util/math/Vec3d.func_72432_b:()Lnet/minecraft/util/math/Vec3d;
+      13: astore_0
+      14: aload_0
+      15: getfield      #856                // Field net/minecraft/util/math/Vec3d.field_72448_b:D
+      18: dneg
+      19: invokestatic  #860                // Method java/lang/Math.asin:(D)D
+      22: dstore_1
+      23: aload_0
+      24: getfield      #863                // Field net/minecraft/util/math/Vec3d.field_72449_c:D
+      27: aload_0
+      28: getfield      #863                // Field net/minecraft/util/math/Vec3d.field_72449_c:D
+      31: invokestatic  #867                // Method java/lang/Math.atan2:(DD)D
+      34: dstore_3
+      35: dload_1
+      36: invokestatic  #872                // Method java/lang/Double.valueOf:(D)Ljava/lang/Double;
+      39: dload_3
+      40: invokestatic  #872                // Method java/lang/Double.valueOf:(D)Ljava/lang/Double;
+      43: invokestatic  #878                // Method org/apache/commons/lang3/tuple/Pair.of:(Ljava/lang/Object;Ljava/lang/Object;)Lorg/apache/commons/lang3/tuple/Pair;
+      46: areturn
+
+  public static net.minecraft.util.math.Vec3d fromPitchYaw(double, double);
+    Code:
+       0: dload_2
+       1: dneg
+       2: ldc2_w        #884                // double 3.141592653589793d
+       5: dsub
+       6: invokestatic  #888                // Method java/lang/Math.cos:(D)D
+       9: dstore        4
+      11: dload_2
+      12: dneg
+      13: ldc2_w        #884                // double 3.141592653589793d
+      16: dsub
+      17: invokestatic  #891                // Method java/lang/Math.sin:(D)D
+      20: dstore        6
+      22: dload_0
+      23: dneg
+      24: invokestatic  #888                // Method java/lang/Math.cos:(D)D
+      27: dneg
+      28: dstore        8
+      30: dload_0
+      31: dneg
+      32: invokestatic  #891                // Method java/lang/Math.sin:(D)D
+      35: dstore        10
+      37: new           #289                // class net/minecraft/util/math/Vec3d
+      40: dup
+      41: dload         6
+      43: dload         8
+      45: dmul
+      46: dload         10
+      48: dload         4
+      50: dload         8
+      52: dmul
+      53: invokespecial #292                // Method net/minecraft/util/math/Vec3d."<init>":(DDD)V
+      56: areturn
+
+  public static net.minecraft.util.math.Vec3d rotateVec3d(net.minecraft.util.math.Vec3d, net.minecraft.util.math.Vec3d, float);
+    Code:
+       0: new           #899                // class com/existingeevee/math/Quaternion
+       3: dup
+       4: aload_1
+       5: invokevirtual #853                // Method net/minecraft/util/math/Vec3d.func_72432_b:()Lnet/minecraft/util/math/Vec3d;
+       8: fload_2
+       9: iconst_0
+      10: invokespecial #902                // Method com/existingeevee/math/Quaternion."<init>":(Lnet/minecraft/util/math/Vec3d;FZ)V
+      13: astore_3
+      14: aload_3
+      15: aload_0
+      16: invokevirtual #905                // Method com/existingeevee/math/Quaternion.transformVector:(Lnet/minecraft/util/math/Vec3d;)Lnet/minecraft/util/math/Vec3d;
+      19: areturn
+
+  private static com.existingeevee.moretcon.materials.UniqueMaterial lambda$getUniqueEmbossments$1(slimeknights.tconstruct.library.materials.Material);
+    Code:
+       0: aload_0
+       1: checkcast     #912                // class com/existingeevee/moretcon/materials/UniqueMaterial
+       4: areturn
+
+  private static boolean lambda$getUniqueEmbossments$0(slimeknights.tconstruct.library.materials.Material);
+    Code:
+       0: aload_0
+       1: instanceof    #912                // class com/existingeevee/moretcon/materials/UniqueMaterial
+       4: ireturn
+
+  static {};
+    Code:
+       0: new           #915                // class com/google/gson/GsonBuilder
+       3: dup
+       4: invokespecial #916                // Method com/google/gson/GsonBuilder."<init>":()V
+       7: invokevirtual #920                // Method com/google/gson/GsonBuilder.create:()Lcom/google/gson/Gson;
+      10: putstatic     #247                // Field GSON:Lcom/google/gson/Gson;
+      13: ldc           #74                 // class net/minecraft/entity/EntityLivingBase
+      15: ldc_w         #922                // String func_184615_bR
+      18: ldc           #126                // class net/minecraft/util/SoundEvent
+      20: iconst_0
+      21: anewarray     #58                 // class java/lang/Class
+      24: invokestatic  #926                // Method net/minecraftforge/fml/common/ObfuscationReflectionHelper.findMethod:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+      27: putstatic     #124                // Field getDeathSound$EntityLivingBase:Ljava/lang/reflect/Method;
+      30: ldc           #74                 // class net/minecraft/entity/EntityLivingBase
+      32: ldc_w         #928                // String func_70599_aP
+      35: getstatic     #931                // Field java/lang/Float.TYPE:Ljava/lang/Class;
+      38: iconst_0
+      39: anewarray     #58                 // class java/lang/Class
+      42: invokestatic  #926                // Method net/minecraftforge/fml/common/ObfuscationReflectionHelper.findMethod:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+      45: putstatic     #128                // Field getSoundVolume$EntityLivingBase:Ljava/lang/reflect/Method;
+      48: ldc           #74                 // class net/minecraft/entity/EntityLivingBase
+      50: ldc_w         #933                // String func_70647_i
+      53: getstatic     #931                // Field java/lang/Float.TYPE:Ljava/lang/Class;
+      56: iconst_0
+      57: anewarray     #58                 // class java/lang/Class
+      60: invokestatic  #926                // Method net/minecraftforge/fml/common/ObfuscationReflectionHelper.findMethod:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+      63: putstatic     #135                // Field getSoundPitch$EntityLivingBase:Ljava/lang/reflect/Method;
+      66: ldc           #74                 // class net/minecraft/entity/EntityLivingBase
+      68: ldc_w         #935                // String func_190628_d
+      71: getstatic     #936                // Field java/lang/Boolean.TYPE:Ljava/lang/Class;
+      74: iconst_1
+      75: anewarray     #58                 // class java/lang/Class
+      78: dup
+      79: iconst_0
+      80: ldc_w         #263                // class net/minecraft/util/DamageSource
+      83: aastore
+      84: invokestatic  #926                // Method net/minecraftforge/fml/common/ObfuscationReflectionHelper.findMethod:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+      87: putstatic     #110                // Field checkTotemDeathProtection$EntityLivingBase:Ljava/lang/reflect/Method;
+      90: new           #938                // class java/util/HashMap
+      93: dup
+      94: invokespecial #939                // Method java/util/HashMap."<init>":()V
+      97: putstatic     #428                // Field extratrait:Ljava/util/Map;
+     100: new           #938                // class java/util/HashMap
+     103: dup
+     104: invokespecial #939                // Method java/util/HashMap."<init>":()V
+     107: putstatic     #444                // Field extratrait2:Ljava/util/Map;
+     110: ldc_w         #433                // class slimeknights/tconstruct/tools/modifiers/ModExtraTrait
+     113: ldc_w         #940                // String material
+     116: invokestatic  #944                // Method net/minecraftforge/fml/common/ObfuscationReflectionHelper.findField:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;
+     119: putstatic     #548                // Field material$ModExtraTrait:Ljava/lang/reflect/Field;
+     122: return
+}

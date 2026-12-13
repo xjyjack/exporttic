@@ -1,0 +1,19 @@
+{
+  "compatibilityLevel": "JAVA_8",
+  "package": "com.existingeevee.moretcon.mixin",
+  "refmap": "refmap.moretcon.json",
+  "mixins": [
+  	"early.common.MixinLoadController",
+   	"early.common.MixinItemStack",
+   	"early.common.MixinEntity",
+  	"early.common.MixinForgeHooks",
+  	"early.common.MixinForgeHooksClient"
+  ],
+  "client": [
+    "early.client.MixinRenderItem",
+    "early.client.MixinItemRenderer",
+    "early.client.MixinGuiIngame"
+  ],
+  "server": [
+  ]
+}

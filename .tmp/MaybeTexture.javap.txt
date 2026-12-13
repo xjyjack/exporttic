@@ -1,0 +1,45 @@
+Compiled from "MaybeTextureColouredTexture.java"
+public class xyz.phanta.tconevo.client.render.texture.MaybeTextureColouredTexture extends slimeknights.tconstruct.library.client.texture.TextureColoredTexture {
+  public xyz.phanta.tconevo.client.render.texture.MaybeTextureColouredTexture(net.minecraft.util.ResourceLocation, net.minecraft.util.ResourceLocation, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: aload_3
+       4: invokespecial #9                  // Method slimeknights/tconstruct/library/client/texture/TextureColoredTexture."<init>":(Lnet/minecraft/util/ResourceLocation;Lnet/minecraft/util/ResourceLocation;Ljava/lang/String;)V
+       7: return
+
+  protected void preProcess(int[]);
+    Code:
+       0: aload_0
+       1: getfield      #22                 // Field addTexture:Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+       4: invokevirtual #28                 // Method net/minecraft/client/renderer/texture/TextureAtlasSprite.func_110970_k:()I
+       7: ifeq          22
+      10: aload_0
+      11: getfield      #22                 // Field addTexture:Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+      14: iconst_0
+      15: invokevirtual #32                 // Method net/minecraft/client/renderer/texture/TextureAtlasSprite.func_147965_a:(I)[[I
+      18: arraylength
+      19: ifne          30
+      22: aload_0
+      23: aconst_null
+      24: putfield      #36                 // Field textureData:[I
+      27: goto          35
+      30: aload_0
+      31: aload_1
+      32: invokespecial #38                 // Method slimeknights/tconstruct/library/client/texture/TextureColoredTexture.preProcess:([I)V
+      35: return
+
+  protected int colorPixel(int, int);
+    Code:
+       0: aload_0
+       1: getfield      #36                 // Field textureData:[I
+       4: ifnull        16
+       7: aload_0
+       8: iload_1
+       9: iload_2
+      10: invokespecial #43                 // Method slimeknights/tconstruct/library/client/texture/TextureColoredTexture.colorPixel:(II)I
+      13: goto          17
+      16: iload_1
+      17: ireturn
+}

@@ -1,0 +1,29 @@
+{
+  "compatibilityLevel": "JAVA_8",
+  "package": "com.existingeevee.moretcon.mixin",
+  "refmap": "refmap.moretcon.json",
+  "plugin": "com.existingeevee.moretcon.mixinext.MoreTConMixinPlugin",
+  
+  "mixins": [
+  	"late.common.MixinToolPart",
+  	"late.common.MixinProjectileCore",
+  	"late.common.MixinTinkerProjectileHandler",
+  	"late.common.MixinEntityProjectileBase",
+  	"late.common.MixinBowCore",
+  	
+  	"softdep.thebetweenlands.MixinBlockEnergyBarrier",
+  	"softdep.thebetweenlands.MixinEntityFortressBossProjectile",
+  	
+  	"softdep.thebetweenlands.MixinToolCore",
+  	"softdep.thebetweenlands.MixinItemGreataxe"
+  ],
+  "client": [
+  	"late.client.MixinContentMaterial",
+  	"late.client.MixinModFortifyDisplay",
+  	"late.client.MixinContentSingleStatMultMaterial",
+  	
+  	"softdep.codechickenlib.MixinCCRenderItem"
+  ],
+  "server": [
+  ]
+}

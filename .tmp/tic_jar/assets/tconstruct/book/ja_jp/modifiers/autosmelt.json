@@ -1,0 +1,26 @@
+
+{
+  "modifier": "mod_autosmelt",
+  "text": [
+    {
+      "text": "道具の先端に溶岩のクリスタルを溶かし付けると、かまどの力が宿ります。"
+    }
+  ],
+  "effects": [
+    "採掘したブロックをその場で製錬する",
+    "シルクタッチや、素材特性の自動精錬とは併用不可",
+    "武器には効果なし",
+    "適用は1回まで"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe",
+    "tconstruct:shovel",
+    "tconstruct:hatchet",
+    "tconstruct:kama",
+    "tconstruct:mattock",
+    "tconstruct:hammer",
+    "tconstruct:lumberaxe",
+    "tconstruct:excavator",
+    "tconstruct:scythe"
+  ]
+}

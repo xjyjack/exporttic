@@ -1,0 +1,156 @@
+Compiled from "MaterialModelLoader.java"
+public class slimeknights.tconstruct.library.client.model.MaterialModelLoader implements net.minecraftforge.client.model.ICustomModelLoader {
+  public static java.lang.String EXTENSION;
+
+  private static final java.util.Map<net.minecraft.util.ResourceLocation, java.util.Set<slimeknights.tconstruct.library.tools.IToolPart>> partTextureRestriction;
+
+  public slimeknights.tconstruct.library.client.model.MaterialModelLoader();
+    Code:
+       0: aload_0
+       1: invokespecial #26                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void addPartMapping(net.minecraft.util.ResourceLocation, slimeknights.tconstruct.library.tools.IToolPart);
+    Code:
+       0: getstatic     #32                 // Field partTextureRestriction:Ljava/util/Map;
+       3: aload_0
+       4: invokeinterface #36,  2           // InterfaceMethod java/util/Map.containsKey:(Ljava/lang/Object;)Z
+       9: ifne          25
+      12: getstatic     #32                 // Field partTextureRestriction:Ljava/util/Map;
+      15: aload_0
+      16: invokestatic  #42                 // Method com/google/common/collect/Sets.newHashSet:()Ljava/util/HashSet;
+      19: invokeinterface #46,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      24: pop
+      25: getstatic     #32                 // Field partTextureRestriction:Ljava/util/Map;
+      28: aload_0
+      29: invokeinterface #50,  2           // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      34: checkcast     #52                 // class java/util/Set
+      37: aload_1
+      38: invokeinterface #55,  2           // InterfaceMethod java/util/Set.add:(Ljava/lang/Object;)Z
+      43: pop
+      44: return
+
+  public static java.util.Optional<net.minecraft.util.ResourceLocation> getToolPartModelLocation(slimeknights.tconstruct.library.tools.IToolPart);
+    Code:
+       0: getstatic     #32                 // Field partTextureRestriction:Ljava/util/Map;
+       3: invokeinterface #66,  1           // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+       8: invokeinterface #70,  1           // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+      13: aload_0
+      14: invokedynamic #89,  0             // InvokeDynamic #0:test:(Lslimeknights/tconstruct/library/tools/IToolPart;)Ljava/util/function/Predicate;
+      19: invokeinterface #95,  2           // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      24: invokeinterface #99,  1           // InterfaceMethod java/util/stream/Stream.findFirst:()Ljava/util/Optional;
+      29: invokedynamic #111,  0            // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+      34: invokevirtual #117                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      37: areturn
+
+  public boolean accepts(net.minecraft.util.ResourceLocation);
+    Code:
+       0: aload_1
+       1: invokevirtual #125                // Method net/minecraft/util/ResourceLocation.func_110623_a:()Ljava/lang/String;
+       4: getstatic     #127                // Field EXTENSION:Ljava/lang/String;
+       7: invokevirtual #133                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+      10: ireturn
+
+  public net.minecraftforge.client.model.IModel loadModel(net.minecraft.util.ResourceLocation);
+    Code:
+       0: aload_1
+       1: invokestatic  #144                // Method slimeknights/tconstruct/library/client/model/ModelHelper.loadOffsetFromJson:(Lnet/minecraft/util/ResourceLocation;)Lslimeknights/tconstruct/library/client/model/format/Offset;
+       4: astore_2
+       5: new           #146                // class slimeknights/tconstruct/library/client/model/MaterialModel
+       8: dup
+       9: aload_1
+      10: invokestatic  #150                // Method slimeknights/tconstruct/library/client/model/ModelHelper.loadTextureListFromJson:(Lnet/minecraft/util/ResourceLocation;)Lcom/google/common/collect/ImmutableList;
+      13: aload_2
+      14: getfield      #156                // Field slimeknights/tconstruct/library/client/model/format/Offset.x:I
+      17: aload_2
+      18: getfield      #159                // Field slimeknights/tconstruct/library/client/model/format/Offset.y:I
+      21: invokespecial #162                // Method slimeknights/tconstruct/library/client/model/MaterialModel."<init>":(Lcom/google/common/collect/ImmutableList;II)V
+      24: astore_3
+      25: aload_1
+      26: invokestatic  #166                // Method getReducedPath:(Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/util/ResourceLocation;
+      29: astore        4
+      31: getstatic     #32                 // Field partTextureRestriction:Ljava/util/Map;
+      34: aload         4
+      36: invokeinterface #36,  2           // InterfaceMethod java/util/Map.containsKey:(Ljava/lang/Object;)Z
+      41: ifeq          137
+      44: getstatic     #32                 // Field partTextureRestriction:Ljava/util/Map;
+      47: aload         4
+      49: invokeinterface #50,  2           // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      54: checkcast     #52                 // class java/util/Set
+      57: invokeinterface #170,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+      62: astore        5
+      64: aload         5
+      66: invokeinterface #178,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      71: ifeq          134
+      74: aload         5
+      76: invokeinterface #181,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      81: checkcast     #183                // class slimeknights/tconstruct/library/tools/IToolPart
+      84: astore        6
+      86: aload_3
+      87: invokeinterface #187,  1          // InterfaceMethod net/minecraftforge/client/model/IModel.getTextures:()Ljava/util/Collection;
+      92: invokeinterface #190,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      97: astore        7
+      99: aload         7
+     101: invokeinterface #178,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     106: ifeq          131
+     109: aload         7
+     111: invokeinterface #181,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     116: checkcast     #121                // class net/minecraft/util/ResourceLocation
+     119: astore        8
+     121: aload         8
+     123: aload         6
+     125: invokestatic  #195                // Method slimeknights/tconstruct/library/client/CustomTextureCreator.registerTextureForPart:(Lnet/minecraft/util/ResourceLocation;Lslimeknights/tconstruct/library/tools/IToolPart;)V
+     128: goto          99
+     131: goto          64
+     134: goto          146
+     137: aload_3
+     138: invokeinterface #187,  1          // InterfaceMethod net/minecraftforge/client/model/IModel.getTextures:()Ljava/util/Collection;
+     143: invokestatic  #199                // Method slimeknights/tconstruct/library/client/CustomTextureCreator.registerTextures:(Ljava/util/Collection;)V
+     146: aload_3
+     147: areturn
+     148: astore_2
+     149: invokestatic  #205                // Method net/minecraftforge/client/model/ModelLoaderRegistry.getMissingModel:()Lnet/minecraftforge/client/model/IModel;
+     152: areturn
+    Exception table:
+       from    to  target type
+           0   147   148   Class java/io/IOException
+
+  public void func_110549_a(net.minecraft.client.resources.IResourceManager);
+    Code:
+       0: return
+
+  public static net.minecraft.util.ResourceLocation getReducedPath(net.minecraft.util.ResourceLocation);
+    Code:
+       0: aload_0
+       1: invokevirtual #125                // Method net/minecraft/util/ResourceLocation.func_110623_a:()Ljava/lang/String;
+       4: astore_1
+       5: aload_1
+       6: ldc           #218                // String models/item/
+       8: invokevirtual #222                // Method java/lang/String.length:()I
+      11: invokevirtual #226                // Method java/lang/String.substring:(I)Ljava/lang/String;
+      14: astore_1
+      15: new           #121                // class net/minecraft/util/ResourceLocation
+      18: dup
+      19: aload_0
+      20: invokevirtual #229                // Method net/minecraft/util/ResourceLocation.func_110624_b:()Ljava/lang/String;
+      23: aload_1
+      24: invokespecial #232                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      27: areturn
+
+  private static boolean lambda$getToolPartModelLocation$0(slimeknights.tconstruct.library.tools.IToolPart, java.util.Map$Entry);
+    Code:
+       0: aload_1
+       1: invokeinterface #237,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+       6: checkcast     #52                 // class java/util/Set
+       9: aload_0
+      10: invokeinterface #240,  2          // InterfaceMethod java/util/Set.contains:(Ljava/lang/Object;)Z
+      15: ireturn
+
+  static {};
+    Code:
+       0: ldc           #245                // String .tmat
+       2: putstatic     #127                // Field EXTENSION:Ljava/lang/String;
+       5: invokestatic  #251                // Method com/google/common/collect/Maps.newHashMap:()Ljava/util/HashMap;
+       8: putstatic     #32                 // Field partTextureRestriction:Ljava/util/Map;
+      11: return
+}

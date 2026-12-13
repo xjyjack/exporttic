@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Implementation-Title: exporttic
+License: MIT
+Implementation-Version: 1.0.0
+Specification-Vendor: exporttic
+Specification-Title: exporttic
+License-URL: https://opensource.org/licenses/MIT
+Specification-Version: 1
+Implementation-Vendor: exporttic
+

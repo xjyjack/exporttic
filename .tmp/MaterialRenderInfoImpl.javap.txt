@@ -1,0 +1,160 @@
+Compiled from "MaterialRenderInfo.java"
+public abstract class slimeknights.tconstruct.library.client.MaterialRenderInfo$AbstractMaterialRenderInfo implements slimeknights.tconstruct.library.client.MaterialRenderInfo {
+  private java.lang.String suffix;
+
+  public slimeknights.tconstruct.library.client.MaterialRenderInfo$AbstractMaterialRenderInfo();
+    Code:
+       0: aload_0
+       1: invokespecial #14                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public boolean isStitched();
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public boolean useVertexColoring();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public int getVertexColor();
+    Code:
+       0: iconst_m1
+       1: ireturn
+
+  public java.lang.String getTextureSuffix();
+    Code:
+       0: aload_0
+       1: getfield      #25                 // Field suffix:Ljava/lang/String;
+       4: areturn
+
+  public slimeknights.tconstruct.library.client.MaterialRenderInfo setTextureSuffix(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #25                 // Field suffix:Ljava/lang/String;
+       5: aload_0
+       6: areturn
+}
+Compiled from "MaterialRenderInfo.java"
+public class slimeknights.tconstruct.library.client.MaterialRenderInfo$Default extends slimeknights.tconstruct.library.client.MaterialRenderInfo$AbstractMaterialRenderInfo {
+  public final int color;
+
+  public slimeknights.tconstruct.library.client.MaterialRenderInfo$Default(int);
+    Code:
+       0: aload_0
+       1: invokespecial #16                 // Method slimeknights/tconstruct/library/client/MaterialRenderInfo$AbstractMaterialRenderInfo."<init>":()V
+       4: aload_0
+       5: iload_1
+       6: putfield      #18                 // Field color:I
+       9: return
+
+  public net.minecraft.client.renderer.texture.TextureAtlasSprite getTexture(net.minecraft.util.ResourceLocation, java.lang.String);
+    Code:
+       0: aload_1
+       1: invokestatic  #28                 // Method slimeknights/tconstruct/library/client/texture/TinkerTexture.loadManually:(Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+       4: areturn
+
+  public boolean isStitched();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public boolean useVertexColoring();
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public int getVertexColor();
+    Code:
+       0: aload_0
+       1: getfield      #18                 // Field color:I
+       4: ireturn
+}
+Compiled from "MaterialRenderInfo.java"
+public class slimeknights.tconstruct.library.client.MaterialRenderInfo$BlockTexture extends slimeknights.tconstruct.library.client.MaterialRenderInfo$AbstractMaterialRenderInfo {
+  protected net.minecraft.util.ResourceLocation texturePath;
+
+  public slimeknights.tconstruct.library.client.MaterialRenderInfo$BlockTexture(net.minecraft.util.ResourceLocation);
+    Code:
+       0: aload_0
+       1: invokespecial #16                 // Method slimeknights/tconstruct/library/client/MaterialRenderInfo$AbstractMaterialRenderInfo."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #18                 // Field texturePath:Lnet/minecraft/util/ResourceLocation;
+       9: return
+
+  public net.minecraft.client.renderer.texture.TextureAtlasSprite getTexture(net.minecraft.util.ResourceLocation, java.lang.String);
+    Code:
+       0: invokestatic  #28                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       3: invokevirtual #32                 // Method net/minecraft/client/Minecraft.func_147117_R:()Lnet/minecraft/client/renderer/texture/TextureMap;
+       6: aload_0
+       7: getfield      #18                 // Field texturePath:Lnet/minecraft/util/ResourceLocation;
+      10: invokevirtual #38                 // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      13: invokevirtual #44                 // Method net/minecraft/client/renderer/texture/TextureMap.getTextureExtry:(Ljava/lang/String;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+      16: astore_3
+      17: aload_3
+      18: ifnonnull     29
+      21: aload_0
+      22: getfield      #18                 // Field texturePath:Lnet/minecraft/util/ResourceLocation;
+      25: invokestatic  #50                 // Method slimeknights/tconstruct/library/client/texture/TinkerTexture.loadManually:(Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+      28: astore_3
+      29: new           #54                 // class slimeknights/tconstruct/library/client/texture/TextureColoredTexture
+      32: dup
+      33: new           #34                 // class net/minecraft/util/ResourceLocation
+      36: dup
+      37: aload_3
+      38: invokevirtual #57                 // Method net/minecraft/client/renderer/texture/TextureAtlasSprite.func_94215_i:()Ljava/lang/String;
+      41: invokespecial #60                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+      44: aload_1
+      45: aload_2
+      46: invokespecial #63                 // Method slimeknights/tconstruct/library/client/texture/TextureColoredTexture."<init>":(Lnet/minecraft/util/ResourceLocation;Lnet/minecraft/util/ResourceLocation;Ljava/lang/String;)V
+      49: astore        4
+      51: aload         4
+      53: iconst_0
+      54: putfield      #67                 // Field slimeknights/tconstruct/library/client/texture/TextureColoredTexture.stencil:Z
+      57: aload         4
+      59: areturn
+}
+Compiled from "MaterialRenderInfo.java"
+public class slimeknights.tconstruct.library.client.MaterialRenderInfo$AnimatedTexture extends slimeknights.tconstruct.library.client.MaterialRenderInfo$AbstractMaterialRenderInfo {
+  protected java.lang.String texturePath;
+
+  public slimeknights.tconstruct.library.client.MaterialRenderInfo$AnimatedTexture(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokespecial #16                 // Method slimeknights/tconstruct/library/client/MaterialRenderInfo$AbstractMaterialRenderInfo."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #18                 // Field texturePath:Ljava/lang/String;
+       9: return
+
+  public net.minecraft.client.renderer.texture.TextureAtlasSprite getTexture(net.minecraft.util.ResourceLocation, java.lang.String);
+    Code:
+       0: invokestatic  #28                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       3: invokevirtual #32                 // Method net/minecraft/client/Minecraft.func_147117_R:()Lnet/minecraft/client/renderer/texture/TextureMap;
+       6: aload_0
+       7: getfield      #18                 // Field texturePath:Ljava/lang/String;
+      10: invokevirtual #38                 // Method net/minecraft/client/renderer/texture/TextureMap.getTextureExtry:(Ljava/lang/String;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+      13: astore_3
+      14: aload_3
+      15: ifnonnull     28
+      18: invokestatic  #28                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      21: invokevirtual #32                 // Method net/minecraft/client/Minecraft.func_147117_R:()Lnet/minecraft/client/renderer/texture/TextureMap;
+      24: invokevirtual #42                 // Method net/minecraft/client/renderer/texture/TextureMap.func_174944_f:()Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+      27: astore_3
+      28: new           #46                 // class slimeknights/tconstruct/library/client/texture/AnimatedColoredTexture
+      31: dup
+      32: new           #48                 // class net/minecraft/util/ResourceLocation
+      35: dup
+      36: aload_3
+      37: invokevirtual #52                 // Method net/minecraft/client/renderer/texture/TextureAtlasSprite.func_94215_i:()Ljava/lang/String;
+      40: invokespecial #54                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+      43: aload_1
+      44: aload_2
+      45: invokespecial #57                 // Method slimeknights/tconstruct/library/client/texture/AnimatedColoredTexture."<init>":(Lnet/minecraft/util/ResourceLocation;Lnet/minecraft/util/ResourceLocation;Ljava/lang/String;)V
+      48: astore        4
+      50: aload         4
+      52: areturn
+}

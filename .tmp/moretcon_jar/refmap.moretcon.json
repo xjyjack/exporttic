@@ -1,0 +1,40 @@
+{
+  "mappings": {
+    "com/existingeevee/moretcon/mixin/early/client/MixinItemRenderer": {
+      "renderOverlays(F)V": "Lnet/minecraft/client/renderer/ItemRenderer;func_78447_b(F)V"
+    },
+    "com/existingeevee/moretcon/mixin/early/client/MixinRenderItem": {
+      "renderItemModelIntoGUI": "Lnet/minecraft/client/renderer/RenderItem;func_191962_a(Lnet/minecraft/item/ItemStack;IILnet/minecraft/client/renderer/block/model/IBakedModel;)V"
+    },
+    "com/existingeevee/moretcon/mixin/early/common/MixinEntity": {
+      "setOnFireFromLava": "Lnet/minecraft/entity/Entity;func_70044_A()V"
+    },
+    "com/existingeevee/moretcon/mixin/early/common/MixinForgeHooks": {
+      "Lnet/minecraft/item/Item;onItemUse(Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Lnet/minecraft/util/EnumActionResult;": "Lnet/minecraft/item/Item;func_180614_a(Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Lnet/minecraft/util/EnumActionResult;"
+    },
+    "com/existingeevee/moretcon/mixin/early/common/MixinItemStack": {
+      "Lnet/minecraft/item/Item;onItemUse(Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Lnet/minecraft/util/EnumActionResult;": "Lnet/minecraft/item/Item;func_180614_a(Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Lnet/minecraft/util/EnumActionResult;",
+      "onItemUse": "Lnet/minecraft/item/ItemStack;func_179546_a(Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Lnet/minecraft/util/EnumActionResult;"
+    }
+  },
+  "data": {
+    "searge": {
+      "com/existingeevee/moretcon/mixin/early/client/MixinItemRenderer": {
+        "renderOverlays(F)V": "Lnet/minecraft/client/renderer/ItemRenderer;func_78447_b(F)V"
+      },
+      "com/existingeevee/moretcon/mixin/early/client/MixinRenderItem": {
+        "renderItemModelIntoGUI": "Lnet/minecraft/client/renderer/RenderItem;func_191962_a(Lnet/minecraft/item/ItemStack;IILnet/minecraft/client/renderer/block/model/IBakedModel;)V"
+      },
+      "com/existingeevee/moretcon/mixin/early/common/MixinEntity": {
+        "setOnFireFromLava": "Lnet/minecraft/entity/Entity;func_70044_A()V"
+      },
+      "com/existingeevee/moretcon/mixin/early/common/MixinForgeHooks": {
+        "Lnet/minecraft/item/Item;onItemUse(Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Lnet/minecraft/util/EnumActionResult;": "Lnet/minecraft/item/Item;func_180614_a(Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Lnet/minecraft/util/EnumActionResult;"
+      },
+      "com/existingeevee/moretcon/mixin/early/common/MixinItemStack": {
+        "Lnet/minecraft/item/Item;onItemUse(Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Lnet/minecraft/util/EnumActionResult;": "Lnet/minecraft/item/Item;func_180614_a(Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Lnet/minecraft/util/EnumActionResult;",
+        "onItemUse": "Lnet/minecraft/item/ItemStack;func_179546_a(Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Lnet/minecraft/util/EnumActionResult;"
+      }
+    }
+  }
+}

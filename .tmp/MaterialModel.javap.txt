@@ -1,0 +1,225 @@
+Compiled from "MaterialModel.java"
+public class slimeknights.tconstruct.library.client.model.MaterialModel implements slimeknights.tconstruct.library.client.model.IPatternOffset,net.minecraftforge.client.model.IModel {
+  protected final int offsetX;
+
+  protected final int offsetY;
+
+  private final com.google.common.collect.ImmutableList<net.minecraft.util.ResourceLocation> textures;
+
+  public slimeknights.tconstruct.library.client.model.MaterialModel(com.google.common.collect.ImmutableList<net.minecraft.util.ResourceLocation>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iconst_0
+       3: iconst_0
+       4: invokespecial #36                 // Method "<init>":(Lcom/google/common/collect/ImmutableList;II)V
+       7: return
+
+  public slimeknights.tconstruct.library.client.model.MaterialModel(com.google.common.collect.ImmutableList<net.minecraft.util.ResourceLocation>, int, int);
+    Code:
+       0: aload_0
+       1: invokespecial #42                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #44                 // Field textures:Lcom/google/common/collect/ImmutableList;
+       9: aload_0
+      10: iload_2
+      11: putfield      #46                 // Field offsetX:I
+      14: aload_0
+      15: iload_3
+      16: putfield      #48                 // Field offsetY:I
+      19: return
+
+  public net.minecraft.client.renderer.block.model.IBakedModel bake(net.minecraftforge.common.model.IModelState, net.minecraft.client.renderer.vertex.VertexFormat, java.util.function.Function<net.minecraft.util.ResourceLocation, net.minecraft.client.renderer.texture.TextureAtlasSprite>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: aload_3
+       4: invokevirtual #55                 // Method bakeIt:(Lnet/minecraftforge/common/model/IModelState;Lnet/minecraft/client/renderer/vertex/VertexFormat;Ljava/util/function/Function;)Lslimeknights/tconstruct/library/client/model/BakedMaterialModel;
+       7: areturn
+
+  public slimeknights.tconstruct.library.client.model.BakedMaterialModel bakeIt(net.minecraftforge.common.model.IModelState, net.minecraft.client.renderer.vertex.VertexFormat, java.util.function.Function<net.minecraft.util.ResourceLocation, net.minecraft.client.renderer.texture.TextureAtlasSprite>);
+    Code:
+       0: aload_0
+       1: getfield      #46                 // Field offsetX:I
+       4: ifne          14
+       7: aload_0
+       8: getfield      #48                 // Field offsetY:I
+      11: ifeq          61
+      14: new           #65                 // class net/minecraftforge/client/model/ModelStateComposition
+      17: dup
+      18: aload_1
+      19: new           #67                 // class net/minecraftforge/common/model/TRSRTransformation
+      22: dup
+      23: new           #69                 // class javax/vecmath/Vector3f
+      26: dup
+      27: aload_0
+      28: getfield      #46                 // Field offsetX:I
+      31: i2f
+      32: ldc           #70                 // float 16.0f
+      34: fdiv
+      35: aload_0
+      36: getfield      #48                 // Field offsetY:I
+      39: ineg
+      40: i2f
+      41: ldc           #70                 // float 16.0f
+      43: fdiv
+      44: fconst_0
+      45: invokespecial #73                 // Method javax/vecmath/Vector3f."<init>":(FFF)V
+      48: aconst_null
+      49: aconst_null
+      50: aconst_null
+      51: invokespecial #76                 // Method net/minecraftforge/common/model/TRSRTransformation."<init>":(Ljavax/vecmath/Vector3f;Ljavax/vecmath/Quat4f;Ljavax/vecmath/Vector3f;Ljavax/vecmath/Quat4f;)V
+      54: invokestatic  #80                 // Method net/minecraftforge/common/model/TRSRTransformation.blockCenterToCorner:(Lnet/minecraftforge/common/model/TRSRTransformation;)Lnet/minecraftforge/common/model/TRSRTransformation;
+      57: invokespecial #83                 // Method net/minecraftforge/client/model/ModelStateComposition."<init>":(Lnet/minecraftforge/common/model/IModelState;Lnet/minecraftforge/common/model/IModelState;)V
+      60: astore_1
+      61: aload_1
+      62: invokestatic  #89                 // Method net/minecraftforge/client/model/PerspectiveMapWrapper.getTransforms:(Lnet/minecraftforge/common/model/IModelState;)Lcom/google/common/collect/ImmutableMap;
+      65: astore        4
+      67: new           #91                 // class net/minecraftforge/client/model/ItemLayerModel
+      70: dup
+      71: aload_0
+      72: getfield      #44                 // Field textures:Lcom/google/common/collect/ImmutableList;
+      75: invokespecial #93                 // Method net/minecraftforge/client/model/ItemLayerModel."<init>":(Lcom/google/common/collect/ImmutableList;)V
+      78: aload_1
+      79: aload_2
+      80: aload_3
+      81: invokevirtual #95                 // Method net/minecraftforge/client/model/ItemLayerModel.bake:(Lnet/minecraftforge/common/model/IModelState;Lnet/minecraft/client/renderer/vertex/VertexFormat;Ljava/util/function/Function;)Lnet/minecraft/client/renderer/block/model/IBakedModel;
+      84: astore        5
+      86: new           #97                 // class slimeknights/tconstruct/library/client/model/BakedMaterialModel
+      89: dup
+      90: aload         5
+      92: aload         4
+      94: invokespecial #100                // Method slimeknights/tconstruct/library/client/model/BakedMaterialModel."<init>":(Lnet/minecraft/client/renderer/block/model/IBakedModel;Lcom/google/common/collect/ImmutableMap;)V
+      97: astore        6
+      99: aload         5
+     101: invokeinterface #106,  1          // InterfaceMethod net/minecraft/client/renderer/block/model/IBakedModel.func_177554_e:()Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+     106: invokevirtual #112                // Method net/minecraft/client/renderer/texture/TextureAtlasSprite.func_94215_i:()Ljava/lang/String;
+     109: astore        7
+     111: getstatic     #118                // Field slimeknights/tconstruct/library/client/CustomTextureCreator.sprites:Ljava/util/Map;
+     114: aload         7
+     116: invokeinterface #122,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+     121: checkcast     #13                 // class java/util/Map
+     124: astore        8
+     126: aload         8
+     128: ifnull        369
+     131: aload         8
+     133: invokeinterface #126,  1          // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+     138: invokeinterface #132,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+     143: astore        9
+     145: aload         9
+     147: invokeinterface #148,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     152: ifeq          369
+     155: aload         9
+     157: invokeinterface #152,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     162: checkcast     #11                 // class java/util/Map$Entry
+     165: astore        10
+     167: aload         10
+     169: invokeinterface #155,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+     174: checkcast     #142                // class java/lang/String
+     177: invokestatic  #161                // Method slimeknights/tconstruct/library/TinkerRegistry.getMaterial:(Ljava/lang/String;)Lslimeknights/tconstruct/library/materials/Material;
+     180: astore        11
+     182: getstatic     #165                // Field net/minecraftforge/client/model/ItemLayerModel.INSTANCE:Lnet/minecraftforge/client/model/ItemLayerModel;
+     185: ldc           #167                // String layer0
+     187: aload         10
+     189: invokeinterface #170,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+     194: checkcast     #108                // class net/minecraft/client/renderer/texture/TextureAtlasSprite
+     197: invokevirtual #112                // Method net/minecraft/client/renderer/texture/TextureAtlasSprite.func_94215_i:()Ljava/lang/String;
+     200: invokestatic  #174                // Method com/google/common/collect/ImmutableMap.of:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap;
+     203: invokevirtual #178                // Method net/minecraftforge/client/model/ItemLayerModel.retexture:(Lcom/google/common/collect/ImmutableMap;)Lnet/minecraftforge/client/model/ItemLayerModel;
+     206: astore        12
+     208: aload         12
+     210: aload_1
+     211: aload_2
+     212: aload_3
+     213: invokeinterface #179,  4          // InterfaceMethod net/minecraftforge/client/model/IModel.bake:(Lnet/minecraftforge/common/model/IModelState;Lnet/minecraft/client/renderer/vertex/VertexFormat;Ljava/util/function/Function;)Lnet/minecraft/client/renderer/block/model/IBakedModel;
+     218: astore        13
+     220: aload         11
+     222: getfield      #185                // Field slimeknights/tconstruct/library/materials/Material.renderInfo:Lslimeknights/tconstruct/library/client/MaterialRenderInfo;
+     225: invokeinterface #190,  1          // InterfaceMethod slimeknights/tconstruct/library/client/MaterialRenderInfo.useVertexColoring:()Z
+     230: ifeq          357
+     233: new           #192                // class java/lang/StringBuilder
+     236: dup
+     237: invokespecial #193                // Method java/lang/StringBuilder."<init>":()V
+     240: aload         7
+     242: invokevirtual #197                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     245: ldc           #199                // String _
+     247: invokevirtual #197                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     250: aload         11
+     252: getfield      #203                // Field slimeknights/tconstruct/library/materials/Material.identifier:Ljava/lang/String;
+     255: invokevirtual #197                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     258: invokevirtual #206                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     261: invokestatic  #210                // Method slimeknights/tconstruct/library/client/CustomTextureCreator.exists:(Ljava/lang/String;)Z
+     264: ifne          357
+     267: aload         11
+     269: getfield      #185                // Field slimeknights/tconstruct/library/materials/Material.renderInfo:Lslimeknights/tconstruct/library/client/MaterialRenderInfo;
+     272: invokeinterface #214,  1          // InterfaceMethod slimeknights/tconstruct/library/client/MaterialRenderInfo.getVertexColor:()I
+     277: istore        14
+     279: invokestatic  #218                // Method com/google/common/collect/ImmutableList.builder:()Lcom/google/common/collect/ImmutableList$Builder;
+     282: astore        15
+     284: aload         13
+     286: aconst_null
+     287: aconst_null
+     288: lconst_0
+     289: invokeinterface #222,  5          // InterfaceMethod net/minecraft/client/renderer/block/model/IBakedModel.func_188616_a:(Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/util/EnumFacing;J)Ljava/util/List;
+     294: invokeinterface #225,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     299: astore        16
+     301: aload         16
+     303: invokeinterface #148,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     308: ifeq          339
+     311: aload         16
+     313: invokeinterface #152,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     318: checkcast     #227                // class net/minecraft/client/renderer/block/model/BakedQuad
+     321: astore        17
+     323: aload         15
+     325: iload         14
+     327: aload         17
+     329: invokestatic  #233                // Method slimeknights/tconstruct/library/client/model/ModelHelper.colorQuad:(ILnet/minecraft/client/renderer/block/model/BakedQuad;)Lnet/minecraft/client/renderer/block/model/BakedQuad;
+     332: invokevirtual #237                // Method com/google/common/collect/ImmutableList$Builder.add:(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList$Builder;
+     335: pop
+     336: goto          301
+     339: new           #239                // class slimeknights/tconstruct/library/client/model/BakedSimpleItem
+     342: dup
+     343: aload         15
+     345: invokevirtual #243                // Method com/google/common/collect/ImmutableList$Builder.build:()Lcom/google/common/collect/ImmutableList;
+     348: aload         4
+     350: aload         13
+     352: invokespecial #246                // Method slimeknights/tconstruct/library/client/model/BakedSimpleItem."<init>":(Lcom/google/common/collect/ImmutableList;Lcom/google/common/collect/ImmutableMap;Lnet/minecraft/client/renderer/block/model/IBakedModel;)V
+     355: astore        13
+     357: aload         6
+     359: aload         11
+     361: aload         13
+     363: invokevirtual #250                // Method slimeknights/tconstruct/library/client/model/BakedMaterialModel.addMaterialModel:(Lslimeknights/tconstruct/library/materials/Material;Lnet/minecraft/client/renderer/block/model/IBakedModel;)V
+     366: goto          145
+     369: aload         6
+     371: areturn
+
+  public java.util.Collection<net.minecraft.util.ResourceLocation> getDependencies();
+    Code:
+       0: invokestatic  #278                // Method com/google/common/collect/ImmutableList.of:()Lcom/google/common/collect/ImmutableList;
+       3: areturn
+
+  public java.util.Collection<net.minecraft.util.ResourceLocation> getTextures();
+    Code:
+       0: aload_0
+       1: getfield      #44                 // Field textures:Lcom/google/common/collect/ImmutableList;
+       4: areturn
+
+  public net.minecraftforge.common.model.IModelState getDefaultState();
+    Code:
+       0: getstatic     #284                // Field slimeknights/tconstruct/library/client/model/ModelHelper.DEFAULT_ITEM_STATE:Lnet/minecraftforge/common/model/IModelState;
+       3: areturn
+
+  public int getXOffset();
+    Code:
+       0: aload_0
+       1: getfield      #46                 // Field offsetX:I
+       4: ireturn
+
+  public int getYOffset();
+    Code:
+       0: aload_0
+       1: getfield      #48                 // Field offsetY:I
+       4: ireturn
+}

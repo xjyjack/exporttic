@@ -1,0 +1,504 @@
+Compiled from "ModelHelper.java"
+public class slimeknights.tconstruct.library.client.model.ModelHelper extends slimeknights.mantle.client.ModelHelper {
+  public static final net.minecraft.util.EnumFacing[] MODEL_SIDES;
+
+  private static final com.google.gson.Gson GSON;
+
+  public slimeknights.tconstruct.library.client.model.ModelHelper();
+    Code:
+       0: aload_0
+       1: invokespecial #51                 // Method slimeknights/mantle/client/ModelHelper."<init>":()V
+       4: return
+
+  public static net.minecraft.client.renderer.block.model.IBakedModel getBakedModelForItem(net.minecraft.item.ItemStack, net.minecraft.world.World, net.minecraft.entity.EntityLivingBase);
+    Code:
+       0: invokestatic  #61                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       3: invokevirtual #65                 // Method net/minecraft/client/Minecraft.func_175599_af:()Lnet/minecraft/client/renderer/RenderItem;
+       6: aload_0
+       7: aload_1
+       8: aload_2
+       9: invokevirtual #70                 // Method net/minecraft/client/renderer/RenderItem.func_184393_a:(Lnet/minecraft/item/ItemStack;Lnet/minecraft/world/World;Lnet/minecraft/entity/EntityLivingBase;)Lnet/minecraft/client/renderer/block/model/IBakedModel;
+      12: astore_3
+      13: aload_3
+      14: ifnull        26
+      17: aload_3
+      18: invokeinterface #76,  1           // InterfaceMethod net/minecraft/client/renderer/block/model/IBakedModel.func_188618_c:()Z
+      23: ifeq          45
+      26: invokestatic  #61                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      29: invokevirtual #65                 // Method net/minecraft/client/Minecraft.func_175599_af:()Lnet/minecraft/client/renderer/RenderItem;
+      32: invokevirtual #80                 // Method net/minecraft/client/renderer/RenderItem.func_175037_a:()Lnet/minecraft/client/renderer/ItemModelMesher;
+      35: invokevirtual #86                 // Method net/minecraft/client/renderer/ItemModelMesher.func_178083_a:()Lnet/minecraft/client/renderer/block/model/ModelManager;
+      38: invokevirtual #92                 // Method net/minecraft/client/renderer/block/model/ModelManager.func_174951_a:()Lnet/minecraft/client/renderer/block/model/IBakedModel;
+      41: astore_3
+      42: goto          55
+      45: new           #94                 // class slimeknights/tconstruct/shared/client/BakedColoredItemModel
+      48: dup
+      49: aload_0
+      50: aload_3
+      51: invokespecial #97                 // Method slimeknights/tconstruct/shared/client/BakedColoredItemModel."<init>":(Lnet/minecraft/item/ItemStack;Lnet/minecraft/client/renderer/block/model/IBakedModel;)V
+      54: astore_3
+      55: aload_3
+      56: areturn
+
+  public static java.io.Reader getReaderForResource(net.minecraft.util.ResourceLocation) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: invokestatic  #61                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       4: invokevirtual #113                // Method net/minecraft/client/Minecraft.func_110442_L:()Lnet/minecraft/client/resources/IResourceManager;
+       7: invokestatic  #116                // Method getReaderForResource:(Lnet/minecraft/util/ResourceLocation;Lnet/minecraft/client/resources/IResourceManager;)Ljava/io/Reader;
+      10: areturn
+
+  public static java.io.Reader getReaderForResource(net.minecraft.util.ResourceLocation, net.minecraft.client.resources.IResourceManager) throws java.io.IOException;
+    Code:
+       0: new           #120                // class net/minecraft/util/ResourceLocation
+       3: dup
+       4: aload_0
+       5: invokevirtual #124                // Method net/minecraft/util/ResourceLocation.func_110624_b:()Ljava/lang/String;
+       8: new           #126                // class java/lang/StringBuilder
+      11: dup
+      12: invokespecial #127                // Method java/lang/StringBuilder."<init>":()V
+      15: aload_0
+      16: invokevirtual #130                // Method net/minecraft/util/ResourceLocation.func_110623_a:()Ljava/lang/String;
+      19: invokevirtual #134                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      22: ldc           #136                // String .json
+      24: invokevirtual #134                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      27: invokevirtual #139                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      30: invokespecial #142                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      33: astore_2
+      34: aload_1
+      35: aload_2
+      36: invokeinterface #148,  2          // InterfaceMethod net/minecraft/client/resources/IResourceManager.func_110536_a:(Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/client/resources/IResource;
+      41: astore_3
+      42: new           #150                // class java/io/BufferedReader
+      45: dup
+      46: new           #152                // class java/io/InputStreamReader
+      49: dup
+      50: aload_3
+      51: invokeinterface #158,  1          // InterfaceMethod net/minecraft/client/resources/IResource.func_110527_b:()Ljava/io/InputStream;
+      56: getstatic     #164                // Field com/google/common/base/Charsets.UTF_8:Ljava/nio/charset/Charset;
+      59: invokespecial #167                // Method java/io/InputStreamReader."<init>":(Ljava/io/InputStream;Ljava/nio/charset/Charset;)V
+      62: invokespecial #170                // Method java/io/BufferedReader."<init>":(Ljava/io/Reader;)V
+      65: areturn
+
+  public static java.util.Map<java.lang.String, java.lang.String> loadTexturesFromJson(net.minecraft.util.ResourceLocation) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: invokestatic  #180                // Method getReaderForResource:(Lnet/minecraft/util/ResourceLocation;)Ljava/io/Reader;
+       4: astore_1
+       5: getstatic     #182                // Field GSON:Lcom/google/gson/Gson;
+       8: aload_1
+       9: getstatic     #188                // Field slimeknights/tconstruct/library/client/model/format/ModelTextureDeserializer.TYPE:Ljava/lang/reflect/Type;
+      12: invokevirtual #194                // Method com/google/gson/Gson.fromJson:(Ljava/io/Reader;Ljava/lang/reflect/Type;)Ljava/lang/Object;
+      15: checkcast     #33                 // class java/util/Map
+      18: astore_2
+      19: aload_1
+      20: invokestatic  #199                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Reader;)V
+      23: aload_2
+      24: areturn
+      25: astore_3
+      26: aload_1
+      27: invokestatic  #199                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Reader;)V
+      30: aload_3
+      31: athrow
+    Exception table:
+       from    to  target type
+           5    19    25   any
+
+  public static slimeknights.tconstruct.library.client.model.format.Offset loadOffsetFromJson(net.minecraft.util.ResourceLocation) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: invokestatic  #180                // Method getReaderForResource:(Lnet/minecraft/util/ResourceLocation;)Ljava/io/Reader;
+       4: astore_1
+       5: getstatic     #182                // Field GSON:Lcom/google/gson/Gson;
+       8: aload_1
+       9: getstatic     #208                // Field slimeknights/tconstruct/library/client/model/format/Offset$OffsetDeserializer.TYPE:Ljava/lang/reflect/Type;
+      12: invokevirtual #194                // Method com/google/gson/Gson.fromJson:(Ljava/io/Reader;Ljava/lang/reflect/Type;)Ljava/lang/Object;
+      15: checkcast     #13                 // class slimeknights/tconstruct/library/client/model/format/Offset
+      18: astore_2
+      19: aload_1
+      20: invokestatic  #199                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Reader;)V
+      23: aload_2
+      24: areturn
+      25: astore_3
+      26: aload_1
+      27: invokestatic  #199                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Reader;)V
+      30: aload_3
+      31: athrow
+    Exception table:
+       from    to  target type
+           5    19    25   any
+
+  public static slimeknights.tconstruct.library.client.model.format.AmmoPosition loadAmmoPositionFromJson(net.minecraft.util.ResourceLocation) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: invokestatic  #180                // Method getReaderForResource:(Lnet/minecraft/util/ResourceLocation;)Ljava/io/Reader;
+       4: astore_1
+       5: getstatic     #182                // Field GSON:Lcom/google/gson/Gson;
+       8: aload_1
+       9: getstatic     #211                // Field slimeknights/tconstruct/library/client/model/format/AmmoPosition$AmmoPositionDeserializer.TYPE:Ljava/lang/reflect/Type;
+      12: invokevirtual #194                // Method com/google/gson/Gson.fromJson:(Ljava/io/Reader;Ljava/lang/reflect/Type;)Ljava/lang/Object;
+      15: checkcast     #18                 // class slimeknights/tconstruct/library/client/model/format/AmmoPosition
+      18: astore_2
+      19: aload_1
+      20: invokestatic  #199                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Reader;)V
+      23: aload_2
+      24: areturn
+      25: astore_3
+      26: aload_1
+      27: invokestatic  #199                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Reader;)V
+      30: aload_3
+      31: athrow
+    Exception table:
+       from    to  target type
+           5    19    25   any
+
+  public static com.google.common.collect.ImmutableList<slimeknights.tconstruct.library.client.model.format.ToolModelOverride> loadToolModelOverridesFromJson(net.minecraft.util.ResourceLocation) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: invokestatic  #180                // Method getReaderForResource:(Lnet/minecraft/util/ResourceLocation;)Ljava/io/Reader;
+       4: astore_1
+       5: getstatic     #182                // Field GSON:Lcom/google/gson/Gson;
+       8: aload_1
+       9: getstatic     #215                // Field slimeknights/tconstruct/library/client/model/format/ToolModelOverride$ToolModelOverrideListDeserializer.TYPE:Ljava/lang/reflect/Type;
+      12: invokevirtual #194                // Method com/google/gson/Gson.fromJson:(Ljava/io/Reader;Ljava/lang/reflect/Type;)Ljava/lang/Object;
+      15: checkcast     #43                 // class com/google/common/collect/ImmutableList
+      18: astore_2
+      19: aload_1
+      20: invokestatic  #199                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Reader;)V
+      23: aload_2
+      24: areturn
+      25: astore_3
+      26: aload_1
+      27: invokestatic  #199                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Reader;)V
+      30: aload_3
+      31: athrow
+    Exception table:
+       from    to  target type
+           5    19    25   any
+
+  public static com.google.common.collect.ImmutableMap<net.minecraft.client.renderer.block.model.ItemCameraTransforms$TransformType, net.minecraftforge.common.model.TRSRTransformation> loadTransformFromJson(net.minecraft.util.ResourceLocation) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: ldc           #220                // String display
+       3: invokestatic  #223                // Method loadTransformFromJson:(Lnet/minecraft/util/ResourceLocation;Ljava/lang/String;)Lcom/google/common/collect/ImmutableMap;
+       6: areturn
+
+  public static com.google.common.collect.ImmutableMap<net.minecraft.client.renderer.block.model.ItemCameraTransforms$TransformType, net.minecraftforge.common.model.TRSRTransformation> loadTransformFromJson(net.minecraft.util.ResourceLocation, java.lang.String) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: invokestatic  #180                // Method getReaderForResource:(Lnet/minecraft/util/ResourceLocation;)Ljava/io/Reader;
+       4: astore_2
+       5: aload_1
+       6: putstatic     #230                // Field slimeknights/tconstruct/library/client/model/format/TransformDeserializer.tag:Ljava/lang/String;
+       9: getstatic     #182                // Field GSON:Lcom/google/gson/Gson;
+      12: aload_2
+      13: getstatic     #231                // Field slimeknights/tconstruct/library/client/model/format/TransformDeserializer.TYPE:Ljava/lang/reflect/Type;
+      16: invokevirtual #194                // Method com/google/gson/Gson.fromJson:(Ljava/io/Reader;Ljava/lang/reflect/Type;)Ljava/lang/Object;
+      19: checkcast     #28                 // class com/google/common/collect/ImmutableMap
+      22: astore_3
+      23: invokestatic  #235                // Method com/google/common/collect/ImmutableMap.builder:()Lcom/google/common/collect/ImmutableMap$Builder;
+      26: astore        4
+      28: aload_3
+      29: invokevirtual #239                // Method com/google/common/collect/ImmutableMap.entrySet:()Lcom/google/common/collect/ImmutableSet;
+      32: invokevirtual #245                // Method com/google/common/collect/ImmutableSet.iterator:()Lcom/google/common/collect/UnmodifiableIterator;
+      35: astore        5
+      37: aload         5
+      39: invokeinterface #252,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      44: ifeq          107
+      47: aload         5
+      49: invokeinterface #256,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      54: checkcast     #31                 // class java/util/Map$Entry
+      57: astore        6
+      59: aload         6
+      61: invokeinterface #259,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+      66: checkcast     #261                // class net/minecraftforge/common/model/TRSRTransformation
+      69: invokestatic  #265                // Method net/minecraftforge/common/model/TRSRTransformation.identity:()Lnet/minecraftforge/common/model/TRSRTransformation;
+      72: invokevirtual #269                // Method net/minecraftforge/common/model/TRSRTransformation.equals:(Ljava/lang/Object;)Z
+      75: ifne          104
+      78: aload         4
+      80: aload         6
+      82: invokeinterface #272,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+      87: checkcast     #36                 // class net/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType
+      90: aload         6
+      92: invokeinterface #259,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+      97: checkcast     #261                // class net/minecraftforge/common/model/TRSRTransformation
+     100: invokevirtual #276                // Method com/google/common/collect/ImmutableMap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
+     103: pop
+     104: goto          37
+     107: aload         4
+     109: invokevirtual #280                // Method com/google/common/collect/ImmutableMap$Builder.build:()Lcom/google/common/collect/ImmutableMap;
+     112: astore        5
+     114: aload_2
+     115: invokestatic  #199                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Reader;)V
+     118: aload         5
+     120: areturn
+     121: astore        7
+     123: aload_2
+     124: invokestatic  #199                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Reader;)V
+     127: aload         7
+     129: athrow
+    Exception table:
+       from    to  target type
+           5   114   121   any
+         121   123   121   any
+
+  public static com.google.common.collect.ImmutableMap<net.minecraft.client.renderer.block.model.ItemCameraTransforms$TransformType, net.minecraftforge.common.model.TRSRTransformation> loadTransformFromJsonBackup(net.minecraft.util.ResourceLocation) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: invokestatic  #180                // Method getReaderForResource:(Lnet/minecraft/util/ResourceLocation;)Ljava/io/Reader;
+       4: astore_1
+       5: aload_1
+       6: invokestatic  #295                // Method net/minecraft/client/renderer/block/model/ModelBlock.func_178307_a:(Ljava/io/Reader;)Lnet/minecraft/client/renderer/block/model/ModelBlock;
+       9: astore_2
+      10: aload_2
+      11: invokevirtual #299                // Method net/minecraft/client/renderer/block/model/ModelBlock.func_181682_g:()Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms;
+      14: astore_3
+      15: invokestatic  #235                // Method com/google/common/collect/ImmutableMap.builder:()Lcom/google/common/collect/ImmutableMap$Builder;
+      18: astore        4
+      20: invokestatic  #303                // Method net/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType.values:()[Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;
+      23: astore        5
+      25: aload         5
+      27: arraylength
+      28: istore        6
+      30: iconst_0
+      31: istore        7
+      33: iload         7
+      35: iload         6
+      37: if_icmpge     86
+      40: aload         5
+      42: iload         7
+      44: aaload
+      45: astore        8
+      47: aload_3
+      48: aload         8
+      50: invokevirtual #309                // Method net/minecraft/client/renderer/block/model/ItemCameraTransforms.func_181688_b:(Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;)Lnet/minecraft/client/renderer/block/model/ItemTransformVec3f;
+      53: getstatic     #315                // Field net/minecraft/client/renderer/block/model/ItemTransformVec3f.field_178366_a:Lnet/minecraft/client/renderer/block/model/ItemTransformVec3f;
+      56: if_acmpeq     80
+      59: aload         4
+      61: aload         8
+      63: new           #261                // class net/minecraftforge/common/model/TRSRTransformation
+      66: dup
+      67: aload_3
+      68: aload         8
+      70: invokevirtual #309                // Method net/minecraft/client/renderer/block/model/ItemCameraTransforms.func_181688_b:(Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;)Lnet/minecraft/client/renderer/block/model/ItemTransformVec3f;
+      73: invokespecial #318                // Method net/minecraftforge/common/model/TRSRTransformation."<init>":(Lnet/minecraft/client/renderer/block/model/ItemTransformVec3f;)V
+      76: invokevirtual #276                // Method com/google/common/collect/ImmutableMap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
+      79: pop
+      80: iinc          7, 1
+      83: goto          33
+      86: aload         4
+      88: invokevirtual #280                // Method com/google/common/collect/ImmutableMap$Builder.build:()Lcom/google/common/collect/ImmutableMap;
+      91: astore        5
+      93: aload_1
+      94: invokestatic  #199                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Reader;)V
+      97: aload         5
+      99: areturn
+     100: astore        9
+     102: aload_1
+     103: invokestatic  #199                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Reader;)V
+     106: aload         9
+     108: athrow
+    Exception table:
+       from    to  target type
+           5    93   100   any
+         100   102   100   any
+
+  public static com.google.common.collect.ImmutableMap<net.minecraft.client.renderer.block.model.ItemCameraTransforms$TransformType, net.minecraftforge.common.model.TRSRTransformation> getTransforms(net.minecraft.client.renderer.block.model.IBakedModel);
+    Code:
+       0: invokestatic  #235                // Method com/google/common/collect/ImmutableMap.builder:()Lcom/google/common/collect/ImmutableMap$Builder;
+       3: astore_1
+       4: invokestatic  #303                // Method net/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType.values:()[Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;
+       7: astore_2
+       8: aload_2
+       9: arraylength
+      10: istore_3
+      11: iconst_0
+      12: istore        4
+      14: iload         4
+      16: iload_3
+      17: if_icmpge     78
+      20: aload_2
+      21: iload         4
+      23: aaload
+      24: astore        5
+      26: new           #261                // class net/minecraftforge/common/model/TRSRTransformation
+      29: dup
+      30: aload_0
+      31: aload         5
+      33: invokeinterface #331,  2          // InterfaceMethod net/minecraft/client/renderer/block/model/IBakedModel.handlePerspective:(Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;)Lorg/apache/commons/lang3/tuple/Pair;
+      38: invokevirtual #336                // Method org/apache/commons/lang3/tuple/Pair.getRight:()Ljava/lang/Object;
+      41: checkcast     #338                // class javax/vecmath/Matrix4f
+      44: invokespecial #341                // Method net/minecraftforge/common/model/TRSRTransformation."<init>":(Ljavax/vecmath/Matrix4f;)V
+      47: astore        6
+      49: aload         6
+      51: invokestatic  #265                // Method net/minecraftforge/common/model/TRSRTransformation.identity:()Lnet/minecraftforge/common/model/TRSRTransformation;
+      54: invokevirtual #269                // Method net/minecraftforge/common/model/TRSRTransformation.equals:(Ljava/lang/Object;)Z
+      57: ifne          72
+      60: aload_1
+      61: aload         5
+      63: aload         6
+      65: invokestatic  #345                // Method net/minecraftforge/common/model/TRSRTransformation.blockCenterToCorner:(Lnet/minecraftforge/common/model/TRSRTransformation;)Lnet/minecraftforge/common/model/TRSRTransformation;
+      68: invokevirtual #276                // Method com/google/common/collect/ImmutableMap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
+      71: pop
+      72: iinc          4, 1
+      75: goto          14
+      78: aload_1
+      79: invokevirtual #280                // Method com/google/common/collect/ImmutableMap$Builder.build:()Lcom/google/common/collect/ImmutableMap;
+      82: areturn
+
+  public static com.google.common.collect.ImmutableList<net.minecraft.util.ResourceLocation> loadTextureListFromJson(net.minecraft.util.ResourceLocation) throws java.io.IOException;
+    Code:
+       0: invokestatic  #352                // Method com/google/common/collect/ImmutableList.builder:()Lcom/google/common/collect/ImmutableList$Builder;
+       3: astore_1
+       4: aload_0
+       5: invokestatic  #354                // Method loadTexturesFromJson:(Lnet/minecraft/util/ResourceLocation;)Ljava/util/Map;
+       8: invokeinterface #357,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+      13: invokeinterface #362,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      18: astore_2
+      19: aload_2
+      20: invokeinterface #252,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      25: ifeq          54
+      28: aload_2
+      29: invokeinterface #256,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      34: checkcast     #247                // class java/lang/String
+      37: astore_3
+      38: aload_1
+      39: new           #120                // class net/minecraft/util/ResourceLocation
+      42: dup
+      43: aload_3
+      44: invokespecial #365                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+      47: invokevirtual #369                // Method com/google/common/collect/ImmutableList$Builder.add:(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList$Builder;
+      50: pop
+      51: goto          19
+      54: aload_1
+      55: invokevirtual #372                // Method com/google/common/collect/ImmutableList$Builder.build:()Lcom/google/common/collect/ImmutableList;
+      58: areturn
+
+  public static java.lang.Float[] loadLayerRotations(net.minecraft.util.ResourceLocation) throws java.io.IOException;
+    Code:
+       0: new           #379                // class com/google/gson/stream/JsonReader
+       3: dup
+       4: aload_0
+       5: invokestatic  #180                // Method getReaderForResource:(Lnet/minecraft/util/ResourceLocation;)Ljava/io/Reader;
+       8: invokespecial #380                // Method com/google/gson/stream/JsonReader."<init>":(Ljava/io/Reader;)V
+      11: astore_1
+      12: aload_1
+      13: invokevirtual #383                // Method com/google/gson/stream/JsonReader.beginObject:()V
+      16: aload_1
+      17: invokevirtual #384                // Method com/google/gson/stream/JsonReader.hasNext:()Z
+      20: ifeq          63
+      23: ldc_w         #386                // String layerrotation
+      26: aload_1
+      27: invokevirtual #389                // Method com/google/gson/stream/JsonReader.nextName:()Ljava/lang/String;
+      30: invokevirtual #390                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      33: ifeq          56
+      36: getstatic     #182                // Field GSON:Lcom/google/gson/Gson;
+      39: aload_1
+      40: ldc_w         #392                // class "[Ljava/lang/Float;"
+      43: invokevirtual #395                // Method com/google/gson/Gson.fromJson:(Lcom/google/gson/stream/JsonReader;Ljava/lang/reflect/Type;)Ljava/lang/Object;
+      46: checkcast     #392                // class "[Ljava/lang/Float;"
+      49: astore_2
+      50: aload_1
+      51: invokestatic  #398                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Closeable;)V
+      54: aload_2
+      55: areturn
+      56: aload_1
+      57: invokevirtual #401                // Method com/google/gson/stream/JsonReader.skipValue:()V
+      60: goto          16
+      63: aload_1
+      64: invokestatic  #398                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Closeable;)V
+      67: goto          77
+      70: astore_3
+      71: aload_1
+      72: invokestatic  #398                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Closeable;)V
+      75: aload_3
+      76: athrow
+      77: iconst_0
+      78: anewarray     #403                // class java/lang/Float
+      81: areturn
+    Exception table:
+       from    to  target type
+          12    50    70   any
+          56    63    70   any
+
+  public static net.minecraft.util.ResourceLocation getModelLocation(net.minecraft.util.ResourceLocation);
+    Code:
+       0: new           #120                // class net/minecraft/util/ResourceLocation
+       3: dup
+       4: aload_0
+       5: invokevirtual #124                // Method net/minecraft/util/ResourceLocation.func_110624_b:()Ljava/lang/String;
+       8: new           #126                // class java/lang/StringBuilder
+      11: dup
+      12: invokespecial #127                // Method java/lang/StringBuilder."<init>":()V
+      15: ldc_w         #408                // String models/
+      18: invokevirtual #134                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      21: aload_0
+      22: invokevirtual #130                // Method net/minecraft/util/ResourceLocation.func_110623_a:()Ljava/lang/String;
+      25: invokevirtual #134                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      28: ldc           #136                // String .json
+      30: invokevirtual #134                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      33: invokevirtual #139                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      36: invokespecial #142                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      39: areturn
+
+  static {};
+    Code:
+       0: bipush        7
+       2: anewarray     #411                // class net/minecraft/util/EnumFacing
+       5: dup
+       6: iconst_0
+       7: aconst_null
+       8: aastore
+       9: dup
+      10: iconst_1
+      11: getstatic     #415                // Field net/minecraft/util/EnumFacing.DOWN:Lnet/minecraft/util/EnumFacing;
+      14: aastore
+      15: dup
+      16: iconst_2
+      17: getstatic     #418                // Field net/minecraft/util/EnumFacing.UP:Lnet/minecraft/util/EnumFacing;
+      20: aastore
+      21: dup
+      22: iconst_3
+      23: getstatic     #421                // Field net/minecraft/util/EnumFacing.NORTH:Lnet/minecraft/util/EnumFacing;
+      26: aastore
+      27: dup
+      28: iconst_4
+      29: getstatic     #424                // Field net/minecraft/util/EnumFacing.SOUTH:Lnet/minecraft/util/EnumFacing;
+      32: aastore
+      33: dup
+      34: iconst_5
+      35: getstatic     #427                // Field net/minecraft/util/EnumFacing.WEST:Lnet/minecraft/util/EnumFacing;
+      38: aastore
+      39: dup
+      40: bipush        6
+      42: getstatic     #430                // Field net/minecraft/util/EnumFacing.EAST:Lnet/minecraft/util/EnumFacing;
+      45: aastore
+      46: putstatic     #432                // Field MODEL_SIDES:[Lnet/minecraft/util/EnumFacing;
+      49: new           #434                // class com/google/gson/GsonBuilder
+      52: dup
+      53: invokespecial #435                // Method com/google/gson/GsonBuilder."<init>":()V
+      56: getstatic     #188                // Field slimeknights/tconstruct/library/client/model/format/ModelTextureDeserializer.TYPE:Ljava/lang/reflect/Type;
+      59: getstatic     #439                // Field slimeknights/tconstruct/library/client/model/format/ModelTextureDeserializer.INSTANCE:Lslimeknights/tconstruct/library/client/model/format/ModelTextureDeserializer;
+      62: invokevirtual #443                // Method com/google/gson/GsonBuilder.registerTypeAdapter:(Ljava/lang/reflect/Type;Ljava/lang/Object;)Lcom/google/gson/GsonBuilder;
+      65: getstatic     #208                // Field slimeknights/tconstruct/library/client/model/format/Offset$OffsetDeserializer.TYPE:Ljava/lang/reflect/Type;
+      68: getstatic     #446                // Field slimeknights/tconstruct/library/client/model/format/Offset$OffsetDeserializer.INSTANCE:Lslimeknights/tconstruct/library/client/model/format/Offset$OffsetDeserializer;
+      71: invokevirtual #443                // Method com/google/gson/GsonBuilder.registerTypeAdapter:(Ljava/lang/reflect/Type;Ljava/lang/Object;)Lcom/google/gson/GsonBuilder;
+      74: getstatic     #231                // Field slimeknights/tconstruct/library/client/model/format/TransformDeserializer.TYPE:Ljava/lang/reflect/Type;
+      77: getstatic     #449                // Field slimeknights/tconstruct/library/client/model/format/TransformDeserializer.INSTANCE:Lslimeknights/tconstruct/library/client/model/format/TransformDeserializer;
+      80: invokevirtual #443                // Method com/google/gson/GsonBuilder.registerTypeAdapter:(Ljava/lang/reflect/Type;Ljava/lang/Object;)Lcom/google/gson/GsonBuilder;
+      83: ldc           #38                 // class net/minecraft/client/renderer/block/model/ItemCameraTransforms
+      85: getstatic     #454                // Field slimeknights/tconstruct/library/client/deserializer/ItemCameraTransformsDeserializer.INSTANCE:Lslimeknights/tconstruct/library/client/deserializer/ItemCameraTransformsDeserializer;
+      88: invokevirtual #443                // Method com/google/gson/GsonBuilder.registerTypeAdapter:(Ljava/lang/reflect/Type;Ljava/lang/Object;)Lcom/google/gson/GsonBuilder;
+      91: ldc_w         #311                // class net/minecraft/client/renderer/block/model/ItemTransformVec3f
+      94: getstatic     #459                // Field slimeknights/tconstruct/library/client/deserializer/ItemTransformVec3fDeserializer.INSTANCE:Lslimeknights/tconstruct/library/client/deserializer/ItemTransformVec3fDeserializer;
+      97: invokevirtual #443                // Method com/google/gson/GsonBuilder.registerTypeAdapter:(Ljava/lang/reflect/Type;Ljava/lang/Object;)Lcom/google/gson/GsonBuilder;
+     100: getstatic     #215                // Field slimeknights/tconstruct/library/client/model/format/ToolModelOverride$ToolModelOverrideListDeserializer.TYPE:Ljava/lang/reflect/Type;
+     103: getstatic     #462                // Field slimeknights/tconstruct/library/client/model/format/ToolModelOverride$ToolModelOverrideListDeserializer.INSTANCE:Lslimeknights/tconstruct/library/client/model/format/ToolModelOverride$ToolModelOverrideListDeserializer;
+     106: invokevirtual #443                // Method com/google/gson/GsonBuilder.registerTypeAdapter:(Ljava/lang/reflect/Type;Ljava/lang/Object;)Lcom/google/gson/GsonBuilder;
+     109: getstatic     #211                // Field slimeknights/tconstruct/library/client/model/format/AmmoPosition$AmmoPositionDeserializer.TYPE:Ljava/lang/reflect/Type;
+     112: getstatic     #465                // Field slimeknights/tconstruct/library/client/model/format/AmmoPosition$AmmoPositionDeserializer.INSTANCE:Lslimeknights/tconstruct/library/client/model/format/AmmoPosition$AmmoPositionDeserializer;
+     115: invokevirtual #443                // Method com/google/gson/GsonBuilder.registerTypeAdapter:(Ljava/lang/reflect/Type;Ljava/lang/Object;)Lcom/google/gson/GsonBuilder;
+     118: invokevirtual #469                // Method com/google/gson/GsonBuilder.create:()Lcom/google/gson/Gson;
+     121: putstatic     #182                // Field GSON:Lcom/google/gson/Gson;
+     124: return
+}

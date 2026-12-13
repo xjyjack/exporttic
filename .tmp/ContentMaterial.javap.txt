@@ -1,0 +1,620 @@
+Compiled from "ContentMaterial.java"
+public class slimeknights.tconstruct.library.book.content.ContentMaterial extends slimeknights.tconstruct.library.book.TinkerPage {
+  public static final java.lang.String ID;
+
+  private transient slimeknights.tconstruct.library.materials.Material material;
+
+  public java.lang.String materialName;
+
+  public slimeknights.tconstruct.library.book.content.ContentMaterial(slimeknights.tconstruct.library.materials.Material);
+    Code:
+       0: aload_0
+       1: invokespecial #37                 // Method slimeknights/tconstruct/library/book/TinkerPage."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+       9: aload_0
+      10: aload_1
+      11: invokevirtual #45                 // Method slimeknights/tconstruct/library/materials/Material.getIdentifier:()Ljava/lang/String;
+      14: putfield      #47                 // Field materialName:Ljava/lang/String;
+      17: return
+
+  public void load();
+    Code:
+       0: aload_0
+       1: getfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+       4: ifnonnull     18
+       7: aload_0
+       8: aload_0
+       9: getfield      #47                 // Field materialName:Ljava/lang/String;
+      12: invokestatic  #56                 // Method slimeknights/tconstruct/library/TinkerRegistry.getMaterial:(Ljava/lang/String;)Lslimeknights/tconstruct/library/materials/Material;
+      15: putfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+      18: return
+
+  public void build(slimeknights.mantle.client.book.data.BookData, java.util.ArrayList<slimeknights.mantle.client.gui.book.element.BookElement>, boolean);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: aload_0
+       3: getfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+       6: invokevirtual #62                 // Method slimeknights/tconstruct/library/materials/Material.getLocalizedNameColored:()Ljava/lang/String;
+       9: iconst_1
+      10: invokevirtual #66                 // Method addTitle:(Ljava/util/ArrayList;Ljava/lang/String;Z)V
+      13: aload_0
+      14: aload_2
+      15: iload_3
+      16: ifeq          28
+      19: getstatic     #72                 // Field slimeknights/mantle/client/gui/book/GuiBook.PAGE_WIDTH:I
+      22: bipush        18
+      24: isub
+      25: goto          29
+      28: iconst_0
+      29: invokespecial #80                 // Method addDisplayItems:(Ljava/util/ArrayList;I)V
+      32: bipush        22
+      34: istore        4
+      36: bipush        15
+      38: istore        5
+      40: iload_3
+      41: ifeq          48
+      44: iconst_0
+      45: goto          50
+      48: iload         4
+      50: istore        6
+      52: iload         5
+      54: bipush        10
+      56: iadd
+      57: istore        7
+      59: iload         6
+      61: bipush        10
+      63: iadd
+      64: istore        8
+      66: getstatic     #72                 // Field slimeknights/mantle/client/gui/book/GuiBook.PAGE_WIDTH:I
+      69: iconst_2
+      70: idiv
+      71: bipush        10
+      73: isub
+      74: istore        9
+      76: new           #82                 // class java/util/LinkedHashSet
+      79: dup
+      80: invokespecial #83                 // Method java/util/LinkedHashSet."<init>":()V
+      83: astore        10
+      85: aload_0
+      86: iload         8
+      88: iload         7
+      90: iload         9
+      92: aload_2
+      93: aload         10
+      95: ldc           #85                 // String head
+      97: invokespecial #89                 // Method addStatsDisplay:(IIILjava/util/ArrayList;Ljava/util/LinkedHashSet;Ljava/lang/String;)V
+     100: aload_0
+     101: iload         8
+     103: iload         9
+     105: iadd
+     106: iload         7
+     108: iload         9
+     110: bipush        10
+     112: isub
+     113: aload_2
+     114: aload         10
+     116: ldc           #91                 // String handle
+     118: invokespecial #89                 // Method addStatsDisplay:(IIILjava/util/ArrayList;Ljava/util/LinkedHashSet;Ljava/lang/String;)V
+     121: iload         7
+     123: bipush        65
+     125: bipush        10
+     127: aload_0
+     128: getfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     131: ldc           #85                 // String head
+     133: invokevirtual #95                 // Method slimeknights/tconstruct/library/materials/Material.getAllTraitsForStats:(Ljava/lang/String;)Ljava/util/List;
+     136: invokeinterface #101,  1          // InterfaceMethod java/util/List.size:()I
+     141: imul
+     142: iadd
+     143: iadd
+     144: istore        7
+     146: aload_0
+     147: iload         8
+     149: iload         7
+     151: iload         9
+     153: aload_2
+     154: aload         10
+     156: ldc           #103                // String extra
+     158: invokespecial #89                 // Method addStatsDisplay:(IIILjava/util/ArrayList;Ljava/util/LinkedHashSet;Ljava/lang/String;)V
+     161: aload_0
+     162: getfield      #107                // Field parent:Lslimeknights/mantle/client/book/data/PageData;
+     165: getfield      #112                // Field slimeknights/mantle/client/book/data/PageData.parent:Lslimeknights/mantle/client/book/data/SectionData;
+     168: getfield      #117                // Field slimeknights/mantle/client/book/data/SectionData.parent:Lslimeknights/mantle/client/book/data/BookData;
+     171: getfield      #121                // Field slimeknights/mantle/client/book/data/BookData.strings:Ljava/util/HashMap;
+     174: ldc           #123                // String %s.flavour
+     176: iconst_1
+     177: anewarray     #125                // class java/lang/Object
+     180: dup
+     181: iconst_0
+     182: aload_0
+     183: getfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     186: invokevirtual #45                 // Method slimeknights/tconstruct/library/materials/Material.getIdentifier:()Ljava/lang/String;
+     189: aastore
+     190: invokestatic  #131                // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     193: invokevirtual #137                // Method java/util/HashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+     196: checkcast     #127                // class java/lang/String
+     199: astore        11
+     201: aload         11
+     203: ifnull        281
+     206: new           #139                // class slimeknights/mantle/client/book/data/element/TextData
+     209: dup
+     210: new           #141                // class java/lang/StringBuilder
+     213: dup
+     214: invokespecial #142                // Method java/lang/StringBuilder."<init>":()V
+     217: ldc           #144                // String \"
+     219: invokevirtual #148                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     222: aload         11
+     224: invokevirtual #148                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     227: ldc           #144                // String \"
+     229: invokevirtual #148                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     232: invokevirtual #151                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     235: invokespecial #154                // Method slimeknights/mantle/client/book/data/element/TextData."<init>":(Ljava/lang/String;)V
+     238: astore        12
+     240: aload         12
+     242: iconst_1
+     243: putfield      #158                // Field slimeknights/mantle/client/book/data/element/TextData.italic:Z
+     246: aload_2
+     247: new           #160                // class slimeknights/mantle/client/gui/book/element/ElementText
+     250: dup
+     251: iload         8
+     253: iload         9
+     255: iadd
+     256: iload         7
+     258: iload         9
+     260: bipush        16
+     262: isub
+     263: bipush        60
+     265: iconst_1
+     266: anewarray     #139                // class slimeknights/mantle/client/book/data/element/TextData
+     269: dup
+     270: iconst_0
+     271: aload         12
+     273: aastore
+     274: invokespecial #163                // Method slimeknights/mantle/client/gui/book/element/ElementText."<init>":(IIII[Lslimeknights/mantle/client/book/data/element/TextData;)V
+     277: invokevirtual #167                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     280: pop
+     281: return
+
+  private void addStatsDisplay(int, int, int, java.util.ArrayList<slimeknights.mantle.client.gui.book.element.BookElement>, java.util.LinkedHashSet<slimeknights.tconstruct.library.traits.ITrait>, java.lang.String);
+    Code:
+       0: aload_0
+       1: getfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+       4: aload         6
+       6: invokevirtual #189                // Method slimeknights/tconstruct/library/materials/Material.getStats:(Ljava/lang/String;)Lslimeknights/tconstruct/library/materials/IMaterialStats;
+       9: astore        7
+      11: aload         7
+      13: ifnonnull     17
+      16: return
+      17: aload_0
+      18: getfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+      21: aload         7
+      23: invokeinterface #192,  1          // InterfaceMethod slimeknights/tconstruct/library/materials/IMaterialStats.getIdentifier:()Ljava/lang/String;
+      28: invokevirtual #95                 // Method slimeknights/tconstruct/library/materials/Material.getAllTraitsForStats:(Ljava/lang/String;)Ljava/util/List;
+      31: astore        8
+      33: aload         5
+      35: aload         8
+      37: invokevirtual #196                // Method java/util/LinkedHashSet.addAll:(Ljava/util/Collection;)Z
+      40: pop
+      41: invokestatic  #202                // Method com/google/common/collect/Lists.newLinkedList:()Ljava/util/LinkedList;
+      44: astore        9
+      46: invokestatic  #206                // Method slimeknights/tconstruct/library/TinkerRegistry.getToolParts:()Ljava/util/Set;
+      49: invokeinterface #212,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+      54: astore        10
+      56: aload         10
+      58: invokeinterface #218,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      63: ifeq          117
+      66: aload         10
+      68: invokeinterface #222,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      73: checkcast     #224                // class slimeknights/tconstruct/library/tools/IToolPart
+      76: astore        11
+      78: aload         11
+      80: aload         7
+      82: invokeinterface #192,  1          // InterfaceMethod slimeknights/tconstruct/library/materials/IMaterialStats.getIdentifier:()Ljava/lang/String;
+      87: invokeinterface #228,  2          // InterfaceMethod slimeknights/tconstruct/library/tools/IToolPart.hasUseForStat:(Ljava/lang/String;)Z
+      92: ifeq          114
+      95: aload         9
+      97: aload         11
+      99: aload_0
+     100: getfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     103: invokeinterface #232,  2          // InterfaceMethod slimeknights/tconstruct/library/tools/IToolPart.getItemstackWithMaterial:(Lslimeknights/tconstruct/library/materials/Material;)Lnet/minecraft/item/ItemStack;
+     108: invokeinterface #233,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     113: pop
+     114: goto          56
+     117: aload         9
+     119: invokeinterface #101,  1          // InterfaceMethod java/util/List.size:()I
+     124: ifle          152
+     127: new           #235                // class slimeknights/tconstruct/library/book/elements/ElementTinkerItem
+     130: dup
+     131: iload_1
+     132: iload_2
+     133: iconst_1
+     134: iadd
+     135: ldc           #236                // float 0.5f
+     137: aload         9
+     139: invokespecial #239                // Method slimeknights/tconstruct/library/book/elements/ElementTinkerItem."<init>":(IIFLjava/util/Collection;)V
+     142: astore        10
+     144: aload         4
+     146: aload         10
+     148: invokevirtual #167                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     151: pop
+     152: new           #160                // class slimeknights/mantle/client/gui/book/element/ElementText
+     155: dup
+     156: iload_1
+     157: bipush        10
+     159: iadd
+     160: iload_2
+     161: iload_3
+     162: bipush        10
+     164: isub
+     165: bipush        10
+     167: aload         7
+     169: invokeinterface #242,  1          // InterfaceMethod slimeknights/tconstruct/library/materials/IMaterialStats.getLocalizedName:()Ljava/lang/String;
+     174: invokespecial #245                // Method slimeknights/mantle/client/gui/book/element/ElementText."<init>":(IIIILjava/lang/String;)V
+     177: astore        10
+     179: aload         10
+     181: getfield      #249                // Field slimeknights/mantle/client/gui/book/element/ElementText.text:[Lslimeknights/mantle/client/book/data/element/TextData;
+     184: iconst_0
+     185: aaload
+     186: iconst_1
+     187: putfield      #252                // Field slimeknights/mantle/client/book/data/element/TextData.underlined:Z
+     190: aload         4
+     192: aload         10
+     194: invokevirtual #167                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     197: pop
+     198: iinc          2, 12
+     201: invokestatic  #256                // Method com/google/common/collect/Lists.newArrayList:()Ljava/util/ArrayList;
+     204: astore        11
+     206: aload         11
+     208: aload         7
+     210: invokestatic  #260                // Method getStatLines:(Lslimeknights/tconstruct/library/materials/IMaterialStats;)Ljava/util/List;
+     213: invokeinterface #261,  2          // InterfaceMethod java/util/List.addAll:(Ljava/util/Collection;)Z
+     218: pop
+     219: aload         11
+     221: aload         8
+     223: aload_0
+     224: getfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     227: invokestatic  #265                // Method getTraitLines:(Ljava/util/List;Lslimeknights/tconstruct/library/materials/Material;)Ljava/util/List;
+     230: invokeinterface #261,  2          // InterfaceMethod java/util/List.addAll:(Ljava/util/Collection;)Z
+     235: pop
+     236: aload         4
+     238: new           #160                // class slimeknights/mantle/client/gui/book/element/ElementText
+     241: dup
+     242: iload_1
+     243: iload_2
+     244: iload_3
+     245: getstatic     #268                // Field slimeknights/mantle/client/gui/book/GuiBook.PAGE_HEIGHT:I
+     248: aload         11
+     250: invokespecial #271                // Method slimeknights/mantle/client/gui/book/element/ElementText."<init>":(IIIILjava/util/Collection;)V
+     253: invokevirtual #167                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     256: pop
+     257: return
+
+  public static java.util.List<slimeknights.mantle.client.book.data.element.TextData> getStatLines(slimeknights.tconstruct.library.materials.IMaterialStats);
+    Code:
+       0: new           #76                 // class java/util/ArrayList
+       3: dup
+       4: invokespecial #289                // Method java/util/ArrayList."<init>":()V
+       7: astore_1
+       8: iconst_0
+       9: istore_2
+      10: iload_2
+      11: aload_0
+      12: invokeinterface #293,  1          // InterfaceMethod slimeknights/tconstruct/library/materials/IMaterialStats.getLocalizedInfo:()Ljava/util/List;
+      17: invokeinterface #101,  1          // InterfaceMethod java/util/List.size:()I
+      22: if_icmpge     107
+      25: new           #139                // class slimeknights/mantle/client/book/data/element/TextData
+      28: dup
+      29: aload_0
+      30: invokeinterface #293,  1          // InterfaceMethod slimeknights/tconstruct/library/materials/IMaterialStats.getLocalizedInfo:()Ljava/util/List;
+      35: iload_2
+      36: invokeinterface #296,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      41: checkcast     #127                // class java/lang/String
+      44: invokespecial #154                // Method slimeknights/mantle/client/book/data/element/TextData."<init>":(Ljava/lang/String;)V
+      47: astore_3
+      48: aload_3
+      49: aload_0
+      50: invokeinterface #299,  1          // InterfaceMethod slimeknights/tconstruct/library/materials/IMaterialStats.getLocalizedDesc:()Ljava/util/List;
+      55: iload_2
+      56: invokeinterface #296,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      61: checkcast     #127                // class java/lang/String
+      64: invokestatic  #305                // Method slimeknights/mantle/util/LocUtils.convertNewlines:(Ljava/lang/String;)Ljava/lang/String;
+      67: ldc_w         #307                // String \n
+      70: invokevirtual #311                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      73: putfield      #315                // Field slimeknights/mantle/client/book/data/element/TextData.tooltip:[Ljava/lang/String;
+      76: aload_1
+      77: aload_3
+      78: invokeinterface #233,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      83: pop
+      84: aload_1
+      85: new           #139                // class slimeknights/mantle/client/book/data/element/TextData
+      88: dup
+      89: ldc_w         #307                // String \n
+      92: invokespecial #154                // Method slimeknights/mantle/client/book/data/element/TextData."<init>":(Ljava/lang/String;)V
+      95: invokeinterface #233,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     100: pop
+     101: iinc          2, 1
+     104: goto          10
+     107: aload_1
+     108: areturn
+
+  public static java.util.List<slimeknights.mantle.client.book.data.element.TextData> getTraitLines(java.util.List<slimeknights.tconstruct.library.traits.ITrait>, slimeknights.tconstruct.library.materials.Material);
+    Code:
+       0: new           #76                 // class java/util/ArrayList
+       3: dup
+       4: invokespecial #289                // Method java/util/ArrayList."<init>":()V
+       7: astore_2
+       8: aload_0
+       9: invokeinterface #318,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      14: astore_3
+      15: aload_3
+      16: invokeinterface #218,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      21: ifeq          138
+      24: aload_3
+      25: invokeinterface #222,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      30: checkcast     #320                // class slimeknights/tconstruct/library/traits/ITrait
+      33: astore        4
+      35: new           #139                // class slimeknights/mantle/client/book/data/element/TextData
+      38: dup
+      39: aload         4
+      41: invokeinterface #321,  1          // InterfaceMethod slimeknights/tconstruct/library/traits/ITrait.getLocalizedName:()Ljava/lang/String;
+      46: invokespecial #154                // Method slimeknights/mantle/client/book/data/element/TextData."<init>":(Ljava/lang/String;)V
+      49: astore        5
+      51: aload         5
+      53: new           #141                // class java/lang/StringBuilder
+      56: dup
+      57: invokespecial #142                // Method java/lang/StringBuilder."<init>":()V
+      60: aload_1
+      61: invokevirtual #324                // Method slimeknights/tconstruct/library/materials/Material.getTextColor:()Ljava/lang/String;
+      64: invokevirtual #148                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      67: aload         4
+      69: invokeinterface #326,  1          // InterfaceMethod slimeknights/tconstruct/library/traits/ITrait.getLocalizedDesc:()Ljava/lang/String;
+      74: invokevirtual #148                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      77: invokevirtual #151                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      80: invokestatic  #305                // Method slimeknights/mantle/util/LocUtils.convertNewlines:(Ljava/lang/String;)Ljava/lang/String;
+      83: ldc_w         #307                // String \n
+      86: invokevirtual #311                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      89: putfield      #315                // Field slimeknights/mantle/client/book/data/element/TextData.tooltip:[Ljava/lang/String;
+      92: aload         5
+      94: getstatic     #332                // Field net/minecraft/util/text/TextFormatting.DARK_GRAY:Lnet/minecraft/util/text/TextFormatting;
+      97: invokevirtual #335                // Method net/minecraft/util/text/TextFormatting.func_96297_d:()Ljava/lang/String;
+     100: putfield      #338                // Field slimeknights/mantle/client/book/data/element/TextData.color:Ljava/lang/String;
+     103: aload         5
+     105: iconst_1
+     106: putfield      #252                // Field slimeknights/mantle/client/book/data/element/TextData.underlined:Z
+     109: aload_2
+     110: aload         5
+     112: invokeinterface #233,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     117: pop
+     118: aload_2
+     119: new           #139                // class slimeknights/mantle/client/book/data/element/TextData
+     122: dup
+     123: ldc_w         #307                // String \n
+     126: invokespecial #154                // Method slimeknights/mantle/client/book/data/element/TextData."<init>":(Ljava/lang/String;)V
+     129: invokeinterface #233,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     134: pop
+     135: goto          15
+     138: aload_2
+     139: areturn
+
+  private void addDisplayItems(java.util.ArrayList<slimeknights.mantle.client.gui.book.element.BookElement>, int);
+    Code:
+       0: invokestatic  #256                // Method com/google/common/collect/Lists.newArrayList:()Ljava/util/ArrayList;
+       3: astore_3
+       4: bipush        10
+       6: istore        4
+       8: aload_0
+       9: getfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+      12: invokevirtual #345                // Method slimeknights/tconstruct/library/materials/Material.getRepresentativeItem:()Lnet/minecraft/item/ItemStack;
+      15: invokevirtual #350                // Method net/minecraft/item/ItemStack.func_190926_b:()Z
+      18: ifne          42
+      21: aload_3
+      22: new           #235                // class slimeknights/tconstruct/library/book/elements/ElementTinkerItem
+      25: dup
+      26: aload_0
+      27: getfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+      30: invokevirtual #345                // Method slimeknights/tconstruct/library/materials/Material.getRepresentativeItem:()Lnet/minecraft/item/ItemStack;
+      33: invokespecial #353                // Method slimeknights/tconstruct/library/book/elements/ElementTinkerItem."<init>":(Lnet/minecraft/item/ItemStack;)V
+      36: invokeinterface #233,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      41: pop
+      42: aload_0
+      43: getfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+      46: invokevirtual #356                // Method slimeknights/tconstruct/library/materials/Material.isCraftable:()Z
+      49: ifeq          109
+      52: new           #347                // class net/minecraft/item/ItemStack
+      55: dup
+      56: getstatic     #362                // Field slimeknights/tconstruct/tools/TinkerTools.toolTables:Lslimeknights/tconstruct/tools/common/block/BlockToolTable;
+      59: iconst_1
+      60: getstatic     #366                // Field slimeknights/tconstruct/tools/common/block/BlockToolTable$TableTypes.PartBuilder:Lslimeknights/tconstruct/tools/common/block/BlockToolTable$TableTypes;
+      63: getfield      #369                // Field slimeknights/tconstruct/tools/common/block/BlockToolTable$TableTypes.meta:I
+      66: invokespecial #372                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/block/Block;II)V
+      69: astore        5
+      71: new           #235                // class slimeknights/tconstruct/library/book/elements/ElementTinkerItem
+      74: dup
+      75: aload         5
+      77: invokespecial #353                // Method slimeknights/tconstruct/library/book/elements/ElementTinkerItem."<init>":(Lnet/minecraft/item/ItemStack;)V
+      80: astore        6
+      82: aload         6
+      84: aload_0
+      85: getfield      #107                // Field parent:Lslimeknights/mantle/client/book/data/PageData;
+      88: ldc_w         #374                // String material.craft_partbuilder
+      91: invokevirtual #377                // Method slimeknights/mantle/client/book/data/PageData.translate:(Ljava/lang/String;)Ljava/lang/String;
+      94: invokestatic  #381                // Method com/google/common/collect/ImmutableList.of:(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList;
+      97: putfield      #385                // Field slimeknights/mantle/client/gui/book/element/ElementItem.tooltip:Ljava/util/List;
+     100: aload_3
+     101: aload         6
+     103: invokeinterface #233,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     108: pop
+     109: aload_0
+     110: getfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     113: invokevirtual #388                // Method slimeknights/tconstruct/library/materials/Material.isCastable:()Z
+     116: ifeq          215
+     119: new           #347                // class net/minecraft/item/ItemStack
+     122: dup
+     123: getstatic     #394                // Field slimeknights/tconstruct/smeltery/TinkerSmeltery.castingBlock:Lslimeknights/tconstruct/smeltery/block/BlockCasting;
+     126: iconst_1
+     127: getstatic     #398                // Field slimeknights/tconstruct/smeltery/block/BlockCasting$CastingType.BASIN:Lslimeknights/tconstruct/smeltery/block/BlockCasting$CastingType;
+     130: invokevirtual #401                // Method slimeknights/tconstruct/smeltery/block/BlockCasting$CastingType.getMeta:()I
+     133: invokespecial #372                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/block/Block;II)V
+     136: astore        5
+     138: new           #235                // class slimeknights/tconstruct/library/book/elements/ElementTinkerItem
+     141: dup
+     142: aload         5
+     144: invokespecial #353                // Method slimeknights/tconstruct/library/book/elements/ElementTinkerItem."<init>":(Lnet/minecraft/item/ItemStack;)V
+     147: astore        6
+     149: aload_0
+     150: getfield      #107                // Field parent:Lslimeknights/mantle/client/book/data/PageData;
+     153: ldc_w         #403                // String material.craft_casting
+     156: invokevirtual #377                // Method slimeknights/mantle/client/book/data/PageData.translate:(Ljava/lang/String;)Ljava/lang/String;
+     159: astore        7
+     161: aload         6
+     163: aload         7
+     165: iconst_1
+     166: anewarray     #125                // class java/lang/Object
+     169: dup
+     170: iconst_0
+     171: aload_0
+     172: getfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     175: invokevirtual #407                // Method slimeknights/tconstruct/library/materials/Material.getFluid:()Lnet/minecraftforge/fluids/Fluid;
+     178: new           #409                // class net/minecraftforge/fluids/FluidStack
+     181: dup
+     182: aload_0
+     183: getfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     186: invokevirtual #407                // Method slimeknights/tconstruct/library/materials/Material.getFluid:()Lnet/minecraftforge/fluids/Fluid;
+     189: iconst_0
+     190: invokespecial #412                // Method net/minecraftforge/fluids/FluidStack."<init>":(Lnet/minecraftforge/fluids/Fluid;I)V
+     193: invokevirtual #417                // Method net/minecraftforge/fluids/Fluid.getLocalizedName:(Lnet/minecraftforge/fluids/FluidStack;)Ljava/lang/String;
+     196: aastore
+     197: invokestatic  #131                // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     200: invokestatic  #381                // Method com/google/common/collect/ImmutableList.of:(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList;
+     203: putfield      #385                // Field slimeknights/mantle/client/gui/book/element/ElementItem.tooltip:Ljava/util/List;
+     206: aload_3
+     207: aload         6
+     209: invokeinterface #233,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     214: pop
+     215: bipush        9
+     217: anewarray     #419                // class slimeknights/tconstruct/library/tools/ToolCore
+     220: dup
+     221: iconst_0
+     222: getstatic     #425                // Field slimeknights/tconstruct/tools/harvest/TinkerHarvestTools.pickaxe:Lslimeknights/tconstruct/library/tools/ToolCore;
+     225: aastore
+     226: dup
+     227: iconst_1
+     228: getstatic     #428                // Field slimeknights/tconstruct/tools/harvest/TinkerHarvestTools.mattock:Lslimeknights/tconstruct/library/tools/ToolCore;
+     231: aastore
+     232: dup
+     233: iconst_2
+     234: getstatic     #433                // Field slimeknights/tconstruct/tools/melee/TinkerMeleeWeapons.broadSword:Lslimeknights/tconstruct/library/tools/ToolCore;
+     237: aastore
+     238: dup
+     239: iconst_3
+     240: getstatic     #436                // Field slimeknights/tconstruct/tools/harvest/TinkerHarvestTools.hammer:Lslimeknights/tconstruct/library/tools/ToolCore;
+     243: aastore
+     244: dup
+     245: iconst_4
+     246: getstatic     #439                // Field slimeknights/tconstruct/tools/melee/TinkerMeleeWeapons.cleaver:Lslimeknights/tconstruct/library/tools/ToolCore;
+     249: aastore
+     250: dup
+     251: iconst_5
+     252: getstatic     #444                // Field slimeknights/tconstruct/tools/ranged/TinkerRangedWeapons.shuriken:Lslimeknights/tconstruct/library/tools/ToolCore;
+     255: aastore
+     256: dup
+     257: bipush        6
+     259: getstatic     #447                // Field slimeknights/tconstruct/tools/melee/TinkerMeleeWeapons.fryPan:Lslimeknights/tconstruct/library/tools/ToolCore;
+     262: aastore
+     263: dup
+     264: bipush        7
+     266: getstatic     #450                // Field slimeknights/tconstruct/tools/harvest/TinkerHarvestTools.lumberAxe:Lslimeknights/tconstruct/library/tools/ToolCore;
+     269: aastore
+     270: dup
+     271: bipush        8
+     273: getstatic     #453                // Field slimeknights/tconstruct/tools/melee/TinkerMeleeWeapons.battleSign:Lslimeknights/tconstruct/library/tools/ToolCore;
+     276: aastore
+     277: astore        5
+     279: aload         5
+     281: astore        6
+     283: aload         6
+     285: arraylength
+     286: istore        7
+     288: iconst_0
+     289: istore        8
+     291: iload         8
+     293: iload         7
+     295: if_icmpge     410
+     298: aload         6
+     300: iload         8
+     302: aaload
+     303: astore        9
+     305: aload         9
+     307: ifnonnull     313
+     310: goto          404
+     313: invokestatic  #459                // Method com/google/common/collect/ImmutableList.builder:()Lcom/google/common/collect/ImmutableList$Builder;
+     316: astore        10
+     318: iconst_0
+     319: istore        11
+     321: iload         11
+     323: aload         9
+     325: invokevirtual #462                // Method slimeknights/tconstruct/library/tools/ToolCore.getRequiredComponents:()Ljava/util/List;
+     328: invokeinterface #101,  1          // InterfaceMethod java/util/List.size:()I
+     333: if_icmpge     352
+     336: aload         10
+     338: aload_0
+     339: getfield      #39                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     342: invokevirtual #465                // Method com/google/common/collect/ImmutableList$Builder.add:(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList$Builder;
+     345: pop
+     346: iinc          11, 1
+     349: goto          321
+     352: aload         9
+     354: aload         10
+     356: invokevirtual #468                // Method com/google/common/collect/ImmutableList$Builder.build:()Lcom/google/common/collect/ImmutableList;
+     359: invokevirtual #472                // Method slimeknights/tconstruct/library/tools/ToolCore.buildItem:(Ljava/util/List;)Lnet/minecraft/item/ItemStack;
+     362: astore        11
+     364: aload         9
+     366: aload         11
+     368: invokevirtual #476                // Method slimeknights/tconstruct/library/tools/ToolCore.hasValidMaterials:(Lnet/minecraft/item/ItemStack;)Z
+     371: ifeq          390
+     374: aload_3
+     375: new           #235                // class slimeknights/tconstruct/library/book/elements/ElementTinkerItem
+     378: dup
+     379: aload         11
+     381: invokespecial #353                // Method slimeknights/tconstruct/library/book/elements/ElementTinkerItem."<init>":(Lnet/minecraft/item/ItemStack;)V
+     384: invokeinterface #233,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     389: pop
+     390: aload_3
+     391: invokeinterface #101,  1          // InterfaceMethod java/util/List.size:()I
+     396: bipush        9
+     398: if_icmpne     404
+     401: goto          410
+     404: iinc          8, 1
+     407: goto          291
+     410: aload_3
+     411: invokeinterface #479,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+     416: ifne          481
+     419: aload_3
+     420: invokeinterface #318,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     425: astore        6
+     427: aload         6
+     429: invokeinterface #218,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     434: ifeq          481
+     437: aload         6
+     439: invokeinterface #222,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     444: checkcast     #383                // class slimeknights/mantle/client/gui/book/element/ElementItem
+     447: astore        7
+     449: aload         7
+     451: iload_2
+     452: putfield      #481                // Field slimeknights/mantle/client/gui/book/element/ElementItem.x:I
+     455: aload         7
+     457: iload         4
+     459: putfield      #483                // Field slimeknights/mantle/client/gui/book/element/ElementItem.y:I
+     462: aload         7
+     464: fconst_1
+     465: putfield      #487                // Field slimeknights/mantle/client/gui/book/element/ElementItem.scale:F
+     468: iinc          4, 16
+     471: aload_1
+     472: aload         7
+     474: invokevirtual #167                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     477: pop
+     478: goto          427
+     481: return
+}

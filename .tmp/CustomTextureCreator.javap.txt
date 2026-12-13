@@ -1,0 +1,693 @@
+Compiled from "CustomTextureCreator.java"
+public class slimeknights.tconstruct.library.client.CustomTextureCreator implements net.minecraft.client.resources.IResourceManagerReloadListener {
+  public static final slimeknights.tconstruct.library.client.CustomTextureCreator INSTANCE;
+
+  private static org.apache.logging.log4j.Logger log;
+
+  public static java.util.Map<java.lang.String, java.util.Map<java.lang.String, net.minecraft.client.renderer.texture.TextureAtlasSprite>> sprites;
+
+  private static java.util.Set<net.minecraft.util.ResourceLocation> baseTextures;
+
+  private static java.util.Map<net.minecraft.util.ResourceLocation, java.util.Set<slimeknights.tconstruct.library.tools.IToolPart>> texturePartMapping;
+
+  public static net.minecraft.util.ResourceLocation patternModelLocation;
+
+  public static net.minecraft.util.ResourceLocation castModelLocation;
+
+  public static java.lang.String patternLocString;
+
+  public static java.lang.String castLocString;
+
+  public static final slimeknights.tconstruct.library.materials.Material guiMaterial;
+
+  private int createdTextures;
+
+  public slimeknights.tconstruct.library.client.CustomTextureCreator();
+    Code:
+       0: aload_0
+       1: invokespecial #40                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void registerTextures(java.util.Collection<net.minecraft.util.ResourceLocation>);
+    Code:
+       0: getstatic     #46                 // Field baseTextures:Ljava/util/Set;
+       3: aload_0
+       4: invokeinterface #52,  2           // InterfaceMethod java/util/Set.addAll:(Ljava/util/Collection;)Z
+       9: pop
+      10: return
+
+  public static void registerTexture(net.minecraft.util.ResourceLocation);
+    Code:
+       0: getstatic     #46                 // Field baseTextures:Ljava/util/Set;
+       3: aload_0
+       4: invokeinterface #61,  2           // InterfaceMethod java/util/Set.add:(Ljava/lang/Object;)Z
+       9: pop
+      10: return
+
+  public static void registerTextureForPart(net.minecraft.util.ResourceLocation, slimeknights.tconstruct.library.tools.IToolPart);
+    Code:
+       0: getstatic     #66                 // Field texturePartMapping:Ljava/util/Map;
+       3: aload_0
+       4: invokeinterface #71,  2           // InterfaceMethod java/util/Map.containsKey:(Ljava/lang/Object;)Z
+       9: ifne          25
+      12: getstatic     #66                 // Field texturePartMapping:Ljava/util/Map;
+      15: aload_0
+      16: invokestatic  #77                 // Method com/google/common/collect/Sets.newHashSet:()Ljava/util/HashSet;
+      19: invokeinterface #81,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      24: pop
+      25: getstatic     #66                 // Field texturePartMapping:Ljava/util/Map;
+      28: aload_0
+      29: invokeinterface #85,  2           // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      34: checkcast     #48                 // class java/util/Set
+      37: aload_1
+      38: invokeinterface #61,  2           // InterfaceMethod java/util/Set.add:(Ljava/lang/Object;)Z
+      43: pop
+      44: aload_0
+      45: invokestatic  #87                 // Method registerTexture:(Lnet/minecraft/util/ResourceLocation;)V
+      48: return
+
+  public void createCustomTextures(net.minecraftforge.client.event.TextureStitchEvent$Pre);
+    Code:
+       0: getstatic     #100                // Field slimeknights/tconstruct/library/client/material/MaterialRenderInfoLoader.INSTANCE:Lslimeknights/tconstruct/library/client/material/MaterialRenderInfoLoader;
+       3: invokestatic  #106                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       6: invokevirtual #110                // Method net/minecraft/client/Minecraft.func_110442_L:()Lnet/minecraft/client/resources/IResourceManager;
+       9: invokevirtual #114                // Method slimeknights/tconstruct/library/client/material/MaterialRenderInfoLoader.func_110549_a:(Lnet/minecraft/client/resources/IResourceManager;)V
+      12: aload_0
+      13: iconst_0
+      14: putfield      #116                // Field createdTextures:I
+      17: aload_0
+      18: aload_1
+      19: invokevirtual #120                // Method net/minecraftforge/client/event/TextureStitchEvent$Pre.getMap:()Lnet/minecraft/client/renderer/texture/TextureMap;
+      22: invokespecial #124                // Method createMaterialTextures:(Lnet/minecraft/client/renderer/texture/TextureMap;)V
+      25: aload_0
+      26: aload_1
+      27: invokevirtual #120                // Method net/minecraftforge/client/event/TextureStitchEvent$Pre.getMap:()Lnet/minecraft/client/renderer/texture/TextureMap;
+      30: invokespecial #127                // Method createPatterntextures:(Lnet/minecraft/client/renderer/texture/TextureMap;)V
+      33: getstatic     #129                // Field log:Lorg/apache/logging/log4j/Logger;
+      36: new           #131                // class java/lang/StringBuilder
+      39: dup
+      40: invokespecial #132                // Method java/lang/StringBuilder."<init>":()V
+      43: ldc           #134                // String Generated
+      45: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      48: aload_0
+      49: getfield      #116                // Field createdTextures:I
+      52: invokevirtual #141                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      55: ldc           #143                // String  Textures for Materials
+      57: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      60: invokevirtual #147                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      63: invokeinterface #153,  2          // InterfaceMethod org/apache/logging/log4j/Logger.debug:(Ljava/lang/String;)V
+      68: return
+
+  private void createMaterialTextures(net.minecraft.client.renderer.texture.TextureMap);
+    Code:
+       0: getstatic     #46                 // Field baseTextures:Ljava/util/Set;
+       3: invokeinterface #159,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+       8: astore_2
+       9: aload_2
+      10: invokeinterface #165,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      15: ifeq          259
+      18: aload_2
+      19: invokeinterface #169,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      24: checkcast     #171                // class net/minecraft/util/ResourceLocation
+      27: astore_3
+      28: aload_3
+      29: invokevirtual #172                // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      32: ldc           #174                // String minecraft:missingno
+      34: invokevirtual #179                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      37: ifeq          43
+      40: goto          9
+      43: getstatic     #66                 // Field texturePartMapping:Ljava/util/Map;
+      46: aload_3
+      47: invokeinterface #85,  2           // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      52: checkcast     #48                 // class java/util/Set
+      55: astore        4
+      57: invokestatic  #185                // Method com/google/common/collect/Maps.newHashMap:()Ljava/util/HashMap;
+      60: astore        5
+      62: invokestatic  #191                // Method slimeknights/tconstruct/library/TinkerRegistry.getAllMaterials:()Ljava/util/Collection;
+      65: invokeinterface #194,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      70: astore        6
+      72: aload         6
+      74: invokeinterface #165,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      79: ifeq          202
+      82: aload         6
+      84: invokeinterface #169,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      89: checkcast     #196                // class slimeknights/tconstruct/library/materials/Material
+      92: astore        7
+      94: aload         4
+      96: ifnull        107
+      99: aload         7
+     101: instanceof    #198                // class slimeknights/tconstruct/library/materials/MaterialGUI
+     104: ifeq          113
+     107: iconst_1
+     108: istore        8
+     110: goto          164
+     113: iconst_0
+     114: istore        8
+     116: aload         4
+     118: invokeinterface #159,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+     123: astore        9
+     125: aload         9
+     127: invokeinterface #165,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     132: ifeq          164
+     135: aload         9
+     137: invokeinterface #169,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     142: checkcast     #200                // class slimeknights/tconstruct/library/tools/IToolPart
+     145: astore        10
+     147: iload         8
+     149: aload         10
+     151: aload         7
+     153: invokeinterface #204,  2          // InterfaceMethod slimeknights/tconstruct/library/tools/IToolPart.canUseMaterialForRendering:(Lslimeknights/tconstruct/library/materials/Material;)Z
+     158: ior
+     159: istore        8
+     161: goto          125
+     164: iload         8
+     166: ifeq          199
+     169: aload_0
+     170: aload         7
+     172: aload_3
+     173: aload_1
+     174: invokespecial #208                // Method createTexture:(Lslimeknights/tconstruct/library/materials/Material;Lnet/minecraft/util/ResourceLocation;Lnet/minecraft/client/renderer/texture/TextureMap;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+     177: astore        9
+     179: aload         9
+     181: ifnull        199
+     184: aload         5
+     186: aload         7
+     188: getfield      #211                // Field slimeknights/tconstruct/library/materials/Material.identifier:Ljava/lang/String;
+     191: aload         9
+     193: invokeinterface #81,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     198: pop
+     199: goto          72
+     202: aload_3
+     203: invokestatic  #215                // Method belongsToToolPart:(Lnet/minecraft/util/ResourceLocation;)Z
+     206: ifeq          241
+     209: aload_0
+     210: getstatic     #217                // Field guiMaterial:Lslimeknights/tconstruct/library/materials/Material;
+     213: aload_3
+     214: aload_1
+     215: invokespecial #208                // Method createTexture:(Lslimeknights/tconstruct/library/materials/Material;Lnet/minecraft/util/ResourceLocation;Lnet/minecraft/client/renderer/texture/TextureMap;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+     218: astore        6
+     220: aload         6
+     222: ifnull        241
+     225: aload         5
+     227: getstatic     #217                // Field guiMaterial:Lslimeknights/tconstruct/library/materials/Material;
+     230: getfield      #211                // Field slimeknights/tconstruct/library/materials/Material.identifier:Ljava/lang/String;
+     233: aload         6
+     235: invokeinterface #81,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     240: pop
+     241: getstatic     #219                // Field sprites:Ljava/util/Map;
+     244: aload_3
+     245: invokevirtual #172                // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+     248: aload         5
+     250: invokeinterface #81,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     255: pop
+     256: goto          9
+     259: return
+
+  private net.minecraft.client.renderer.texture.TextureAtlasSprite createTexture(slimeknights.tconstruct.library.materials.Material, net.minecraft.util.ResourceLocation, net.minecraft.client.renderer.texture.TextureMap);
+    Code:
+       0: new           #131                // class java/lang/StringBuilder
+       3: dup
+       4: invokespecial #132                // Method java/lang/StringBuilder."<init>":()V
+       7: aload_2
+       8: invokevirtual #172                // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      11: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      14: ldc           #235                // String _
+      16: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      19: aload_1
+      20: getfield      #211                // Field slimeknights/tconstruct/library/materials/Material.identifier:Ljava/lang/String;
+      23: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: invokevirtual #147                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      29: astore        4
+      31: aload         4
+      33: invokestatic  #239                // Method exists:(Ljava/lang/String;)Z
+      36: ifeq          57
+      39: aload_3
+      40: new           #171                // class net/minecraft/util/ResourceLocation
+      43: dup
+      44: aload         4
+      46: invokespecial #241                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+      49: invokevirtual #245                // Method net/minecraft/client/renderer/texture/TextureMap.func_174942_a:(Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+      52: astore        5
+      54: goto          198
+      57: aload_1
+      58: getfield      #249                // Field slimeknights/tconstruct/library/materials/Material.renderInfo:Lslimeknights/tconstruct/library/client/MaterialRenderInfo;
+      61: ifnonnull     66
+      64: aconst_null
+      65: areturn
+      66: aload_1
+      67: getfield      #249                // Field slimeknights/tconstruct/library/materials/Material.renderInfo:Lslimeknights/tconstruct/library/client/MaterialRenderInfo;
+      70: invokeinterface #254,  1          // InterfaceMethod slimeknights/tconstruct/library/client/MaterialRenderInfo.getTextureSuffix:()Ljava/lang/String;
+      75: ifnull        174
+      78: new           #131                // class java/lang/StringBuilder
+      81: dup
+      82: invokespecial #132                // Method java/lang/StringBuilder."<init>":()V
+      85: aload_2
+      86: invokevirtual #172                // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      89: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      92: ldc           #235                // String _
+      94: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      97: aload_1
+      98: getfield      #249                // Field slimeknights/tconstruct/library/materials/Material.renderInfo:Lslimeknights/tconstruct/library/client/MaterialRenderInfo;
+     101: invokeinterface #254,  1          // InterfaceMethod slimeknights/tconstruct/library/client/MaterialRenderInfo.getTextureSuffix:()Ljava/lang/String;
+     106: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     109: invokevirtual #147                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     112: astore        6
+     114: aload_3
+     115: aload         6
+     117: invokevirtual #258                // Method net/minecraft/client/renderer/texture/TextureMap.getTextureExtry:(Ljava/lang/String;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+     120: astore        7
+     122: aload         7
+     124: ifnonnull     156
+     127: aload         6
+     129: invokestatic  #239                // Method exists:(Ljava/lang/String;)Z
+     132: ifeq          156
+     135: new           #171                // class net/minecraft/util/ResourceLocation
+     138: dup
+     139: aload         6
+     141: invokespecial #241                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     144: invokestatic  #263                // Method slimeknights/tconstruct/library/client/texture/TinkerTexture.loadManually:(Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+     147: astore        7
+     149: aload_3
+     150: aload         7
+     152: invokevirtual #267                // Method net/minecraft/client/renderer/texture/TextureMap.setTextureEntry:(Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;)Z
+     155: pop
+     156: aload         7
+     158: ifnull        174
+     161: new           #171                // class net/minecraft/util/ResourceLocation
+     164: dup
+     165: aload         7
+     167: invokevirtual #272                // Method net/minecraft/client/renderer/texture/TextureAtlasSprite.func_94215_i:()Ljava/lang/String;
+     170: invokespecial #241                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     173: astore_2
+     174: aload_1
+     175: getfield      #249                // Field slimeknights/tconstruct/library/materials/Material.renderInfo:Lslimeknights/tconstruct/library/client/MaterialRenderInfo;
+     178: aload_2
+     179: aload         4
+     181: invokeinterface #276,  3          // InterfaceMethod slimeknights/tconstruct/library/client/MaterialRenderInfo.getTexture:(Lnet/minecraft/util/ResourceLocation;Ljava/lang/String;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+     186: astore        5
+     188: aload_0
+     189: dup
+     190: getfield      #116                // Field createdTextures:I
+     193: iconst_1
+     194: iadd
+     195: putfield      #116                // Field createdTextures:I
+     198: aload         5
+     200: ifnull        222
+     203: aload_1
+     204: getfield      #249                // Field slimeknights/tconstruct/library/materials/Material.renderInfo:Lslimeknights/tconstruct/library/client/MaterialRenderInfo;
+     207: invokeinterface #279,  1          // InterfaceMethod slimeknights/tconstruct/library/client/MaterialRenderInfo.isStitched:()Z
+     212: ifeq          222
+     215: aload_3
+     216: aload         5
+     218: invokevirtual #267                // Method net/minecraft/client/renderer/texture/TextureMap.setTextureEntry:(Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;)Z
+     221: pop
+     222: aload         5
+     224: areturn
+
+  private void createPatterntextures(net.minecraft.client.renderer.texture.TextureMap);
+    Code:
+       0: getstatic     #284                // Field patternModelLocation:Lnet/minecraft/util/ResourceLocation;
+       3: ifnull        23
+       6: aload_0
+       7: aload_1
+       8: getstatic     #284                // Field patternModelLocation:Lnet/minecraft/util/ResourceLocation;
+      11: invokestatic  #287                // Method slimeknights/tconstruct/library/TinkerRegistry.getPatternItems:()Ljava/util/Collection;
+      14: ldc_w         #289                // class slimeknights/tconstruct/library/client/texture/PatternTexture
+      17: invokevirtual #293                // Method createPatternTexturesFor:(Lnet/minecraft/client/renderer/texture/TextureMap;Lnet/minecraft/util/ResourceLocation;Ljava/lang/Iterable;Ljava/lang/Class;)Ljava/lang/String;
+      20: putstatic     #295                // Field patternLocString:Ljava/lang/String;
+      23: getstatic     #297                // Field castModelLocation:Lnet/minecraft/util/ResourceLocation;
+      26: ifnull        46
+      29: aload_0
+      30: aload_1
+      31: getstatic     #297                // Field castModelLocation:Lnet/minecraft/util/ResourceLocation;
+      34: invokestatic  #300                // Method slimeknights/tconstruct/library/TinkerRegistry.getCastItems:()Ljava/util/Collection;
+      37: ldc_w         #302                // class slimeknights/tconstruct/library/client/texture/CastTexture
+      40: invokevirtual #293                // Method createPatternTexturesFor:(Lnet/minecraft/client/renderer/texture/TextureMap;Lnet/minecraft/util/ResourceLocation;Ljava/lang/Iterable;Ljava/lang/Class;)Ljava/lang/String;
+      43: putstatic     #304                // Field castLocString:Ljava/lang/String;
+      46: return
+
+  public java.lang.String createPatternTexturesFor(net.minecraft.client.renderer.texture.TextureMap, net.minecraft.util.ResourceLocation, java.lang.Iterable<net.minecraft.item.Item>, java.lang.Class<? extends slimeknights.tconstruct.library.client.texture.TextureColoredTexture>);
+    Code:
+       0: aload         4
+       2: iconst_3
+       3: anewarray     #309                // class java/lang/Class
+       6: dup
+       7: iconst_0
+       8: ldc           #171                // class net/minecraft/util/ResourceLocation
+      10: aastore
+      11: dup
+      12: iconst_1
+      13: ldc           #171                // class net/minecraft/util/ResourceLocation
+      15: aastore
+      16: dup
+      17: iconst_2
+      18: ldc           #176                // class java/lang/String
+      20: aastore
+      21: invokevirtual #313                // Method java/lang/Class.getConstructor:([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+      24: astore        5
+      26: aload_2
+      27: invokestatic  #319                // Method net/minecraftforge/client/model/ModelLoaderRegistry.getModel:(Lnet/minecraft/util/ResourceLocation;)Lnet/minecraftforge/client/model/IModel;
+      30: astore        8
+      32: aload         8
+      34: invokeinterface #324,  1          // InterfaceMethod net/minecraftforge/client/model/IModel.getTextures:()Ljava/util/Collection;
+      39: invokeinterface #194,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      44: invokeinterface #169,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      49: checkcast     #171                // class net/minecraft/util/ResourceLocation
+      52: astore        7
+      54: aload         7
+      56: invokevirtual #172                // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      59: astore        6
+      61: goto          78
+      64: astore        8
+      66: getstatic     #129                // Field log:Lorg/apache/logging/log4j/Logger;
+      69: aload         8
+      71: invokeinterface #328,  2          // InterfaceMethod org/apache/logging/log4j/Logger.error:(Ljava/lang/Object;)V
+      76: aconst_null
+      77: areturn
+      78: aload_3
+      79: invokeinterface #333,  1          // InterfaceMethod java/lang/Iterable.iterator:()Ljava/util/Iterator;
+      84: astore        8
+      86: aload         8
+      88: invokeinterface #165,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      93: ifeq          345
+      96: aload         8
+      98: invokeinterface #169,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     103: checkcast     #335                // class net/minecraft/item/Item
+     106: astore        9
+     108: aload         9
+     110: invokestatic  #341                // Method slimeknights/tconstruct/library/tools/Pattern.getTextureIdentifier:(Lnet/minecraft/item/Item;)Ljava/lang/String;
+     113: astore        10
+     115: new           #131                // class java/lang/StringBuilder
+     118: dup
+     119: invokespecial #132                // Method java/lang/StringBuilder."<init>":()V
+     122: aload         6
+     124: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     127: aload         10
+     129: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     132: invokevirtual #147                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     135: astore        11
+     137: aload         11
+     139: invokestatic  #239                // Method exists:(Ljava/lang/String;)Z
+     142: ifeq          170
+     145: aload_1
+     146: new           #171                // class net/minecraft/util/ResourceLocation
+     149: dup
+     150: aload         11
+     152: invokespecial #241                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     155: invokevirtual #245                // Method net/minecraft/client/renderer/texture/TextureMap.func_174942_a:(Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+     158: astore        12
+     160: aload_1
+     161: aload         12
+     163: invokevirtual #267                // Method net/minecraft/client/renderer/texture/TextureMap.setTextureEntry:(Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;)Z
+     166: pop
+     167: goto          327
+     170: aload         9
+     172: invokevirtual #345                // Method net/minecraft/item/Item.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+     175: astore        13
+     177: new           #171                // class net/minecraft/util/ResourceLocation
+     180: dup
+     181: aload         13
+     183: invokevirtual #348                // Method net/minecraft/util/ResourceLocation.func_110624_b:()Ljava/lang/String;
+     186: new           #131                // class java/lang/StringBuilder
+     189: dup
+     190: invokespecial #132                // Method java/lang/StringBuilder."<init>":()V
+     193: ldc_w         #350                // String item/parts/
+     196: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     199: aload         13
+     201: invokevirtual #353                // Method net/minecraft/util/ResourceLocation.func_110623_a:()Ljava/lang/String;
+     204: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     207: getstatic     #358                // Field slimeknights/tconstruct/library/client/model/MaterialModelLoader.EXTENSION:Ljava/lang/String;
+     210: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     213: invokevirtual #147                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     216: invokespecial #361                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+     219: invokestatic  #319                // Method net/minecraftforge/client/model/ModelLoaderRegistry.getModel:(Lnet/minecraft/util/ResourceLocation;)Lnet/minecraftforge/client/model/IModel;
+     222: astore        14
+     224: aload         14
+     226: invokeinterface #324,  1          // InterfaceMethod net/minecraftforge/client/model/IModel.getTextures:()Ljava/util/Collection;
+     231: invokeinterface #194,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+     236: invokeinterface #169,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     241: checkcast     #171                // class net/minecraft/util/ResourceLocation
+     244: astore        15
+     246: aload         14
+     248: invokestatic  #365                // Method net/minecraftforge/client/model/ModelLoaderRegistry.getMissingModel:()Lnet/minecraftforge/client/model/IModel;
+     251: if_acmpeq     327
+     254: aload         5
+     256: iconst_3
+     257: anewarray     #4                  // class java/lang/Object
+     260: dup
+     261: iconst_0
+     262: aload         15
+     264: aastore
+     265: dup
+     266: iconst_1
+     267: aload         7
+     269: aastore
+     270: dup
+     271: iconst_2
+     272: aload         11
+     274: aastore
+     275: invokevirtual #369                // Method java/lang/reflect/Constructor.newInstance:([Ljava/lang/Object;)Ljava/lang/Object;
+     278: checkcast     #269                // class net/minecraft/client/renderer/texture/TextureAtlasSprite
+     281: astore        12
+     283: aload         14
+     285: instanceof    #371                // class slimeknights/tconstruct/library/client/model/IPatternOffset
+     288: ifeq          320
+     291: aload         14
+     293: checkcast     #371                // class slimeknights/tconstruct/library/client/model/IPatternOffset
+     296: astore        16
+     298: aload         12
+     300: checkcast     #373                // class slimeknights/tconstruct/library/client/texture/TextureColoredTexture
+     303: aload         16
+     305: invokeinterface #377,  1          // InterfaceMethod slimeknights/tconstruct/library/client/model/IPatternOffset.getXOffset:()I
+     310: aload         16
+     312: invokeinterface #380,  1          // InterfaceMethod slimeknights/tconstruct/library/client/model/IPatternOffset.getYOffset:()I
+     317: invokevirtual #384                // Method slimeknights/tconstruct/library/client/texture/TextureColoredTexture.setOffset:(II)V
+     320: aload_1
+     321: aload         12
+     323: invokevirtual #267                // Method net/minecraft/client/renderer/texture/TextureMap.setTextureEntry:(Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;)Z
+     326: pop
+     327: goto          342
+     330: astore        10
+     332: getstatic     #129                // Field log:Lorg/apache/logging/log4j/Logger;
+     335: aload         10
+     337: invokeinterface #328,  2          // InterfaceMethod org/apache/logging/log4j/Logger.error:(Ljava/lang/Object;)V
+     342: goto          86
+     345: aload         6
+     347: areturn
+    Exception table:
+       from    to  target type
+           0    61    64   Class java/lang/Exception
+         108   327   330   Class java/lang/Exception
+
+  public static boolean exists(java.lang.String);
+    Code:
+       0: aconst_null
+       1: astore_1
+       2: new           #171                // class net/minecraft/util/ResourceLocation
+       5: dup
+       6: aload_0
+       7: invokespecial #241                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+      10: astore_2
+      11: new           #171                // class net/minecraft/util/ResourceLocation
+      14: dup
+      15: aload_2
+      16: invokevirtual #348                // Method net/minecraft/util/ResourceLocation.func_110624_b:()Ljava/lang/String;
+      19: new           #131                // class java/lang/StringBuilder
+      22: dup
+      23: invokespecial #132                // Method java/lang/StringBuilder."<init>":()V
+      26: ldc_w         #413                // String textures/
+      29: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      32: aload_2
+      33: invokevirtual #353                // Method net/minecraft/util/ResourceLocation.func_110623_a:()Ljava/lang/String;
+      36: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      39: ldc_w         #415                // String .png
+      42: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      45: invokevirtual #147                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      48: invokespecial #361                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      51: astore_2
+      52: invokestatic  #106                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      55: invokevirtual #110                // Method net/minecraft/client/Minecraft.func_110442_L:()Lnet/minecraft/client/resources/IResourceManager;
+      58: aload_2
+      59: invokeinterface #421,  2          // InterfaceMethod net/minecraft/client/resources/IResourceManager.func_135056_b:(Lnet/minecraft/util/ResourceLocation;)Ljava/util/List;
+      64: astore_1
+      65: aload_1
+      66: ifnull        199
+      69: aload_1
+      70: invokeinterface #424,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      75: astore_2
+      76: aload_2
+      77: invokeinterface #165,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      82: ifeq          102
+      85: aload_2
+      86: invokeinterface #169,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      91: checkcast     #426                // class net/minecraft/client/resources/IResource
+      94: astore_3
+      95: aload_3
+      96: invokestatic  #432                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Closeable;)V
+      99: goto          76
+     102: goto          199
+     105: astore_2
+     106: iconst_0
+     107: istore_3
+     108: aload_1
+     109: ifnull        150
+     112: aload_1
+     113: invokeinterface #424,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     118: astore        4
+     120: aload         4
+     122: invokeinterface #165,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     127: ifeq          150
+     130: aload         4
+     132: invokeinterface #169,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     137: checkcast     #426                // class net/minecraft/client/resources/IResource
+     140: astore        5
+     142: aload         5
+     144: invokestatic  #432                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Closeable;)V
+     147: goto          120
+     150: iload_3
+     151: ireturn
+     152: astore        6
+     154: aload_1
+     155: ifnull        196
+     158: aload_1
+     159: invokeinterface #424,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     164: astore        7
+     166: aload         7
+     168: invokeinterface #165,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     173: ifeq          196
+     176: aload         7
+     178: invokeinterface #169,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     183: checkcast     #426                // class net/minecraft/client/resources/IResource
+     186: astore        8
+     188: aload         8
+     190: invokestatic  #432                // Method org/apache/commons/io/IOUtils.closeQuietly:(Ljava/io/Closeable;)V
+     193: goto          166
+     196: aload         6
+     198: athrow
+     199: iconst_1
+     200: ireturn
+    Exception table:
+       from    to  target type
+           2    65   105   Class java/io/IOException
+           2    65   152   any
+         105   108   152   any
+         152   154   152   any
+
+  public void func_110549_a(net.minecraft.client.resources.IResourceManager);
+    Code:
+       0: getstatic     #46                 // Field baseTextures:Ljava/util/Set;
+       3: invokeinterface #446,  1          // InterfaceMethod java/util/Set.clear:()V
+       8: getstatic     #219                // Field sprites:Ljava/util/Map;
+      11: invokeinterface #449,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+      16: invokeinterface #194,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      21: astore_2
+      22: aload_2
+      23: invokeinterface #165,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      28: ifeq          50
+      31: aload_2
+      32: invokeinterface #169,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      37: checkcast     #68                 // class java/util/Map
+      40: astore_3
+      41: aload_3
+      42: invokeinterface #450,  1          // InterfaceMethod java/util/Map.clear:()V
+      47: goto          22
+      50: getstatic     #219                // Field sprites:Ljava/util/Map;
+      53: invokeinterface #450,  1          // InterfaceMethod java/util/Map.clear:()V
+      58: return
+
+  public static boolean belongsToToolPart(net.minecraft.util.ResourceLocation);
+    Code:
+       0: invokestatic  #456                // Method slimeknights/tconstruct/library/TinkerRegistry.getToolParts:()Ljava/util/Set;
+       3: invokeinterface #159,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+       8: astore_1
+       9: aload_1
+      10: invokeinterface #165,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      15: ifeq          152
+      18: aload_1
+      19: invokeinterface #169,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      24: checkcast     #200                // class slimeknights/tconstruct/library/tools/IToolPart
+      27: astore_2
+      28: aload_2
+      29: instanceof    #335                // class net/minecraft/item/Item
+      32: ifne          38
+      35: goto          9
+      38: aload_2
+      39: invokestatic  #460                // Method slimeknights/tconstruct/library/client/model/MaterialModelLoader.getToolPartModelLocation:(Lslimeknights/tconstruct/library/tools/IToolPart;)Ljava/util/Optional;
+      42: astore_3
+      43: aload_3
+      44: invokevirtual #465                // Method java/util/Optional.isPresent:()Z
+      47: ifeq          143
+      50: aload_3
+      51: invokevirtual #467                // Method java/util/Optional.get:()Ljava/lang/Object;
+      54: checkcast     #171                // class net/minecraft/util/ResourceLocation
+      57: astore        4
+      59: new           #171                // class net/minecraft/util/ResourceLocation
+      62: dup
+      63: aload         4
+      65: invokevirtual #348                // Method net/minecraft/util/ResourceLocation.func_110624_b:()Ljava/lang/String;
+      68: new           #131                // class java/lang/StringBuilder
+      71: dup
+      72: invokespecial #132                // Method java/lang/StringBuilder."<init>":()V
+      75: ldc_w         #469                // String item/
+      78: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      81: aload         4
+      83: invokevirtual #353                // Method net/minecraft/util/ResourceLocation.func_110623_a:()Ljava/lang/String;
+      86: invokevirtual #138                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      89: invokevirtual #147                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      92: invokespecial #361                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      95: astore        5
+      97: aload         5
+      99: invokestatic  #319                // Method net/minecraftforge/client/model/ModelLoaderRegistry.getModel:(Lnet/minecraft/util/ResourceLocation;)Lnet/minecraftforge/client/model/IModel;
+     102: astore        6
+     104: aload         6
+     106: invokeinterface #324,  1          // InterfaceMethod net/minecraftforge/client/model/IModel.getTextures:()Ljava/util/Collection;
+     111: invokeinterface #194,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+     116: invokeinterface #169,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     121: checkcast     #171                // class net/minecraft/util/ResourceLocation
+     124: astore        7
+     126: aload         7
+     128: invokevirtual #172                // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+     131: aload_0
+     132: invokevirtual #172                // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+     135: invokevirtual #179                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     138: ifeq          143
+     141: iconst_1
+     142: ireturn
+     143: goto          149
+     146: astore_3
+     147: iconst_0
+     148: ireturn
+     149: goto          9
+     152: iconst_0
+     153: ireturn
+    Exception table:
+       from    to  target type
+          38   142   146   Class java/lang/Exception
+
+  static {};
+    Code:
+       0: new           #2                  // class slimeknights/tconstruct/library/client/CustomTextureCreator
+       3: dup
+       4: invokespecial #476                // Method "<init>":()V
+       7: putstatic     #478                // Field INSTANCE:Lslimeknights/tconstruct/library/client/CustomTextureCreator;
+      10: ldc_w         #480                // String TextureGen
+      13: invokestatic  #486                // Method slimeknights/tconstruct/library/Util.getLogger:(Ljava/lang/String;)Lorg/apache/logging/log4j/Logger;
+      16: putstatic     #129                // Field log:Lorg/apache/logging/log4j/Logger;
+      19: invokestatic  #185                // Method com/google/common/collect/Maps.newHashMap:()Ljava/util/HashMap;
+      22: putstatic     #219                // Field sprites:Ljava/util/Map;
+      25: invokestatic  #77                 // Method com/google/common/collect/Sets.newHashSet:()Ljava/util/HashSet;
+      28: putstatic     #46                 // Field baseTextures:Ljava/util/Set;
+      31: invokestatic  #185                // Method com/google/common/collect/Maps.newHashMap:()Ljava/util/HashMap;
+      34: putstatic     #66                 // Field texturePartMapping:Ljava/util/Map;
+      37: new           #198                // class slimeknights/tconstruct/library/materials/MaterialGUI
+      40: dup
+      41: ldc_w         #488                // String _internal_gui
+      44: invokespecial #489                // Method slimeknights/tconstruct/library/materials/MaterialGUI."<init>":(Ljava/lang/String;)V
+      47: putstatic     #217                // Field guiMaterial:Lslimeknights/tconstruct/library/materials/Material;
+      50: getstatic     #217                // Field guiMaterial:Lslimeknights/tconstruct/library/materials/Material;
+      53: new           #14                 // class slimeknights/tconstruct/library/client/CustomTextureCreator$1
+      56: dup
+      57: invokespecial #490                // Method slimeknights/tconstruct/library/client/CustomTextureCreator$1."<init>":()V
+      60: invokevirtual #494                // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+      63: return
+}

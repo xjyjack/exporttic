@@ -1,0 +1,1729 @@
+{
+  "generator": "exporttic",
+  "mod_version": "1.0.0",
+  "language": "zh_cn",
+  "exported_at": "2026-12-07 21:59:39",
+  "material_count": 45,
+  "materials": [
+    {
+      "id": "wood",
+      "name": "木",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -7444965,
+        "representative_item": "minecraft:planks"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 35",
+            "挖掘等级: 石头",
+            "挖掘速度: 2",
+            "攻击力: 2"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 1",
+            "耐久: 25"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 15"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 1",
+            "范围系数: 1"
+          ]
+        },
+        "shaft": {
+          "localized_info": [
+            "强化: 1"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "ecological"
+        ],
+        "handle": [
+          "ecological"
+        ],
+        "extra": [
+          "ecological"
+        ],
+        "bow": [
+          "ecological"
+        ],
+        "shaft": [
+          "ecological"
+        ]
+      }
+    },
+    {
+      "id": "stone",
+      "name": "石",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -6710887,
+        "representative_item": "minecraft:cobblestone"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 120",
+            "挖掘等级: 铁",
+            "挖掘速度: 4",
+            "攻击力: 3"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 0.5",
+            "耐久: -50"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 20"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 5",
+            "范围系数: 0.4",
+            "附加伤害: -1"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "cheapskate"
+        ],
+        "handle": [
+          "cheap"
+        ],
+        "extra": [
+          "cheap"
+        ],
+        "bow": [
+          "cheap"
+        ]
+      }
+    },
+    {
+      "id": "flint",
+      "name": "燧石",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -9868951,
+        "representative_item": "minecraft:flint"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 150",
+            "挖掘等级: 铁",
+            "挖掘速度: 5",
+            "攻击力: 2.9"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 0.6",
+            "耐久: -60"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 40"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 5",
+            "范围系数: 0.4",
+            "附加伤害: -1"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "crude2"
+        ],
+        "handle": [
+          "crude1"
+        ],
+        "extra": [
+          "crude1"
+        ],
+        "bow": [
+          "crude1"
+        ]
+      }
+    },
+    {
+      "id": "cactus",
+      "name": "仙人掌",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -16735985,
+        "representative_item": "minecraft:cactus"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 210",
+            "挖掘等级: 铁",
+            "挖掘速度: 4",
+            "攻击力: 3.4"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 0.85",
+            "耐久: 20"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 50"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 0.95",
+            "范围系数: 0.9"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "prickly"
+        ],
+        "handle": [
+          "spiky"
+        ],
+        "extra": [
+          "spiky"
+        ],
+        "bow": [
+          "spiky"
+        ]
+      }
+    },
+    {
+      "id": "bone",
+      "name": "骨头",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -1186113,
+        "representative_item": "minecraft:bone"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 200",
+            "挖掘等级: 铁",
+            "挖掘速度: 5.09",
+            "攻击力: 2.5"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 1.1",
+            "耐久: 50"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 65"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 1.05",
+            "范围系数: 1.15"
+          ]
+        },
+        "shaft": {
+          "localized_info": [
+            "强化: 0.9",
+            "额外弹药: 5"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "splintering"
+        ],
+        "handle": [
+          "fractured"
+        ],
+        "extra": [
+          "fractured"
+        ],
+        "bow": [
+          "fractured"
+        ],
+        "shaft": [
+          "splitting"
+        ]
+      }
+    },
+    {
+      "id": "obsidian",
+      "name": "黑曜石",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": true,
+        "text_color": -10478396,
+        "fluid": "obsidian",
+        "representative_item": "minecraft:obsidian"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 139",
+            "挖掘等级: 钴",
+            "挖掘速度: 7.07",
+            "攻击力: 4.2"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 0.9",
+            "耐久: -100"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 90"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 5",
+            "范围系数: 0.4",
+            "附加伤害: -1"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "duritos"
+        ],
+        "handle": [
+          "duritos"
+        ],
+        "extra": [
+          "duritos"
+        ],
+        "bow": [
+          "duritos"
+        ]
+      }
+    },
+    {
+      "id": "prismarine",
+      "name": "海晶石",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -8462660,
+        "representative_item": "minecraft:prismarine"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 430",
+            "挖掘等级: 铁",
+            "挖掘速度: 5.5",
+            "攻击力: 6.2"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 0.6",
+            "耐久: -150"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 100"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 5",
+            "范围系数: 0.4",
+            "附加伤害: -1"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "jagged",
+          "aquadynamic"
+        ],
+        "handle": [
+          "aquadynamic"
+        ],
+        "extra": [
+          "aquadynamic"
+        ],
+        "bow": [
+          "aquadynamic"
+        ]
+      }
+    },
+    {
+      "id": "endstone",
+      "name": "末地石",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -2041712,
+        "representative_item": "minecraft:end_stone"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 420",
+            "挖掘等级: 黑曜石",
+            "挖掘速度: 3.23",
+            "攻击力: 3.23"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 0.85"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 42"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 5",
+            "范围系数: 0.4",
+            "附加伤害: -1"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "alien"
+        ],
+        "handle": [
+          "enderference"
+        ],
+        "extra": [
+          "enderference"
+        ],
+        "bow": [
+          "enderference"
+        ],
+        "projectile": [
+          "enderference"
+        ]
+      }
+    },
+    {
+      "id": "paper",
+      "name": "纸",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -1,
+        "representative_item": "minecraft:paper"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 12",
+            "挖掘等级: 石头",
+            "挖掘速度: 0.51",
+            "攻击力: 0.05"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 0.1",
+            "耐久: 5"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 15"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 0.67",
+            "范围系数: 0.4",
+            "附加伤害: -2"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "writable2"
+        ],
+        "handle": [
+          "writable1"
+        ],
+        "extra": [
+          "writable1"
+        ],
+        "bow": [
+          "writable1"
+        ]
+      }
+    },
+    {
+      "id": "sponge",
+      "name": "海绵",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -3486642,
+        "representative_item": "minecraft:sponge"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 1,050",
+            "挖掘等级: 石头",
+            "挖掘速度: 3.02"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 1.2",
+            "耐久: 250"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 250"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 0.87",
+            "范围系数: 0.75"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "squeaky"
+        ],
+        "handle": [
+          "squeaky"
+        ],
+        "extra": [
+          "squeaky"
+        ],
+        "bow": [
+          "squeaky"
+        ]
+      }
+    },
+    {
+      "id": "firewood",
+      "name": "烈焰木",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -3386624,
+        "representative_item": "tconstruct:firewood:1"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 550",
+            "挖掘等级: 石头",
+            "挖掘速度: 6",
+            "攻击力: 5.5"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 1",
+            "耐久: -200"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 150"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 1",
+            "范围系数: 1"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "autosmelt"
+        ],
+        "handle": [
+          "autosmelt"
+        ],
+        "extra": [
+          "autosmelt"
+        ],
+        "bow": [
+          "autosmelt"
+        ]
+      }
+    },
+    {
+      "id": "iron",
+      "name": "铁",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": false,
+        "castable": true,
+        "text_color": -3487030,
+        "fluid": "iron",
+        "representative_item": "minecraft:iron_ingot"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 204",
+            "挖掘等级: 钻石",
+            "挖掘速度: 6",
+            "攻击力: 4"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 0.85",
+            "耐久: 60"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 50"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 2",
+            "范围系数: 1.5",
+            "附加伤害: 7"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "magnetic2"
+        ],
+        "handle": [
+          "magnetic1"
+        ],
+        "extra": [
+          "magnetic1"
+        ],
+        "bow": [
+          "magnetic1"
+        ]
+      }
+    },
+    {
+      "id": "pigiron",
+      "name": "生铁",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": false,
+        "castable": true,
+        "text_color": -1073509,
+        "fluid": "pigiron",
+        "representative_item": "tconstruct:ingots:4"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 380",
+            "挖掘等级: 钻石",
+            "挖掘速度: 6.2",
+            "攻击力: 4.5"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 1.2"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 170"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 1.67",
+            "范围系数: 1.4",
+            "附加伤害: 7"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "baconlicious",
+          "tasty"
+        ],
+        "handle": [
+          "tasty"
+        ],
+        "extra": [
+          "tasty"
+        ],
+        "bow": [
+          "tasty"
+        ]
+      }
+    },
+    {
+      "id": "knightslime",
+      "name": "骑士史莱姆",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": true,
+        "text_color": -946192,
+        "fluid": "knightslime",
+        "representative_item": "tconstruct:ingots:3"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 850",
+            "挖掘等级: 黑曜石",
+            "挖掘速度: 5.8",
+            "攻击力: 5.1"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 0.5",
+            "耐久: 500"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 125"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 2.5",
+            "范围系数: 2",
+            "附加伤害: 2"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "crumbling"
+        ],
+        "handle": [
+          "unnatural"
+        ],
+        "extra": [
+          "unnatural"
+        ],
+        "bow": [
+          "unnatural"
+        ]
+      }
+    },
+    {
+      "id": "slime",
+      "name": "粘液",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -8206221,
+        "representative_item": "tconstruct:materials:9"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 1,000",
+            "挖掘等级: 石头",
+            "挖掘速度: 4.24",
+            "攻击力: 1.8"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 0.7"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 350"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 1.18",
+            "范围系数: 1.3"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "slimey_green"
+        ],
+        "handle": [
+          "slimey_green"
+        ],
+        "extra": [
+          "slimey_green"
+        ],
+        "bow": [
+          "slimey_green"
+        ]
+      }
+    },
+    {
+      "id": "blueslime",
+      "name": "蓝色粘液",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -9123641,
+        "representative_item": "tconstruct:materials:10"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 780",
+            "挖掘等级: 石头",
+            "挖掘速度: 4.03",
+            "攻击力: 1.8"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 1.3",
+            "耐久: -50"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 200"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 0.95",
+            "范围系数: 1"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "slimey_blue"
+        ],
+        "handle": [
+          "slimey_blue"
+        ],
+        "extra": [
+          "slimey_blue"
+        ],
+        "bow": [
+          "slimey_blue"
+        ]
+      }
+    },
+    {
+      "id": "magmaslime",
+      "name": "岩浆粘液",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -27123,
+        "representative_item": "tconstruct:materials:11"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 600",
+            "挖掘等级: 石头",
+            "挖掘速度: 2.1",
+            "攻击力: 7"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 0.85",
+            "耐久: -200"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 150"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 0.91",
+            "范围系数: 1.05",
+            "附加伤害: 1"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "superheat"
+        ],
+        "handle": [
+          "flammable"
+        ],
+        "extra": [
+          "flammable"
+        ],
+        "bow": [
+          "flammable"
+        ]
+      }
+    },
+    {
+      "id": "alubrass",
+      "name": "铝黄铜",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": false,
+        "castable": true,
+        "text_color": -994201,
+        "fluid": "alubrass",
+        "representative_item": "tconstruct:ingots:5"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 450",
+            "挖掘等级: 钻石",
+            "挖掘速度: 7",
+            "攻击力: 3.5"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 1.1",
+            "耐久: 80"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 90"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 2.22",
+            "范围系数: 1.5",
+            "附加伤害: 6"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "depthdigger"
+        ],
+        "handle": [
+          "depthdigger"
+        ],
+        "extra": [
+          "depthdigger"
+        ],
+        "bow": [
+          "depthdigger"
+        ]
+      }
+    },
+    {
+      "id": "alumite",
+      "name": "耐酸铝",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": false,
+        "castable": true,
+        "text_color": -22551,
+        "fluid": "alumite",
+        "representative_item": "tconstruct:ingots:6"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 700",
+            "挖掘等级: 钴",
+            "挖掘速度: 8",
+            "攻击力: 5.5"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 1.25",
+            "耐久: 150"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 100"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 2.5",
+            "范围系数: 1.5",
+            "附加伤害: 8"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "duritos"
+        ],
+        "handle": [
+          "duritos"
+        ],
+        "extra": [
+          "duritos"
+        ],
+        "bow": [
+          "duritos"
+        ]
+      }
+    },
+    {
+      "id": "netherrack",
+      "name": "地狱岩",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -4698289,
+        "representative_item": "minecraft:netherrack"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 270",
+            "挖掘等级: 铁",
+            "挖掘速度: 4.5",
+            "攻击力: 3"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 0.85",
+            "耐久: -150"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 75"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 5",
+            "范围系数: 0.4",
+            "附加伤害: -1"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "aridiculous",
+          "hellish"
+        ],
+        "handle": [
+          "hellish"
+        ],
+        "extra": [
+          "hellish"
+        ],
+        "bow": [
+          "hellish"
+        ]
+      }
+    },
+    {
+      "id": "cobalt",
+      "name": "钴",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": false,
+        "castable": true,
+        "text_color": -14122284,
+        "fluid": "cobalt",
+        "representative_item": "tconstruct:ingots"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 780",
+            "挖掘等级: 钴",
+            "挖掘速度: 12",
+            "攻击力: 4.1"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 0.9",
+            "耐久: 100"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 300"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 1.33",
+            "范围系数: 1.3",
+            "附加伤害: 3"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "momentum"
+        ],
+        "handle": [
+          "lightweight"
+        ],
+        "extra": [
+          "lightweight"
+        ],
+        "bow": [
+          "lightweight"
+        ]
+      }
+    },
+    {
+      "id": "ardite",
+      "name": "阿迪特",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": false,
+        "castable": true,
+        "text_color": -3063280,
+        "fluid": "ardite",
+        "representative_item": "tconstruct:ingots:1"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 990",
+            "挖掘等级: 钴",
+            "挖掘速度: 3.5",
+            "攻击力: 3.6"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 1.4",
+            "耐久: -200"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 450"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 2.22",
+            "范围系数: 0.8",
+            "附加伤害: 1"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "stonebound"
+        ],
+        "handle": [
+          "petramor"
+        ],
+        "extra": [
+          "petramor"
+        ],
+        "bow": [
+          "petramor"
+        ]
+      }
+    },
+    {
+      "id": "manyullyn",
+      "name": "玛玉灵",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": false,
+        "castable": true,
+        "text_color": -6202120,
+        "fluid": "manyullyn",
+        "representative_item": "tconstruct:ingots:2"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 820",
+            "挖掘等级: 钴",
+            "挖掘速度: 7.02",
+            "攻击力: 8.72"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 0.5",
+            "耐久: 250"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 50"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 1.54",
+            "范围系数: 1.2",
+            "附加伤害: 4"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "insatiable"
+        ],
+        "handle": [
+          "coldblooded"
+        ],
+        "extra": [
+          "coldblooded"
+        ],
+        "bow": [
+          "coldblooded"
+        ]
+      }
+    },
+    {
+      "id": "bloodbone",
+      "name": "血骨",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -3735552,
+        "representative_item": "tconstruct:materials:20"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 200",
+            "挖掘等级: 铁",
+            "挖掘速度: 5.09",
+            "攻击力: 2.5"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 1.1",
+            "耐久: 50"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 65"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 1.05",
+            "范围系数: 1.15"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "raging2",
+          "splintering"
+        ],
+        "handle": [
+          "raging1",
+          "fractured"
+        ],
+        "extra": [
+          "raging1",
+          "fractured"
+        ],
+        "bow": [
+          "raging1",
+          "fractured"
+        ]
+      }
+    },
+    {
+      "id": "copper",
+      "name": "铜",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": false,
+        "castable": true,
+        "text_color": -1204473,
+        "fluid": "copper",
+        "representative_item": "tconstruct:common_ingots"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 210",
+            "挖掘等级: 铁",
+            "挖掘速度: 5.3",
+            "攻击力: 3"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 1.05",
+            "耐久: 30"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 100"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 1.67",
+            "范围系数: 1.45",
+            "附加伤害: 5"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "established"
+        ],
+        "handle": [
+          "established"
+        ],
+        "extra": [
+          "established"
+        ],
+        "bow": [
+          "established"
+        ]
+      }
+    },
+    {
+      "id": "bronze",
+      "name": "青铜",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": false,
+        "castable": true,
+        "text_color": -1852056,
+        "fluid": "bronze",
+        "representative_item": "tconstruct:common_ingots:3"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 430",
+            "挖掘等级: 钻石",
+            "挖掘速度: 6.8",
+            "攻击力: 3.5"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 1.1",
+            "耐久: 70"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 80"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 1.82",
+            "范围系数: 1.5",
+            "附加伤害: 6"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "dense"
+        ],
+        "handle": [
+          "dense"
+        ],
+        "extra": [
+          "dense"
+        ],
+        "bow": [
+          "dense"
+        ]
+      }
+    },
+    {
+      "id": "steel",
+      "name": "钢",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": false,
+        "castable": true,
+        "text_color": -5789785,
+        "fluid": "steel",
+        "representative_item": "tconstruct:common_ingots:4"
+      },
+      "stats": {
+        "head": {
+          "localized_info": [
+            "耐久: 540",
+            "挖掘等级: 黑曜石",
+            "挖掘速度: 7",
+            "攻击力: 6"
+          ]
+        },
+        "handle": {
+          "localized_info": [
+            "手柄系数: 0.9",
+            "耐久: 150"
+          ]
+        },
+        "extra": {
+          "localized_info": [
+            "耐久: 25"
+          ]
+        },
+        "bow": {
+          "localized_info": [
+            "拉弓速度: 2.5",
+            "范围系数: 2",
+            "附加伤害: 9"
+          ]
+        }
+      },
+      "traits": {
+        "head": [
+          "sharp"
+        ],
+        "handle": [
+          "stiff"
+        ],
+        "extra": [
+          "stiff"
+        ],
+        "bow": [
+          "stiff"
+        ]
+      }
+    },
+    {
+      "id": "string",
+      "name": "线",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -1118482,
+        "representative_item": "minecraft:string"
+      },
+      "stats": {
+        "bowstring": {
+          "localized_info": [
+            "强化: 1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "slimevine_blue",
+      "name": "史莱姆藤蔓",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -9123641,
+        "representative_item": "tconstruct:slime_vine_blue"
+      },
+      "stats": {
+        "bowstring": {
+          "localized_info": [
+            "强化: 1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "slimevine_purple",
+      "name": "史莱姆藤蔓",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -3640376,
+        "representative_item": "tconstruct:slime_vine_purple"
+      },
+      "stats": {
+        "bowstring": {
+          "localized_info": [
+            "强化: 1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vine",
+      "name": "藤蔓",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -12541681,
+        "representative_item": "minecraft:vine"
+      },
+      "stats": {
+        "bowstring": {
+          "localized_info": [
+            "强化: 1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "blaze",
+      "name": "烈焰棒",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -16128,
+        "representative_item": "minecraft:blaze_rod"
+      },
+      "stats": {
+        "shaft": {
+          "localized_info": [
+            "强化: 0.8",
+            "额外弹药: 3"
+          ]
+        }
+      },
+      "traits": {
+        "shaft": [
+          "hovering"
+        ]
+      }
+    },
+    {
+      "id": "reed",
+      "name": "甘蔗",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -5579916,
+        "representative_item": "minecraft:reeds"
+      },
+      "stats": {
+        "shaft": {
+          "localized_info": [
+            "强化: 1.5",
+            "额外弹药: 20"
+          ]
+        }
+      },
+      "traits": {
+        "shaft": [
+          "breakable"
+        ]
+      }
+    },
+    {
+      "id": "ice",
+      "name": "冰",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -6826016,
+        "representative_item": "minecraft:packed_ice"
+      },
+      "stats": {
+        "shaft": {
+          "localized_info": [
+            "强化: 0.95"
+          ]
+        }
+      },
+      "traits": {
+        "shaft": [
+          "freezing"
+        ]
+      }
+    },
+    {
+      "id": "endrod",
+      "name": "末地烛",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -1507370,
+        "representative_item": "minecraft:end_rod"
+      },
+      "stats": {
+        "shaft": {
+          "localized_info": [
+            "强化: 0.7",
+            "额外弹药: 1"
+          ]
+        }
+      },
+      "traits": {
+        "shaft": [
+          "endspeed"
+        ]
+      }
+    },
+    {
+      "id": "feather",
+      "name": "羽毛",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -1118482,
+        "representative_item": "minecraft:feather"
+      },
+      "stats": {
+        "fletching": {
+          "localized_info": [
+            "强化: 1",
+            "精确度: 100%"
+          ]
+        }
+      }
+    },
+    {
+      "id": "slimeleaf_blue",
+      "name": "史莱姆树叶",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -9123641,
+        "representative_item": "tconstruct:slime_leaves"
+      },
+      "stats": {
+        "fletching": {
+          "localized_info": [
+            "强化: 1.25",
+            "精确度: 80%"
+          ]
+        }
+      }
+    },
+    {
+      "id": "slimeleaf_orange",
+      "name": "史莱姆树叶",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -27123,
+        "representative_item": "tconstruct:slime_leaves:2"
+      },
+      "stats": {
+        "fletching": {
+          "localized_info": [
+            "强化: 1.25",
+            "精确度: 80%"
+          ]
+        }
+      }
+    },
+    {
+      "id": "slimeleaf_purple",
+      "name": "史莱姆树叶",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -3640376,
+        "representative_item": "tconstruct:slime_leaves:1"
+      },
+      "stats": {
+        "fletching": {
+          "localized_info": [
+            "强化: 1.25",
+            "精确度: 80%"
+          ]
+        }
+      }
+    },
+    {
+      "id": "leaf",
+      "name": "树叶",
+      "source_mod": "tconstruct",
+      "properties": {
+        "craftable": true,
+        "castable": false,
+        "text_color": -14847220,
+        "representative_item": "minecraft:leaves"
+      },
+      "stats": {
+        "fletching": {
+          "localized_info": [
+            "强化: 1.5",
+            "精确度: 50%"
+          ]
+        }
+      }
+    }
+  ]
+}

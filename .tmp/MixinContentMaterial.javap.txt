@@ -1,0 +1,444 @@
+Compiled from "MixinContentMaterial.java"
+public abstract class com.existingeevee.moretcon.mixin.late.client.MixinContentMaterial {
+  private transient slimeknights.tconstruct.library.materials.Material material;
+
+  private static final java.lang.reflect.Field field$neededPart;
+
+  public com.existingeevee.moretcon.mixin.late.client.MixinContentMaterial();
+    Code:
+       0: aload_0
+       1: invokespecial #40                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  private boolean moretcon$INVOKE_Redirect$addStatsDisplay(slimeknights.tconstruct.library.tools.IToolPart, java.lang.String);
+    Code:
+       0: aload_0
+       1: getfield      #55                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+       4: instanceof    #57                 // class com/existingeevee/moretcon/materials/UniqueMaterial
+       7: ifeq          42
+      10: aload_0
+      11: getfield      #55                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+      14: checkcast     #57                 // class com/existingeevee/moretcon/materials/UniqueMaterial
+      17: astore_3
+      18: aload_1
+      19: checkcast     #59                 // class net/minecraft/item/Item
+      22: invokevirtual #63                 // Method net/minecraft/item/Item.getRegistryName:()Lnet/minecraft/util/ResourceLocation;
+      25: invokevirtual #69                 // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      28: aload_3
+      29: invokevirtual #72                 // Method com/existingeevee/moretcon/materials/UniqueMaterial.getPartResLoc:()Ljava/lang/String;
+      32: invokevirtual #78                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      35: ifeq          40
+      38: iconst_1
+      39: ireturn
+      40: iconst_0
+      41: ireturn
+      42: aload_1
+      43: aload_2
+      44: invokeinterface #84,  2           // InterfaceMethod slimeknights/tconstruct/library/tools/IToolPart.hasUseForStat:(Ljava/lang/String;)Z
+      49: ireturn
+
+  private void moretcon$HEAD_Inject$addDisplayItems(java.util.ArrayList<slimeknights.mantle.client.gui.book.element.BookElement>, int, org.spongepowered.asm.mixin.injection.callback.CallbackInfo) throws java.lang.IllegalAccessException;
+    Code:
+       0: aload_0
+       1: checkcast     #102                // class slimeknights/tconstruct/library/book/content/ContentMaterial
+       4: astore        4
+       6: bipush        10
+       8: istore        5
+      10: iconst_1
+      11: istore        6
+      13: invokestatic  #108                // Method com/google/common/collect/Lists.newArrayList:()Ljava/util/ArrayList;
+      16: astore        7
+      18: aload_0
+      19: getfield      #55                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+      22: invokevirtual #114                // Method slimeknights/tconstruct/library/materials/Material.getRepresentativeItem:()Lnet/minecraft/item/ItemStack;
+      25: invokevirtual #120                // Method net/minecraft/item/ItemStack.func_190926_b:()Z
+      28: ifne          53
+      31: aload         7
+      33: new           #122                // class slimeknights/tconstruct/library/book/elements/ElementTinkerItem
+      36: dup
+      37: aload_0
+      38: getfield      #55                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+      41: invokevirtual #114                // Method slimeknights/tconstruct/library/materials/Material.getRepresentativeItem:()Lnet/minecraft/item/ItemStack;
+      44: invokespecial #125                // Method slimeknights/tconstruct/library/book/elements/ElementTinkerItem."<init>":(Lnet/minecraft/item/ItemStack;)V
+      47: invokeinterface #130,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      52: pop
+      53: aload_0
+      54: getfield      #55                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+      57: instanceof    #57                 // class com/existingeevee/moretcon/materials/UniqueMaterial
+      60: ifeq          142
+      63: aload_0
+      64: getfield      #55                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+      67: checkcast     #57                 // class com/existingeevee/moretcon/materials/UniqueMaterial
+      70: astore        8
+      72: new           #122                // class slimeknights/tconstruct/library/book/elements/ElementTinkerItem
+      75: dup
+      76: aload         8
+      78: invokevirtual #137                // Method com/existingeevee/moretcon/materials/UniqueMaterial.getCrafter:()Lnet/minecraft/item/ItemStack;
+      81: invokespecial #125                // Method slimeknights/tconstruct/library/book/elements/ElementTinkerItem."<init>":(Lnet/minecraft/item/ItemStack;)V
+      84: astore        9
+      86: aload         9
+      88: new           #139                // class java/lang/StringBuilder
+      91: dup
+      92: invokespecial #140                // Method java/lang/StringBuilder."<init>":()V
+      95: ldc           #142                // String text.uniquely_crafted.
+      97: invokevirtual #146                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     100: aload         8
+     102: invokevirtual #149                // Method com/existingeevee/moretcon/materials/UniqueMaterial.getCrafterString:()Ljava/lang/String;
+     105: invokevirtual #146                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     108: invokevirtual #150                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     111: iconst_0
+     112: anewarray     #4                  // class java/lang/Object
+     115: invokestatic  #156                // Method net/minecraft/client/resources/I18n.func_135052_a:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     118: ldc           #158                // String __n__
+     120: invokevirtual #162                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+     123: invokestatic  #168                // Method java/util/Arrays.asList:([Ljava/lang/Object;)Ljava/util/List;
+     126: putfield      #174                // Field slimeknights/mantle/client/gui/book/element/ElementItem.tooltip:Ljava/util/List;
+     129: aload         7
+     131: aload         9
+     133: invokeinterface #130,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     138: pop
+     139: iconst_0
+     140: istore        6
+     142: aload_0
+     143: getfield      #55                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     146: invokestatic  #178                // Method com/existingeevee/moretcon/materials/CompositeRegistry.getComposite:(Lslimeknights/tconstruct/library/materials/Material;)Ljava/util/Optional;
+     149: invokevirtual #183                // Method java/util/Optional.isPresent:()Z
+     152: ifeq          278
+     155: aload_0
+     156: getfield      #55                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     159: invokestatic  #178                // Method com/existingeevee/moretcon/materials/CompositeRegistry.getComposite:(Lslimeknights/tconstruct/library/materials/Material;)Ljava/util/Optional;
+     162: invokevirtual #187                // Method java/util/Optional.get:()Ljava/lang/Object;
+     165: checkcast     #10                 // class com/existingeevee/moretcon/materials/CompositeRegistry$CompositeData
+     168: astore        8
+     170: new           #116                // class net/minecraft/item/ItemStack
+     173: dup
+     174: getstatic     #193                // Field slimeknights/tconstruct/smeltery/TinkerSmeltery.castingBlock:Lslimeknights/tconstruct/smeltery/block/BlockCasting;
+     177: iconst_1
+     178: getstatic     #197                // Field slimeknights/tconstruct/smeltery/block/BlockCasting$CastingType.TABLE:Lslimeknights/tconstruct/smeltery/block/BlockCasting$CastingType;
+     181: invokevirtual #201                // Method slimeknights/tconstruct/smeltery/block/BlockCasting$CastingType.getMeta:()I
+     184: invokespecial #204                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/block/Block;II)V
+     187: astore        9
+     189: new           #122                // class slimeknights/tconstruct/library/book/elements/ElementTinkerItem
+     192: dup
+     193: aload         9
+     195: invokespecial #125                // Method slimeknights/tconstruct/library/book/elements/ElementTinkerItem."<init>":(Lnet/minecraft/item/ItemStack;)V
+     198: astore        10
+     200: ldc           #206                // String text.composite
+     202: iconst_0
+     203: anewarray     #4                  // class java/lang/Object
+     206: invokestatic  #156                // Method net/minecraft/client/resources/I18n.func_135052_a:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     209: ldc           #208                // String __s__
+     211: aload         8
+     213: invokevirtual #212                // Method com/existingeevee/moretcon/materials/CompositeRegistry$CompositeData.getFrom:()Lslimeknights/tconstruct/library/materials/Material;
+     216: invokevirtual #215                // Method slimeknights/tconstruct/library/materials/Material.getLocalizedName:()Ljava/lang/String;
+     219: invokevirtual #219                // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     222: ldc           #221                // String __l__
+     224: aload         8
+     226: invokevirtual #225                // Method com/existingeevee/moretcon/materials/CompositeRegistry$CompositeData.getCatalyst:()Lnet/minecraftforge/fluids/Fluid;
+     229: new           #227                // class net/minecraftforge/fluids/FluidStack
+     232: dup
+     233: aload         8
+     235: invokevirtual #225                // Method com/existingeevee/moretcon/materials/CompositeRegistry$CompositeData.getCatalyst:()Lnet/minecraftforge/fluids/Fluid;
+     238: iconst_0
+     239: invokespecial #230                // Method net/minecraftforge/fluids/FluidStack."<init>":(Lnet/minecraftforge/fluids/Fluid;I)V
+     242: invokevirtual #235                // Method net/minecraftforge/fluids/Fluid.getLocalizedName:(Lnet/minecraftforge/fluids/FluidStack;)Ljava/lang/String;
+     245: invokevirtual #219                // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     248: astore        11
+     250: aload         10
+     252: aload         11
+     254: ldc           #158                // String __n__
+     256: invokevirtual #162                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+     259: invokestatic  #168                // Method java/util/Arrays.asList:([Ljava/lang/Object;)Ljava/util/List;
+     262: putfield      #174                // Field slimeknights/mantle/client/gui/book/element/ElementItem.tooltip:Ljava/util/List;
+     265: aload         7
+     267: aload         10
+     269: invokeinterface #130,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     274: pop
+     275: iconst_0
+     276: istore        6
+     278: aload_0
+     279: getfield      #55                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     282: invokevirtual #238                // Method slimeknights/tconstruct/library/materials/Material.isCraftable:()Z
+     285: ifeq          347
+     288: new           #116                // class net/minecraft/item/ItemStack
+     291: dup
+     292: getstatic     #244                // Field slimeknights/tconstruct/tools/TinkerTools.toolTables:Lslimeknights/tconstruct/tools/common/block/BlockToolTable;
+     295: iconst_1
+     296: getstatic     #248                // Field slimeknights/tconstruct/tools/common/block/BlockToolTable$TableTypes.PartBuilder:Lslimeknights/tconstruct/tools/common/block/BlockToolTable$TableTypes;
+     299: getfield      #252                // Field slimeknights/tconstruct/tools/common/block/BlockToolTable$TableTypes.meta:I
+     302: invokespecial #204                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/block/Block;II)V
+     305: astore        8
+     307: new           #122                // class slimeknights/tconstruct/library/book/elements/ElementTinkerItem
+     310: dup
+     311: aload         8
+     313: invokespecial #125                // Method slimeknights/tconstruct/library/book/elements/ElementTinkerItem."<init>":(Lnet/minecraft/item/ItemStack;)V
+     316: astore        9
+     318: aload         9
+     320: aload         4
+     322: getfield      #256                // Field slimeknights/tconstruct/library/book/content/ContentMaterial.parent:Lslimeknights/mantle/client/book/data/PageData;
+     325: ldc_w         #258                // String material.craft_partbuilder
+     328: invokevirtual #264                // Method slimeknights/mantle/client/book/data/PageData.translate:(Ljava/lang/String;)Ljava/lang/String;
+     331: invokestatic  #268                // Method com/google/common/collect/ImmutableList.of:(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList;
+     334: putfield      #174                // Field slimeknights/mantle/client/gui/book/element/ElementItem.tooltip:Ljava/util/List;
+     337: aload         7
+     339: aload         9
+     341: invokeinterface #130,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     346: pop
+     347: aload_0
+     348: getfield      #55                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     351: invokevirtual #271                // Method slimeknights/tconstruct/library/materials/Material.isCastable:()Z
+     354: ifeq          455
+     357: new           #116                // class net/minecraft/item/ItemStack
+     360: dup
+     361: getstatic     #193                // Field slimeknights/tconstruct/smeltery/TinkerSmeltery.castingBlock:Lslimeknights/tconstruct/smeltery/block/BlockCasting;
+     364: iconst_1
+     365: getstatic     #274                // Field slimeknights/tconstruct/smeltery/block/BlockCasting$CastingType.BASIN:Lslimeknights/tconstruct/smeltery/block/BlockCasting$CastingType;
+     368: invokevirtual #201                // Method slimeknights/tconstruct/smeltery/block/BlockCasting$CastingType.getMeta:()I
+     371: invokespecial #204                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/block/Block;II)V
+     374: astore        8
+     376: new           #122                // class slimeknights/tconstruct/library/book/elements/ElementTinkerItem
+     379: dup
+     380: aload         8
+     382: invokespecial #125                // Method slimeknights/tconstruct/library/book/elements/ElementTinkerItem."<init>":(Lnet/minecraft/item/ItemStack;)V
+     385: astore        9
+     387: aload         4
+     389: getfield      #256                // Field slimeknights/tconstruct/library/book/content/ContentMaterial.parent:Lslimeknights/mantle/client/book/data/PageData;
+     392: ldc_w         #276                // String material.craft_casting
+     395: invokevirtual #264                // Method slimeknights/mantle/client/book/data/PageData.translate:(Ljava/lang/String;)Ljava/lang/String;
+     398: astore        10
+     400: aload         9
+     402: aload         10
+     404: iconst_1
+     405: anewarray     #4                  // class java/lang/Object
+     408: dup
+     409: iconst_0
+     410: aload_0
+     411: getfield      #55                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     414: invokevirtual #279                // Method slimeknights/tconstruct/library/materials/Material.getFluid:()Lnet/minecraftforge/fluids/Fluid;
+     417: new           #227                // class net/minecraftforge/fluids/FluidStack
+     420: dup
+     421: aload_0
+     422: getfield      #55                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     425: invokevirtual #279                // Method slimeknights/tconstruct/library/materials/Material.getFluid:()Lnet/minecraftforge/fluids/Fluid;
+     428: iconst_0
+     429: invokespecial #230                // Method net/minecraftforge/fluids/FluidStack."<init>":(Lnet/minecraftforge/fluids/Fluid;I)V
+     432: invokevirtual #235                // Method net/minecraftforge/fluids/Fluid.getLocalizedName:(Lnet/minecraftforge/fluids/FluidStack;)Ljava/lang/String;
+     435: aastore
+     436: invokestatic  #282                // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     439: invokestatic  #268                // Method com/google/common/collect/ImmutableList.of:(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList;
+     442: putfield      #174                // Field slimeknights/mantle/client/gui/book/element/ElementItem.tooltip:Ljava/util/List;
+     445: aload         7
+     447: aload         9
+     449: invokeinterface #130,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     454: pop
+     455: iload         6
+     457: ifeq          461
+     460: return
+     461: aload_0
+     462: getfield      #55                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     465: instanceof    #57                 // class com/existingeevee/moretcon/materials/UniqueMaterial
+     468: ifeq          646
+     471: aload_0
+     472: getfield      #55                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     475: checkcast     #57                 // class com/existingeevee/moretcon/materials/UniqueMaterial
+     478: astore        8
+     480: new           #65                 // class net/minecraft/util/ResourceLocation
+     483: dup
+     484: aload         8
+     486: invokevirtual #285                // Method com/existingeevee/moretcon/materials/UniqueMaterial.getToolResLoc:()Ljava/lang/String;
+     489: invokespecial #288                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     492: invokestatic  #292                // Method com/existingeevee/moretcon/materials/UniqueMaterial.getToolFromResourceLocation:(Lnet/minecraft/util/ResourceLocation;)Lslimeknights/tconstruct/library/tools/ToolCore;
+     495: astore        9
+     497: aload         9
+     499: ifnull        643
+     502: iconst_0
+     503: istore        10
+     505: invokestatic  #296                // Method com/google/common/collect/ImmutableList.builder:()Lcom/google/common/collect/ImmutableList$Builder;
+     508: astore        11
+     510: aload         9
+     512: invokevirtual #302                // Method slimeknights/tconstruct/library/tools/ToolCore.getRequiredComponents:()Ljava/util/List;
+     515: invokeinterface #306,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     520: astore        12
+     522: aload         12
+     524: invokeinterface #311,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     529: ifeq          614
+     532: aload         12
+     534: invokeinterface #314,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     539: checkcast     #316                // class slimeknights/tconstruct/library/tinkering/PartMaterialType
+     542: astore        13
+     544: getstatic     #318                // Field field$neededPart:Ljava/lang/reflect/Field;
+     547: aload         13
+     549: invokevirtual #323                // Method java/lang/reflect/Field.get:(Ljava/lang/Object;)Ljava/lang/Object;
+     552: checkcast     #325                // class java/util/Set
+     555: astore        14
+     557: iload         10
+     559: ifne          596
+     562: aload         14
+     564: aload         8
+     566: invokevirtual #328                // Method com/existingeevee/moretcon/materials/UniqueMaterial.getUniqueToolPart:()Lnet/minecraft/item/ItemStack;
+     569: invokevirtual #332                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+     572: invokeinterface #335,  2          // InterfaceMethod java/util/Set.contains:(Ljava/lang/Object;)Z
+     577: ifeq          596
+     580: aload         11
+     582: aload_0
+     583: getfield      #55                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     586: invokevirtual #338                // Method com/google/common/collect/ImmutableList$Builder.add:(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList$Builder;
+     589: pop
+     590: iconst_1
+     591: istore        10
+     593: goto          611
+     596: aload         11
+     598: getstatic     #343                // Field slimeknights/tconstruct/tools/TinkerMaterials.iron:Lslimeknights/tconstruct/library/materials/Material;
+     601: getfield      #346                // Field slimeknights/tconstruct/library/materials/Material.identifier:Ljava/lang/String;
+     604: invokestatic  #352                // Method slimeknights/tconstruct/library/TinkerRegistry.getMaterial:(Ljava/lang/String;)Lslimeknights/tconstruct/library/materials/Material;
+     607: invokevirtual #338                // Method com/google/common/collect/ImmutableList$Builder.add:(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList$Builder;
+     610: pop
+     611: goto          522
+     614: aload         9
+     616: aload         11
+     618: invokevirtual #356                // Method com/google/common/collect/ImmutableList$Builder.build:()Lcom/google/common/collect/ImmutableList;
+     621: invokevirtual #360                // Method slimeknights/tconstruct/library/tools/ToolCore.buildItem:(Ljava/util/List;)Lnet/minecraft/item/ItemStack;
+     624: astore        12
+     626: aload         7
+     628: new           #122                // class slimeknights/tconstruct/library/book/elements/ElementTinkerItem
+     631: dup
+     632: aload         12
+     634: invokespecial #125                // Method slimeknights/tconstruct/library/book/elements/ElementTinkerItem."<init>":(Lnet/minecraft/item/ItemStack;)V
+     637: invokeinterface #130,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     642: pop
+     643: goto          843
+     646: bipush        9
+     648: anewarray     #298                // class slimeknights/tconstruct/library/tools/ToolCore
+     651: dup
+     652: iconst_0
+     653: getstatic     #366                // Field slimeknights/tconstruct/tools/harvest/TinkerHarvestTools.pickaxe:Lslimeknights/tconstruct/library/tools/ToolCore;
+     656: aastore
+     657: dup
+     658: iconst_1
+     659: getstatic     #369                // Field slimeknights/tconstruct/tools/harvest/TinkerHarvestTools.mattock:Lslimeknights/tconstruct/library/tools/ToolCore;
+     662: aastore
+     663: dup
+     664: iconst_2
+     665: getstatic     #374                // Field slimeknights/tconstruct/tools/melee/TinkerMeleeWeapons.broadSword:Lslimeknights/tconstruct/library/tools/ToolCore;
+     668: aastore
+     669: dup
+     670: iconst_3
+     671: getstatic     #377                // Field slimeknights/tconstruct/tools/harvest/TinkerHarvestTools.hammer:Lslimeknights/tconstruct/library/tools/ToolCore;
+     674: aastore
+     675: dup
+     676: iconst_4
+     677: getstatic     #380                // Field slimeknights/tconstruct/tools/melee/TinkerMeleeWeapons.cleaver:Lslimeknights/tconstruct/library/tools/ToolCore;
+     680: aastore
+     681: dup
+     682: iconst_5
+     683: getstatic     #385                // Field slimeknights/tconstruct/tools/ranged/TinkerRangedWeapons.shuriken:Lslimeknights/tconstruct/library/tools/ToolCore;
+     686: aastore
+     687: dup
+     688: bipush        6
+     690: getstatic     #388                // Field slimeknights/tconstruct/tools/melee/TinkerMeleeWeapons.fryPan:Lslimeknights/tconstruct/library/tools/ToolCore;
+     693: aastore
+     694: dup
+     695: bipush        7
+     697: getstatic     #391                // Field slimeknights/tconstruct/tools/harvest/TinkerHarvestTools.lumberAxe:Lslimeknights/tconstruct/library/tools/ToolCore;
+     700: aastore
+     701: dup
+     702: bipush        8
+     704: getstatic     #394                // Field slimeknights/tconstruct/tools/melee/TinkerMeleeWeapons.battleSign:Lslimeknights/tconstruct/library/tools/ToolCore;
+     707: aastore
+     708: astore        8
+     710: aload         8
+     712: astore        9
+     714: aload         9
+     716: arraylength
+     717: istore        10
+     719: iconst_0
+     720: istore        11
+     722: iload         11
+     724: iload         10
+     726: if_icmpge     843
+     729: aload         9
+     731: iload         11
+     733: aaload
+     734: astore        12
+     736: aload         12
+     738: ifnonnull     744
+     741: goto          837
+     744: invokestatic  #296                // Method com/google/common/collect/ImmutableList.builder:()Lcom/google/common/collect/ImmutableList$Builder;
+     747: astore        13
+     749: iconst_0
+     750: istore        14
+     752: iload         14
+     754: aload         12
+     756: invokevirtual #302                // Method slimeknights/tconstruct/library/tools/ToolCore.getRequiredComponents:()Ljava/util/List;
+     759: invokeinterface #399,  1          // InterfaceMethod java/util/List.size:()I
+     764: if_icmpge     783
+     767: aload         13
+     769: aload_0
+     770: getfield      #55                 // Field material:Lslimeknights/tconstruct/library/materials/Material;
+     773: invokevirtual #338                // Method com/google/common/collect/ImmutableList$Builder.add:(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList$Builder;
+     776: pop
+     777: iinc          14, 1
+     780: goto          752
+     783: aload         12
+     785: aload         13
+     787: invokevirtual #356                // Method com/google/common/collect/ImmutableList$Builder.build:()Lcom/google/common/collect/ImmutableList;
+     790: invokevirtual #360                // Method slimeknights/tconstruct/library/tools/ToolCore.buildItem:(Ljava/util/List;)Lnet/minecraft/item/ItemStack;
+     793: astore        14
+     795: aload         12
+     797: aload         14
+     799: invokevirtual #403                // Method slimeknights/tconstruct/library/tools/ToolCore.hasValidMaterials:(Lnet/minecraft/item/ItemStack;)Z
+     802: ifeq          822
+     805: aload         7
+     807: new           #122                // class slimeknights/tconstruct/library/book/elements/ElementTinkerItem
+     810: dup
+     811: aload         14
+     813: invokespecial #125                // Method slimeknights/tconstruct/library/book/elements/ElementTinkerItem."<init>":(Lnet/minecraft/item/ItemStack;)V
+     816: invokeinterface #130,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     821: pop
+     822: aload         7
+     824: invokeinterface #399,  1          // InterfaceMethod java/util/List.size:()I
+     829: bipush        9
+     831: if_icmpne     837
+     834: goto          843
+     837: iinc          11, 1
+     840: goto          722
+     843: aload         7
+     845: invokeinterface #406,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+     850: ifne          916
+     853: aload         7
+     855: invokeinterface #306,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     860: astore        8
+     862: aload         8
+     864: invokeinterface #311,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     869: ifeq          916
+     872: aload         8
+     874: invokeinterface #314,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     879: checkcast     #170                // class slimeknights/mantle/client/gui/book/element/ElementItem
+     882: astore        9
+     884: aload         9
+     886: iload_2
+     887: putfield      #409                // Field slimeknights/mantle/client/gui/book/element/ElementItem.x:I
+     890: aload         9
+     892: iload         5
+     894: putfield      #412                // Field slimeknights/mantle/client/gui/book/element/ElementItem.y:I
+     897: aload         9
+     899: fconst_1
+     900: putfield      #416                // Field slimeknights/mantle/client/gui/book/element/ElementItem.scale:F
+     903: iinc          5, 16
+     906: aload_1
+     907: aload         9
+     909: invokevirtual #417                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     912: pop
+     913: goto          862
+     916: aload_3
+     917: invokevirtual #420                // Method org/spongepowered/asm/mixin/injection/callback/CallbackInfo.cancel:()V
+     920: return
+
+  static {};
+    Code:
+       0: ldc_w         #316                // class slimeknights/tconstruct/library/tinkering/PartMaterialType
+       3: ldc_w         #454                // String neededPart
+       6: invokestatic  #460                // Method net/minecraftforge/fml/common/ObfuscationReflectionHelper.findField:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;
+       9: putstatic     #318                // Field field$neededPart:Ljava/lang/reflect/Field;
+      12: return
+}

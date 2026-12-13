@@ -1,0 +1,39 @@
+Compiled from "MaybeBlockMaterialRenderInfo.java"
+public class xyz.phanta.tconevo.client.render.material.MaybeBlockMaterialRenderInfo extends slimeknights.tconstruct.library.client.MaterialRenderInfo$AbstractMaterialRenderInfo {
+  protected final net.minecraft.util.ResourceLocation texturePath;
+
+  public xyz.phanta.tconevo.client.render.material.MaybeBlockMaterialRenderInfo(net.minecraft.util.ResourceLocation);
+    Code:
+       0: aload_0
+       1: invokespecial #18                 // Method slimeknights/tconstruct/library/client/MaterialRenderInfo$AbstractMaterialRenderInfo."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #20                 // Field texturePath:Lnet/minecraft/util/ResourceLocation;
+       9: return
+
+  public net.minecraft.client.renderer.texture.TextureAtlasSprite getTexture(net.minecraft.util.ResourceLocation, java.lang.String);
+    Code:
+       0: invokestatic  #30                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       3: invokevirtual #34                 // Method net/minecraft/client/Minecraft.func_147117_R:()Lnet/minecraft/client/renderer/texture/TextureMap;
+       6: aload_0
+       7: getfield      #20                 // Field texturePath:Lnet/minecraft/util/ResourceLocation;
+      10: invokevirtual #40                 // Method net/minecraft/util/ResourceLocation.toString:()Ljava/lang/String;
+      13: invokevirtual #46                 // Method net/minecraft/client/renderer/texture/TextureMap.getTextureExtry:(Ljava/lang/String;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+      16: astore_3
+      17: new           #48                 // class xyz/phanta/tconevo/client/render/texture/MaybeTextureColouredTexture
+      20: dup
+      21: aload_3
+      22: ifnull        39
+      25: new           #36                 // class net/minecraft/util/ResourceLocation
+      28: dup
+      29: aload_3
+      30: invokevirtual #53                 // Method net/minecraft/client/renderer/texture/TextureAtlasSprite.func_94215_i:()Ljava/lang/String;
+      33: invokespecial #56                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+      36: goto          43
+      39: aload_0
+      40: getfield      #20                 // Field texturePath:Lnet/minecraft/util/ResourceLocation;
+      43: aload_1
+      44: aload_2
+      45: invokespecial #61                 // Method xyz/phanta/tconevo/client/render/texture/MaybeTextureColouredTexture."<init>":(Lnet/minecraft/util/ResourceLocation;Lnet/minecraft/util/ResourceLocation;Ljava/lang/String;)V
+      48: areturn
+}

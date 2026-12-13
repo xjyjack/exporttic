@@ -1,0 +1,713 @@
+{
+  "generator": "exporttic",
+  "mod_version": "1.0.0",
+  "language": "zh_cn",
+  "exported_at": "2026-12-07 21:59:39",
+  "trait_count": 67,
+  "traits": [
+    {
+      "id": "alien",
+      "name": "异形",
+      "desc": "感觉有些不对劲...\n好像它们在变化！也许时间会告诉我们答案？",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "aquadynamic",
+      "name": "喜水",
+      "desc": "这儿越来越潮湿了！\n水下的挖掘速度将不会受到影响，在雨天也会得到增强！",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "aridiculous",
+      "name": "好暑",
+      "desc": "热量再多点！\n环境越热，工具越顺手！",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "autosmelt",
+      "name": "自动冶炼",
+      "desc": "铸具为炉！\n自动烧炼采掘下来的方块。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "baconlicious",
+      "name": "美味培根",
+      "desc": "培！根！\n使用工具时将有几率得到培根。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "bane_of_arthopods",
+      "name": "节肢杀手",
+      "desc": "消灭蜘蛛！\n对节肢动物造成大量的伤害。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "blasting",
+      "name": "爆破",
+      "desc": "嘣，沙卡拉卡！\n你可以把没用的的方块炸了，但是他们有可能会被炸毁。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "breakable",
+      "name": "易碎",
+      "desc": "这面朝上！\n投掷物发生碰撞时有50%概率直接损坏。",
+      "source_mod": "tconstruct",
+      "categories": [
+        "arrow"
+      ]
+    },
+    {
+      "id": "cheap",
+      "name": "廉价",
+      "desc": "鼓起你的腰包！\n修复工具时可以恢复更多的耐久。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "cheapskate",
+      "name": "吝啬",
+      "desc": "无耻！\n石头真是糟糕。你的工具耐久更少了。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "coldblooded",
+      "name": "冷血",
+      "desc": "残暴！\n对满血的目标造成额外伤害。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "crude1",
+      "name": "粗暴",
+      "desc": "懦夫才会用盔甲！\n对无护甲的目标造成额外伤害。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "crude2",
+      "name": "粗暴 II",
+      "desc": "懦夫才会用盔甲！\n对无护甲的目标造成额外伤害。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "crumbling",
+      "name": "坍毁",
+      "desc": "轰隆隆\n可以更快地破坏那些徒手就能破坏的方块。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "dense",
+      "name": "致密",
+      "desc": "更...硬...\n工具耐久越低，可以持续使用的时间就越长。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "depthdigger",
+      "name": "深度挖掘",
+      "desc": "矿工之友!\n挖的越深，你的工具就越快。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "duritos",
+      "name": "持久",
+      "desc": "用起来不像听起来那么好.\n你的工具寿命会更长一些...多数时候是这样.",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "ecological",
+      "name": "生态",
+      "desc": "绿色能源！\n可再生资源真好，他们会自动修复！",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "enderference",
+      "name": "抑影",
+      "desc": "反瞬移！\n短时间内可以阻止末影人的瞬移。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "endspeed",
+      "name": "折跃",
+      "desc": "量子移动！\n投掷物会直接传送到目标上。",
+      "source_mod": "tconstruct",
+      "categories": [
+        "bow",
+        "arrow"
+      ]
+    },
+    {
+      "id": "established",
+      "name": "老成",
+      "desc": "免费经验加成！\n玩家可以获得额外的经验。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "fiery",
+      "name": "炽热",
+      "desc": "现在好热！\n给予额外的火焰伤害，让你的敌人着火！",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "fins",
+      "name": "鱼鳍",
+      "desc": "有些事情不对劲...\n在投掷物上附加鱼鳍会让它们在水下也能正常飞行。",
+      "source_mod": "tconstruct",
+      "categories": [
+        "arrow"
+      ]
+    },
+    {
+      "id": "flammable",
+      "name": "可燃",
+      "desc": "更多的火焰！\n格挡时可以消除火焰伤害，还会使攻击者着火.",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "fractured",
+      "name": "碎骨",
+      "desc": "疼！\n你的工具有了更高的伤害。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "freezing",
+      "name": "霜冻",
+      "desc": "寒冬将至\n命中后会让目标迟缓。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "glowing",
+      "name": "荧光",
+      "desc": "闪闪发光\n无论那里多么黑暗，你的工具都会牺牲自己来照亮那里。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "heavy",
+      "name": "沉重",
+      "desc": "责任重于泰山\n手持该工具进行攻击时不会被击退。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "hellish",
+      "name": "炼狱",
+      "desc": "来自深渊的最深处！\n对非下界生物会造成额外的伤害。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "holy",
+      "name": "神圣",
+      "desc": "圣光净化它！\n对亡灵生物造成额外的伤害。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "hovering",
+      "name": "悬浮",
+      "desc": "轻盈如风\n投掷物会忽略一部分重力，但速度会下降。",
+      "source_mod": "tconstruct",
+      "categories": [
+        "arrow"
+      ]
+    },
+    {
+      "id": "infitool",
+      "name": "modifier.infitool.name",
+      "desc": "modifier.infitool.desc",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "insatiable",
+      "name": "贪心",
+      "desc": "吞噬！\n在战斗中你将能造成越来越高的伤害，但同时也会消耗越来越多的耐久。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "jagged",
+      "name": "锯齿",
+      "desc": "锯齿般锋利！\n耐久越低，伤害越高。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "knockback",
+      "name": "击退",
+      "desc": "本垒打！\n让我们来以一种很酷的方式教教怪物如何飞行。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "lightweight",
+      "name": "轻便",
+      "desc": "疾如风！\n提高工具的挖掘或攻击速度。",
+      "source_mod": "tconstruct",
+      "categories": [
+        "tool",
+        "bow"
+      ]
+    },
+    {
+      "id": "luck",
+      "name": "时运",
+      "desc": "闪闪发亮！\n你会得到好东西的，而且数量很多。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "magnetic1",
+      "name": "磁力",
+      "desc": "它们是如何做到的？！\n击中目标后会吸引周围物品？！",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "magnetic2",
+      "name": "磁力 II",
+      "desc": "它们是如何做到的？！\n击中目标后会吸引周围物品？！",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "mending_moss",
+      "name": "修复苔藓",
+      "desc": "它是活的！\n它会悄悄窃取玩家身上的经验来修复自身耐久。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "mod_autosmelt",
+      "name": "自动冶炼",
+      "desc": "铸具为炉！\n自动烧制所采集的方块。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "momentum",
+      "name": "动力",
+      "desc": "越来越快！\n挖掘方块时，持续的挖掘会使挖掘速度越来越快。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "necrotic",
+      "name": "生命窃取",
+      "desc": "我又活过来了！！\n依据对敌人造成的伤害，回复自己的生命值。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "petramor",
+      "name": "爱石",
+      "desc": "如此多的石头！\n你的工具喜欢石头，它会吸收石头来回复耐久！",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "poisonous",
+      "name": "剧毒",
+      "desc": "并非完全不含铅！\n给予攻击目标中毒效果。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "prickly",
+      "name": "尖刺",
+      "desc": "哎呦，疼！\n没人能从这些尖刺中幸免，它们扎人真疼！",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "raging1",
+      "name": "愤怒",
+      "desc": "破釜沉舟，背水一战！\n当生命值低时工具伤害更高.",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "raging2",
+      "name": "愤怒 II",
+      "desc": "破釜沉舟，背水一战！\n当生命值低时工具伤害更高.",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "reinforced",
+      "name": "耐久",
+      "desc": "如此强大！\n每级增加20%的概率在使用工具时不消耗耐久。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "sharp",
+      "name": "锐利",
+      "desc": "甚至能切断声音！\n击中敌人时会使他们在短时间内流血。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "shocking",
+      "name": "震击",
+      "desc": "滋滋滋！\n当你击中目标或者挖掘时这个工具将会被充能并释放，这些能量将会分别为你带来速度以及急迫增益。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "shulking",
+      "name": "悬浮",
+      "desc": "飞吧飞吧！\n让你击中的那些敌人都飞走吧。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "slimey_blue",
+      "name": "黏滑",
+      "desc": "唔，好黏！\n我要洗掉它。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "slimey_green",
+      "name": "黏滑",
+      "desc": "唔，好黏！\n我要洗掉它。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "smite",
+      "name": "亡灵杀手",
+      "desc": "为了正义！\n对亡灵生物会造成大量的伤害。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "spiky",
+      "name": "棘刺",
+      "desc": "200%冰冷的刺！\n格挡攻击时会对攻击者造成伤害。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "splintering",
+      "name": "碎裂",
+      "desc": "给你敌人留下点纪念！\n攻击次数越多，伤害越高。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "splitting",
+      "name": "散射",
+      "desc": "一分为二！\n箭头突然加速时有概率一分为二。",
+      "source_mod": "tconstruct",
+      "categories": [
+        "bow"
+      ]
+    },
+    {
+      "id": "squeaky",
+      "name": "柔和",
+      "desc": "真可爱！\n你的工具由于海绵的柔软而自带了精准采集，但它却失去了攻击力。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "stiff",
+      "name": "坚忍",
+      "desc": "不动如山！\n格挡时可以减少更多的伤害。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "stonebound",
+      "name": "石缚",
+      "desc": "你的工具深爱着石头！\n耐久越低，工具的挖掘速度越快，但伤害也越低。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "superheat",
+      "name": "过热",
+      "desc": "再热一点！\n对着火的敌人造成更多伤害。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "tasty",
+      "name": "美味",
+      "desc": "吧唧吧唧\n闻起来真不错...比起挨饿，你更愿意吃掉你的工具。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "unnatural",
+      "name": "超自然",
+      "desc": "憎恶！\n工具的挖掘等级比目标方块越大，挖掘速度越快。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "webbed",
+      "name": "织网",
+      "desc": "呦吼！\n让你的敌人被蜘蛛网缠住吧。",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "writable1",
+      "name": "铭刻",
+      "desc": "知识分子！\n更多的文字，更多强化槽。这很符合逻辑！",
+      "source_mod": "tconstruct"
+    },
+    {
+      "id": "writable2",
+      "name": "铭刻",
+      "desc": "知识分子！\n更多的文字，更多强化槽。这很符合逻辑！",
+      "source_mod": "tconstruct"
+    }
+  ],
+  "reinforcement_count": 29,
+  "reinforcements": [
+    {
+      "id": "bane_of_arthopods",
+      "name": "节肢杀手",
+      "desc": "消灭蜘蛛！\n对节肢动物造成大量的伤害。",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:fermented_spider_eye"
+      ]
+    },
+    {
+      "id": "beheading",
+      "name": "斩首",
+      "desc": "砍下他的头！\n每级增加10%的头颅掉落概率。",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:ender_pearl",
+        "minecraft:obsidian"
+      ]
+    },
+    {
+      "id": "blasting",
+      "name": "爆破",
+      "desc": "嘣，沙卡拉卡！\n你可以把没用的的方块炸了，但是他们有可能会被炸毁。",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:tnt"
+      ]
+    },
+    {
+      "id": "diamond",
+      "name": "钻石",
+      "desc": "闪耀！\n增加工具的耐久！",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:diamond"
+      ]
+    },
+    {
+      "id": "emerald",
+      "name": "绿宝石",
+      "desc": "昂贵！\n根据基础数据增加耐久！",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:emerald"
+      ]
+    },
+    {
+      "id": "extramodifier",
+      "name": "龙族",
+      "desc": "统领末地！\n这颗来自巨兽的头颅，使你的工具获得了一个额外的强化槽！",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:skull:5"
+      ]
+    },
+    {
+      "id": "extratrait",
+      "name": "刻印",
+      "desc": "魔法亲和，或许更好！\n刻印着来自相应材料的力量，获得了其中的一些特性。",
+      "source_mod": "tconstruct",
+      "items": [],
+      "categories": [
+        "universal"
+      ]
+    },
+    {
+      "id": "fiery",
+      "name": "炽热",
+      "desc": "现在好热！\n给予额外的火焰伤害，让你的敌人着火！",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:blaze_powder"
+      ]
+    },
+    {
+      "id": "fins",
+      "name": "鱼鳍",
+      "desc": "有些事情不对劲...\n在投掷物上附加鱼鳍会让它们在水下也能正常飞行。",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:fish:32767"
+      ],
+      "categories": [
+        "arrow"
+      ]
+    },
+    {
+      "id": "fortify",
+      "name": "强化",
+      "desc": "更硬，更好，更快，更强！\n增加挖掘等级到 相应材料。",
+      "source_mod": "tconstruct",
+      "items": [
+        "tconstruct:sharpening_kit",
+        "minecraft:flint"
+      ]
+    },
+    {
+      "id": "glowing",
+      "name": "荧光",
+      "desc": "闪闪发光\n无论那里多么黑暗，你的工具都会牺牲自己来照亮那里。",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:glowstone_dust",
+        "minecraft:ender_eye"
+      ]
+    },
+    {
+      "id": "harvestheight",
+      "name": "竖直扩展",
+      "desc": "扩展！\n增加工具作用区域的高度。只有特定的工具能有这个效果。",
+      "source_mod": "tconstruct",
+      "items": [
+        "tconstruct:materials:13"
+      ]
+    },
+    {
+      "id": "harvestwidth",
+      "name": "水平扩展",
+      "desc": "扩展！\n增加工具作用区域的宽度。只有特定的工具能有这个效果。",
+      "source_mod": "tconstruct",
+      "items": [
+        "tconstruct:materials:12"
+      ]
+    },
+    {
+      "id": "haste",
+      "name": "急速",
+      "desc": "噫噫噫噫噫！\n你使用这个工具时，红石产生的推力会让它动起来。",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:redstone_block",
+        "minecraft:redstone"
+      ],
+      "categories": [
+        "tool",
+        "bow"
+      ]
+    },
+    {
+      "id": "incognito",
+      "name": "无痕",
+      "desc": "冲刷干净!\n隐藏强化，使工具或武器看起来更整洁.",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:sponge:1"
+      ]
+    },
+    {
+      "id": "knockback",
+      "name": "击退",
+      "desc": "本垒打！\n让我们来以一种很酷的方式教教怪物如何飞行。",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:piston",
+        "minecraft:sticky_piston"
+      ]
+    },
+    {
+      "id": "luck",
+      "name": "时运",
+      "desc": "闪闪发亮！\n你会得到好东西的，而且数量很多。",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:lapis_block",
+        "minecraft:dye:4"
+      ]
+    },
+    {
+      "id": "mending_moss",
+      "name": "修复苔藓",
+      "desc": "它是活的！\n它会悄悄窃取玩家身上的经验来修复自身耐久。",
+      "source_mod": "tconstruct",
+      "items": [
+        "tconstruct:materials:19"
+      ]
+    },
+    {
+      "id": "mod_autosmelt",
+      "name": "自动冶炼",
+      "desc": "铸具为炉！\n自动烧制所采集的方块。",
+      "source_mod": "tconstruct",
+      "items": [
+        "tconstruct:materials:23"
+      ]
+    },
+    {
+      "id": "necrotic",
+      "name": "生命窃取",
+      "desc": "我又活过来了！！\n依据对敌人造成的伤害，回复自己的生命值。",
+      "source_mod": "tconstruct",
+      "items": [
+        "tconstruct:materials:17"
+      ]
+    },
+    {
+      "id": "reinforced",
+      "name": "耐久",
+      "desc": "如此强大！\n每级增加20%的概率在使用工具时不消耗耐久。",
+      "source_mod": "tconstruct",
+      "items": [
+        "tconstruct:materials:14"
+      ]
+    },
+    {
+      "id": "sharpness",
+      "name": "锋利",
+      "desc": "嗷！\n真锋利，光是看着它就感觉要受伤了。",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:quartz_block",
+        "minecraft:quartz"
+      ]
+    },
+    {
+      "id": "shulking",
+      "name": "悬浮",
+      "desc": "飞吧飞吧！\n让你击中的那些敌人都飞走吧。",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:chorus_fruit_popped"
+      ]
+    },
+    {
+      "id": "silktouch",
+      "name": "精准采集",
+      "desc": "如丝绸般顺滑！\n可精准采集方块。",
+      "source_mod": "tconstruct",
+      "items": [
+        "tconstruct:materials:16"
+      ]
+    },
+    {
+      "id": "smite",
+      "name": "亡灵杀手",
+      "desc": "为了正义！\n对亡灵生物会造成大量的伤害。",
+      "source_mod": "tconstruct",
+      "items": [
+        "tconstruct:soil:4"
+      ]
+    },
+    {
+      "id": "soulbound",
+      "name": "灵魂绑定",
+      "desc": "一对快乐的夫妇！\n你爱你的工具，甚至死亡也不能分开你们。",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:nether_star"
+      ]
+    },
+    {
+      "id": "spaghetti_meat",
+      "name": "添加肉类",
+      "desc": "啥肉都有！\n提高营养值水平",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:cooked_beef",
+        "minecraft:cooked_chicken",
+        "minecraft:cooked_porkchop",
+        "minecraft:cooked_mutton"
+      ]
+    },
+    {
+      "id": "spaghetti_sauce",
+      "name": "添加酱料",
+      "desc": "添加妈妈种的甜菜\n提高饱和度",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:beetroot_soup"
+      ]
+    },
+    {
+      "id": "webbed",
+      "name": "织网",
+      "desc": "呦吼！\n让你的敌人被蜘蛛网缠住吧。",
+      "source_mod": "tconstruct",
+      "items": [
+        "minecraft:web"
+      ]
+    }
+  ]
+}

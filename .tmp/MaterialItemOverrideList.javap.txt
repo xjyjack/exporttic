@@ -1,0 +1,33 @@
+Compiled from "BakedMaterialModel.java"
+class slimeknights.tconstruct.library.client.model.BakedMaterialModel$MaterialItemOverrideList extends net.minecraft.client.renderer.block.model.ItemOverrideList {
+  static slimeknights.tconstruct.library.client.model.BakedMaterialModel$MaterialItemOverrideList INSTANCE;
+
+  private slimeknights.tconstruct.library.client.model.BakedMaterialModel$MaterialItemOverrideList();
+    Code:
+       0: aload_0
+       1: invokestatic  #18                 // Method com/google/common/collect/ImmutableList.of:()Lcom/google/common/collect/ImmutableList;
+       4: invokespecial #21                 // Method net/minecraft/client/renderer/block/model/ItemOverrideList."<init>":(Ljava/util/List;)V
+       7: return
+
+  public net.minecraft.client.renderer.block.model.IBakedModel handleItemState(net.minecraft.client.renderer.block.model.IBakedModel, net.minecraft.item.ItemStack, net.minecraft.world.World, net.minecraft.entity.EntityLivingBase);
+    Code:
+       0: aload_2
+       1: invokevirtual #31                 // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+       4: checkcast     #33                 // class slimeknights/tconstruct/library/tinkering/IMaterialItem
+       7: aload_2
+       8: invokeinterface #37,  2           // InterfaceMethod slimeknights/tconstruct/library/tinkering/IMaterialItem.getMaterialID:(Lnet/minecraft/item/ItemStack;)Ljava/lang/String;
+      13: astore        5
+      15: aload_1
+      16: checkcast     #7                  // class slimeknights/tconstruct/library/client/model/BakedMaterialModel
+      19: aload         5
+      21: invokevirtual #41                 // Method slimeknights/tconstruct/library/client/model/BakedMaterialModel.getModelByIdentifier:(Ljava/lang/String;)Lnet/minecraft/client/renderer/block/model/IBakedModel;
+      24: areturn
+
+  static {};
+    Code:
+       0: new           #2                  // class slimeknights/tconstruct/library/client/model/BakedMaterialModel$MaterialItemOverrideList
+       3: dup
+       4: invokespecial #54                 // Method "<init>":()V
+       7: putstatic     #56                 // Field INSTANCE:Lslimeknights/tconstruct/library/client/model/BakedMaterialModel$MaterialItemOverrideList;
+      10: return
+}

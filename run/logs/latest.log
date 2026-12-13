@@ -1,0 +1,248 @@
+[21:59:04] [main/INFO]: Extra: []
+[21:59:05] [main/INFO]: Running with arguments: [--userProperties, {}, --assetsDir, C:/Users/xjyjack/.gradle/caches/minecraft/assets, --assetIndex, 1.12, --accessToken{REDACTED}, --version, 1.12.2, --tweakClass, net.minecraftforge.fml.common.launcher.FMLTweaker, --tweakClass, net.minecraftforge.gradle.tweakers.CoremodTweaker]
+[21:59:05] [main/INFO]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLTweaker
+[21:59:05] [main/INFO]: Using primary tweak class name net.minecraftforge.fml.common.launcher.FMLTweaker
+[21:59:05] [main/INFO]: Loading tweak class name net.minecraftforge.gradle.tweakers.CoremodTweaker
+[21:59:05] [main/INFO]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLTweaker
+[21:59:05] [main/INFO]: Forge Mod Loader version 14.23.5.2847 for Minecraft 1.12.2 loading
+[21:59:05] [main/INFO]: Java is Java HotSpot(TM) 64-Bit Server VM, version 1.8.0_503, running on Windows 11:amd64:10.0, installed at D:\software\java8\jre
+[21:59:05] [main/ERROR]: Apache Maven library folder was not in the format expected. Using default libraries directory.
+[21:59:05] [main/ERROR]: Full: C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.apache.maven\maven-artifact\3.5.3\7dc72b6d6d8a6dced3d294ed54c2cc3515ade9f4\maven-artifact-3.5.3.jar
+[21:59:05] [main/ERROR]: Trimmed: c:/users/xjyjack/.gradle/caches/modules-2/files-2.1/org.apache.maven/maven-artifact/3.5.3/
+[21:59:05] [main/INFO]: Managed to load a deobfuscated Minecraft name- we are in a deobfuscated environment. Skipping runtime deobfuscation
+[21:59:05] [main/INFO]: Detected deobfuscated environment, loading log configs for colored console logs.
+[21:59:05] [main/INFO] [FML]: Ignoring missing certificate for coremod FMLCorePlugin (net.minecraftforge.fml.relauncher.FMLCorePlugin), we are in deobf and it's a forge core plugininecraftFormatting
+[21:59:05] [main/INFO] [FML]: Ignoring missing certificate for coremod FMLForgePlugin (net.minecraftforge.classloading.FMLForgePlugin), we are in deobf and it's a forge core plugininecraftFormatting
+[21:59:05] [main/INFO] [FML]: Searching D:\document\extra\exporttic\run\.\mods for modsinecraftFormatting
+[21:59:05] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.gradle.tweakers.CoremodTweakerinecraftFormatting
+[21:59:05] [main/INFO] [GradleStart]: Injecting location in coremod net.minecraftforge.fml.relauncher.FMLCorePlugininecraftFormatting
+[21:59:05] [main/INFO] [GradleStart]: Injecting location in coremod net.minecraftforge.classloading.FMLForgePlugininecraftFormatting
+[21:59:05] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweakerinecraftFormatting
+[21:59:05] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLDeobfTweakerinecraftFormatting
+[21:59:05] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.gradle.tweakers.AccessTransformerTweakerinecraftFormatting
+[21:59:05] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweakerinecraftFormatting
+[21:59:05] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweakerinecraftFormatting
+[21:59:05] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapperinecraftFormatting
+[21:59:06] [main/ERROR] [FML]: FML appears to be missing any signature data. This is not a good thinginecraftFormatting
+[21:59:06] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapperinecraftFormatting
+[21:59:06] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLDeobfTweakerinecraftFormatting
+[21:59:06] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.gradle.tweakers.AccessTransformerTweakerinecraftFormatting
+[21:59:06] [main/INFO] [GradleStart]: Remapping AccessTransformer rules...inecraftFormatting
+[21:59:06] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.TerminalTweakerinecraftFormatting
+[21:59:06] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.TerminalTweakerinecraftFormatting
+[21:59:06] [main/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.client.main.Main}inecraftFormatting
+[21:59:08] [Client thread/INFO] [net.minecraft.client.Minecraft]: Setting user: Player959inecraftFormatting
+[21:59:10] [Client thread/WARN] [net.minecraft.client.settings.GameSettings]: Skipping bad option: lastServer:inecraftFormatting
+[21:59:10] [Client thread/INFO] [net.minecraft.client.Minecraft]: LWJGL Version: 2.9.4inecraftFormatting
+[21:59:12] [Client thread/INFO] [FML]: -- System Details --
+Details:
+	Minecraft Version: 1.12.2
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 1.8.0_503, Oracle Corporation
+	Java VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode), Oracle Corporation
+	Memory: 251415552 bytes (239 MB) / 578813952 bytes (552 MB) up to 3307208704 bytes (3154 MB)
+	JVM Flags: 0 total; 
+	IntCache: cache: 0, tcache: 0, allocated: 0, tallocated: 0
+	FML: 
+	Loaded coremods (and transformers): 
+	GL info: ' Vendor: 'NVIDIA Corporation' Version: '4.6.0 NVIDIA 526.56' Renderer: 'NVIDIA GeForce RTX 3050 Laptop GPU/PCIe/SSE2'inecraftFormatting
+[21:59:12] [Client thread/INFO] [FML]: MinecraftForge v14.23.5.2847 InitializedinecraftFormatting
+[21:59:12] [Client thread/INFO] [FML]: Starts to replace vanilla recipe ingredients with ore ingredients.inecraftFormatting
+[21:59:12] [Client thread/INFO] [FML]: Invalid recipe found with multiple oredict ingredients in the same ingredient...inecraftFormatting
+[21:59:12] [Client thread/INFO] [FML]: Replaced 1227 ore ingredientsinecraftFormatting
+[21:59:13] [Client thread/INFO] [FML]: Searching D:\document\extra\exporttic\run\.\mods for modsinecraftFormatting
+[21:59:15] [Client thread/INFO] [FML]: Forge Mod Loader has identified 7 mods to loadinecraftFormatting
+[21:59:15] [Client thread/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, FML, forge, tconstruct, mantle, exporttic] at CLIENTinecraftFormatting
+[21:59:15] [Client thread/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, FML, forge, tconstruct, mantle, exporttic] at SERVERinecraftFormatting
+[21:59:17] [Client thread/INFO] [Pulsar-tconstruct]: Skipping Pulse chiselIntegration; missing dependency: chiselinecraftFormatting
+[21:59:17] [Client thread/INFO] [Pulsar-tconstruct]: Skipping Pulse chiselsandbitsIntegration; missing dependency: chiselsandbitsinecraftFormatting
+[21:59:17] [Client thread/INFO] [Pulsar-tconstruct]: Skipping Pulse craftingtweaksIntegration; missing dependency: craftingtweaksinecraftFormatting
+[21:59:17] [Client thread/INFO] [Pulsar-tconstruct]: Skipping Pulse wailaIntegration; missing dependency: wailainecraftFormatting
+[21:59:17] [Client thread/INFO] [Pulsar-tconstruct]: Skipping Pulse theoneprobeIntegration; missing dependency: theoneprobeinecraftFormatting
+[21:59:17] [Client thread/INFO] [Pulsar-tconstruct]: Skipping Pulse quarkIntegration; missing dependency: quarkinecraftFormatting
+[21:59:17] [Client thread/INFO] [tconstruct]: Preparing to take over the worldinecraftFormatting
+[21:59:17] [Client thread/INFO] [net.minecraft.client.resources.SimpleReloadableResourceManager]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:Tinkers' Antique, FMLFileResourcePack:Mantle, FMLFileResourcePack:Tinkers Material ExporterinecraftFormatting
+[21:59:18] [Thread-3/INFO] [FML]: Using alternative sync timing : 200 frames of Display.update took 4924854100 nanosinecraftFormatting
+[21:59:18] [Client thread/INFO] [FML]: Processing ObjectHolder annotationsinecraftFormatting
+[21:59:18] [Client thread/INFO] [FML]: Found 1169 ObjectHolder annotationsinecraftFormatting
+[21:59:18] [Client thread/INFO] [FML]: Identifying ItemStackHolder annotationsinecraftFormatting
+[21:59:18] [Client thread/INFO] [FML]: Found 0 ItemStackHolder annotationsinecraftFormatting
+[21:59:18] [Client thread/INFO] [FML]: Configured a dormant chunk cache size of 0inecraftFormatting
+[21:59:18] [Forge Version Check/INFO] [forge.VersionCheck]: [forge] Starting version check at http://files.minecraftforge.net/maven/net/minecraftforge/forge/promotions_slim.jsoninecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.table`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.craftingstation`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.stenciltable`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.partbuilder`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.patternchest`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.partchest`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.toolstation`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.toolforge`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.smeltery_controller`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.smeltery_component`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.tank`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.faucet`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.channel`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.casting_table`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.casting_basin`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.smeltery_drain`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.seared_furnace`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.tinker_tank`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:19] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.item_rack`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:19] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.drying_rack`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:19] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.wooden_hopper`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:19] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.slime_channel`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Applying holder lookupsinecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Holder lookups appliedinecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Applying holder lookupsinecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Holder lookups appliedinecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Applying holder lookupsinecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Holder lookups appliedinecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Applying holder lookupsinecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Holder lookups appliedinecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Injecting itemstacksinecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Itemstack injection completeinecraftFormatting
+[21:59:22] [Forge Version Check/INFO] [forge.VersionCheck]: [forge] Found status: OUTDATED Target: 14.23.5.2859inecraftFormatting
+[21:59:24] [Sound Library Loader/INFO] [net.minecraft.client.audio.SoundManager]: Starting up SoundSystem...inecraftFormatting
+[21:59:24] [Thread-5/INFO] [net.minecraft.client.audio.SoundManager]: Initializing LWJGL OpenALinecraftFormatting
+[21:59:24] [Thread-5/INFO] [net.minecraft.client.audio.SoundManager]: (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)inecraftFormatting
+[21:59:25] [Thread-5/INFO] [net.minecraft.client.audio.SoundManager]: OpenAL initialized.inecraftFormatting
+[21:59:25] [Sound Library Loader/INFO] [net.minecraft.client.audio.SoundManager]: Sound engine startedinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/arrow.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/arrow_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/arrow_shaft.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/axe_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/battlesign.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/binding.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/bolt.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:parts/bolt_core.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/bow_limb.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/bow_string.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/broad_axe_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/broadsword.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/cleaver.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/cross_guard.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/crossbow.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/excavator.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/excavator_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/fletching.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/frypan.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/hammer.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/hammer_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/hand_guard.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/hatchet.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/kama.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/kama_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/knife_blade.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/large_plate.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/large_sword_blade.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/longbow.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/longsword.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/lumberaxe.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/mattock.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:moms_spaghetti.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/pan_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/pick_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/pickaxe.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/rapier.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/scythe.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/scythe_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/shard.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/sharpening_kit.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/shortbow.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/shovel.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/shovel_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/shuriken.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/sign_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/sword_blade.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/tool_rod.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/tough_binding.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/tough_tool_rod.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/wide_guard.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/INFO] [FML]: Max texture size: 16384inecraftFormatting
+[21:59:32] [Client thread/INFO] [net.minecraft.client.renderer.texture.TextureMap]: Created: 2048x1024 textures-atlasinecraftFormatting
+[21:59:35] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `slime`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:35] [Client thread/INFO] [FML]: Applying holder lookupsinecraftFormatting
+[21:59:35] [Client thread/INFO] [FML]: Holder lookups appliedinecraftFormatting
+[21:59:35] [Client thread/INFO] [FML]: Injecting itemstacksinecraftFormatting
+[21:59:35] [Client thread/INFO] [FML]: Itemstack injection completeinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntitySkeletoninecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:skeleton into minecraft:skull with metadata 0 (quantity <=1, subtypes: true)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityIronGoleminecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:villager_golem into minecraft:pumpkin with metadata 0 (quantity <=1, subtypes: false)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityCreeperinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:creeper into minecraft:skull with metadata 4 (quantity <=1, subtypes: true)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityPlayerMPinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:player into minecraft:skull with metadata 3 (quantity <=1, subtypes: false)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityWitherSkeletoninecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:wither_skeleton into minecraft:skull with metadata 1 (quantity <=1, subtypes: true)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityDragoninecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:ender_dragon into minecraft:skull with metadata 5 (quantity <=1, subtypes: true)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityStrayinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:stray into minecraft:skull with metadata 0 (quantity <=1, subtypes: true)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntitySnowmaninecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:snowman into minecraft:pumpkin with metadata 0 (quantity <=1, subtypes: false)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityHuskinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityZombieVillagerinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityZombieinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityPigZombieinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:zombie into minecraft:skull with metadata 2 (quantity <=1, subtypes: true)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityBlaze into 20 mB of ÁÒÑæÑªinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityEvoker into 6 mB of ÈÛÈÚÂÌ±¦Ê¯inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityElderGuardian into 50 mB of ÈÛÈÚ½¹ºÚÊ¯Í·inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityGuardian into 50 mB of ÈÛÈÚ½¹ºÚÊ¯Í·inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityIllusionIllager into 6 mB of ÈÛÈÚÂÌ±¦Ê¯inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntitySkeleton into 20 mB of ÒºÌ¬¸ÆÖÊinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntitySkeletonHorse into 20 mB of ÒºÌ¬¸ÆÖÊinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntitySilverfish into 25 mB of ÈÛÈÚ½¹ºÚÊ¯Í·inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntitySlime into 25 mB of ÒºÌ¬ÂÌÉ«Ê·À³Ä·inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntitySnowman into 100 mB of Ë®inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntitySpider into 20 mB of ¶¾ÒºinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityCaveSpider into 20 mB of ¶¾ÒºinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityStray into 20 mB of ÒºÌ¬¸ÆÖÊinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityVillager into 6 mB of ÈÛÈÚÂÌ±¦Ê¯inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityIronGolem into 18 mB of ÈÛÈÚÌúinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityVindicator into 6 mB of ÈÛÈÚÂÌ±¦Ê¯inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityWitherSkeleton into 20 mB of ÒºÌ¬¸ÆÖÊinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityPigZombie into 10 mB of ÈÛÈÚ½ðinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityBlueSlime into 25 mB of ÒºÌ¬À¶É«Ê·À³Ä·inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityPurpleSlime into 25 mB of ÒºÌ¬×ÏÉ«Ê·À³Ä·inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerSmeltery]: Started adding oredict melting recipesinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerSmeltery]: Loaded cached oredict melting recipes in 0.0269996 secondsinecraftFormatting
+[21:59:36] [Client thread/INFO] [FML]: Forge Mod Loader has successfully loaded 7 modsinecraftFormatting
+[21:59:36] [Client thread/WARN] [net.minecraft.client.settings.GameSettings]: Skipping bad option: lastServer:inecraftFormatting
+[21:59:36] [Client thread/INFO] [com.mojang.text2speech.NarratorWindows]: Narrator library for x64 successfully loadedinecraftFormatting
+[21:59:37] [Realms Notification Availability checker #1/INFO] [com.mojang.realmsclient.client.RealmsClient]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: FMLinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] parts=29 materials=45inecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.tools.common.item.SharpeningKit@4bbb4b4 stack=tconstruct:sharpening_kit usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.Shard@515a3e3a stack=tconstruct:shard usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@50abbf54 stack=tconstruct:tool_rod usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@4503f47b stack=tconstruct:pick_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@1f78d2a7 stack=tconstruct:binding usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@45a8b90f stack=tconstruct:shovel_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@44baf189 stack=tconstruct:axe_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@5ac906d1 stack=tconstruct:kama_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@15b59258 stack=tconstruct:tough_tool_rod usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@54c252a4 stack=tconstruct:hammer_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@2e002852 stack=tconstruct:large_plate usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@26502b81 stack=tconstruct:excavator_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@6b787bd5 stack=tconstruct:tough_binding usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@1dfdf3be stack=tconstruct:broad_axe_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@237cd4e5 stack=tconstruct:scythe_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@47077c56 stack=tconstruct:sword_blade usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@662438f1 stack=tconstruct:wide_guard usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@5f3a413f stack=tconstruct:hand_guard usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@60e4d95 stack=tconstruct:cross_guard usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@65edf55c stack=tconstruct:pan_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@4246c643 stack=tconstruct:sign_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@4767d578 stack=tconstruct:large_sword_blade usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@641af961 stack=tconstruct:bow_limb usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@108c6292 stack=tconstruct:bow_string usable=falseinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@75f929a0 stack=tconstruct:arrow_shaft usable=falseinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@3fe19a69 stack=tconstruct:arrow_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@461b078f stack=tconstruct:fletching usable=falseinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.tools.ranged.item.BoltCore@6f18329 stack=tconstruct:bolt_core usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@69a47ed3 stack=tconstruct:knife_blade usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][autotest] materials=40 textures=40 traits=67 trait_textures=30inecraftFormatting
+[21:59:39] [Client thread/INFO] [net.minecraft.client.Minecraft]: Stopping!inecraftFormatting
+[21:59:39] [Client thread/INFO] [net.minecraft.client.audio.SoundManager]: SoundSystem shutting down...inecraftFormatting
+[21:59:40] [Client thread/WARN] [net.minecraft.client.audio.SoundManager]: Author: Paul Lamb, www.paulscode.cominecraftFormatting

@@ -1,0 +1,43 @@
+{
+    "type": "forge:ore_shapeless",
+    "group": "moretcon",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "gemEtherstone"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "gemVoidSpar"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "gemEchostone"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustGravitonium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustFusionite"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustEbonite"
+        },
+        {
+      		"item": "moretcon:blockotherstone"
+        },
+        {
+      		"item": "moretcon:blockotherstone"
+        },
+        {
+      		"item": "moretcon:blockotherstone"
+        }
+    ],
+    "result": {
+        "item": "moretcon:spacetimedisruptionpowder",
+        "count": 1
+    }
+}

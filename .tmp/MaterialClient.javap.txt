@@ -1,0 +1,314 @@
+Compiled from "MaterialClient.java"
+public class com.existingeevee.moretcon.materials.MaterialClient {
+  public com.existingeevee.moretcon.materials.MaterialClient();
+    Code:
+       0: aload_0
+       1: invokespecial #41                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  private static void setCustomRender(slimeknights.tconstruct.library.materials.Material);
+    Code:
+       0: aload_0
+       1: aload_0
+       2: invokestatic  #51                 // Method com/existingeevee/moretcon/other/utils/MiscUtils.createMaterialRenderInfoSafe:(Lslimeknights/tconstruct/library/materials/Material;)Lslimeknights/tconstruct/library/client/MaterialRenderInfo$BlockTexture;
+       5: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+       8: return
+
+  public static void init();
+    Code:
+       0: return
+
+  static {};
+    Code:
+       0: getstatic     #66                 // Field com/existingeevee/moretcon/inits/ModMaterials.materialFusionite:Lslimeknights/tconstruct/library/materials/Material;
+       3: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+       6: getstatic     #71                 // Field com/existingeevee/moretcon/inits/ModMaterials.materialIrradium:Lslimeknights/tconstruct/library/materials/Material;
+       9: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+      12: getstatic     #74                 // Field com/existingeevee/moretcon/inits/ModMaterials.materialEnderexamite:Lslimeknights/tconstruct/library/materials/Material;
+      15: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+      18: getstatic     #77                 // Field com/existingeevee/moretcon/inits/ModMaterials.materialFerroherb:Lslimeknights/tconstruct/library/materials/Material;
+      21: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+      24: getstatic     #80                 // Field com/existingeevee/moretcon/inits/ModMaterials.materialEnderal:Lslimeknights/tconstruct/library/materials/Material;
+      27: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+      30: getstatic     #84                 // Field com/existingeevee/moretcon/inits/ModMaterials.materialSpaceTimeDisruption:Lcom/existingeevee/moretcon/materials/UniqueMaterial;
+      33: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+      36: getstatic     #87                 // Field com/existingeevee/moretcon/inits/ModMaterials.materialIronwood:Lslimeknights/tconstruct/library/materials/Material;
+      39: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+      42: getstatic     #90                 // Field com/existingeevee/moretcon/inits/ModMaterials.materialSlimyBone:Lslimeknights/tconstruct/library/materials/Material;
+      45: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+      48: getstatic     #93                 // Field com/existingeevee/moretcon/inits/ModMaterials.materialReedRope:Lslimeknights/tconstruct/library/materials/Material;
+      51: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+      54: getstatic     #96                 // Field com/existingeevee/moretcon/inits/ModMaterials.materialAnglerTooth:Lslimeknights/tconstruct/library/materials/Material;
+      57: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+      60: getstatic     #99                 // Field com/existingeevee/moretcon/inits/ModMaterials.materialWeedwood:Lslimeknights/tconstruct/library/materials/Material;
+      63: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+      66: getstatic     #102                // Field com/existingeevee/moretcon/inits/ModMaterials.materialDragonFlyWing:Lslimeknights/tconstruct/library/materials/Material;
+      69: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+      72: getstatic     #105                // Field com/existingeevee/moretcon/inits/ModMaterials.materialRuneSteel:Lslimeknights/tconstruct/library/materials/Material;
+      75: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+      78: getstatic     #108                // Field com/existingeevee/moretcon/inits/ModMaterials.materialArkenium:Lslimeknights/tconstruct/library/materials/Material;
+      81: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+      84: getstatic     #111                // Field com/existingeevee/moretcon/inits/ModMaterials.materialSkyroot:Lslimeknights/tconstruct/library/materials/Material;
+      87: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+      90: getstatic     #114                // Field com/existingeevee/moretcon/inits/ModMaterials.materialZanite:Lslimeknights/tconstruct/library/materials/Material;
+      93: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+      96: getstatic     #117                // Field com/existingeevee/moretcon/inits/ModMaterials.materialGravitite:Lslimeknights/tconstruct/library/materials/Material;
+      99: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+     102: getstatic     #120                // Field com/existingeevee/moretcon/inits/ModMaterials.materialGravitonium:Lslimeknights/tconstruct/library/materials/Material;
+     105: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+     108: getstatic     #123                // Field com/existingeevee/moretcon/inits/ModMaterials.materialRotiron:Lslimeknights/tconstruct/library/materials/Material;
+     111: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+     114: getstatic     #126                // Field com/existingeevee/moretcon/inits/ModMaterials.materialSwampSteel:Lslimeknights/tconstruct/library/materials/Material;
+     117: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+     120: getstatic     #129                // Field com/existingeevee/moretcon/inits/ModMaterials.materialPenguinite:Lslimeknights/tconstruct/library/materials/Material;
+     123: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+     126: getstatic     #132                // Field com/existingeevee/moretcon/inits/ModMaterials.materialShadowglass:Lslimeknights/tconstruct/library/materials/Material;
+     129: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+     132: getstatic     #135                // Field com/existingeevee/moretcon/inits/ModMaterials.materialEmberlight:Lslimeknights/tconstruct/library/materials/Material;
+     135: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+     138: getstatic     #138                // Field com/existingeevee/moretcon/inits/ModMaterials.materialBlightsteel:Lslimeknights/tconstruct/library/materials/Material;
+     141: invokestatic  #68                 // Method setCustomRender:(Lslimeknights/tconstruct/library/materials/Material;)V
+     144: getstatic     #141                // Field com/existingeevee/moretcon/inits/ModMaterials.materialTrichromadentium:Lslimeknights/tconstruct/library/materials/Material;
+     147: new           #7                  // class com/existingeevee/moretcon/client/textures/WhiteShadingTextureColoredTexture$RenderInfo
+     150: dup
+     151: new           #143                // class net/minecraft/util/ResourceLocation
+     154: dup
+     155: new           #145                // class java/lang/StringBuilder
+     158: dup
+     159: invokespecial #146                // Method java/lang/StringBuilder."<init>":()V
+     162: ldc           #148                // String moretcon:other/material
+     164: invokevirtual #152                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     167: getstatic     #141                // Field com/existingeevee/moretcon/inits/ModMaterials.materialTrichromadentium:Lslimeknights/tconstruct/library/materials/Material;
+     170: invokevirtual #156                // Method slimeknights/tconstruct/library/materials/Material.getIdentifier:()Ljava/lang/String;
+     173: ldc           #158                // String moretcon.
+     175: ldc           #160                // String
+     177: invokevirtual #166                // Method java/lang/String.replaceFirst:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     180: invokevirtual #152                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     183: invokevirtual #169                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     186: invokespecial #172                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     189: invokespecial #175                // Method com/existingeevee/moretcon/client/textures/WhiteShadingTextureColoredTexture$RenderInfo."<init>":(Lnet/minecraft/util/ResourceLocation;)V
+     192: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     195: getstatic     #178                // Field com/existingeevee/moretcon/inits/ModMaterials.materialNahuatl:Lslimeknights/tconstruct/library/materials/Material;
+     198: new           #12                 // class slimeknights/tconstruct/library/client/MaterialRenderInfo$MultiColor
+     201: dup
+     202: ldc           #179                // int 1051676
+     204: ldc           #180                // int 2563645
+     206: ldc           #181                // int 4797230
+     208: invokespecial #184                // Method slimeknights/tconstruct/library/client/MaterialRenderInfo$MultiColor."<init>":(III)V
+     211: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     214: getstatic     #187                // Field com/existingeevee/moretcon/inits/ModMaterials.materialAmberwood:Lslimeknights/tconstruct/library/materials/Material;
+     217: new           #17                 // class com/existingeevee/moretcon/client/textures/LightShadingTextureColoredTexture$RenderInfo
+     220: dup
+     221: new           #143                // class net/minecraft/util/ResourceLocation
+     224: dup
+     225: new           #145                // class java/lang/StringBuilder
+     228: dup
+     229: invokespecial #146                // Method java/lang/StringBuilder."<init>":()V
+     232: ldc           #148                // String moretcon:other/material
+     234: invokevirtual #152                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     237: getstatic     #187                // Field com/existingeevee/moretcon/inits/ModMaterials.materialAmberwood:Lslimeknights/tconstruct/library/materials/Material;
+     240: invokevirtual #156                // Method slimeknights/tconstruct/library/materials/Material.getIdentifier:()Ljava/lang/String;
+     243: ldc           #158                // String moretcon.
+     245: ldc           #160                // String
+     247: invokevirtual #166                // Method java/lang/String.replaceFirst:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     250: invokevirtual #152                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     253: invokevirtual #169                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     256: invokespecial #172                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     259: invokespecial #188                // Method com/existingeevee/moretcon/client/textures/LightShadingTextureColoredTexture$RenderInfo."<init>":(Lnet/minecraft/util/ResourceLocation;)V
+     262: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     265: getstatic     #191                // Field com/existingeevee/moretcon/inits/ModMaterials.materialSlimewood:Lslimeknights/tconstruct/library/materials/Material;
+     268: new           #17                 // class com/existingeevee/moretcon/client/textures/LightShadingTextureColoredTexture$RenderInfo
+     271: dup
+     272: new           #143                // class net/minecraft/util/ResourceLocation
+     275: dup
+     276: new           #145                // class java/lang/StringBuilder
+     279: dup
+     280: invokespecial #146                // Method java/lang/StringBuilder."<init>":()V
+     283: ldc           #148                // String moretcon:other/material
+     285: invokevirtual #152                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     288: getstatic     #191                // Field com/existingeevee/moretcon/inits/ModMaterials.materialSlimewood:Lslimeknights/tconstruct/library/materials/Material;
+     291: invokevirtual #156                // Method slimeknights/tconstruct/library/materials/Material.getIdentifier:()Ljava/lang/String;
+     294: ldc           #158                // String moretcon.
+     296: ldc           #160                // String
+     298: invokevirtual #166                // Method java/lang/String.replaceFirst:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     301: invokevirtual #152                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     304: invokevirtual #169                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     307: invokespecial #172                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     310: invokespecial #188                // Method com/existingeevee/moretcon/client/textures/LightShadingTextureColoredTexture$RenderInfo."<init>":(Lnet/minecraft/util/ResourceLocation;)V
+     313: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     316: getstatic     #194                // Field com/existingeevee/moretcon/inits/ModMaterials.materialEtherstone:Lslimeknights/tconstruct/library/materials/Material;
+     319: new           #17                 // class com/existingeevee/moretcon/client/textures/LightShadingTextureColoredTexture$RenderInfo
+     322: dup
+     323: new           #143                // class net/minecraft/util/ResourceLocation
+     326: dup
+     327: new           #145                // class java/lang/StringBuilder
+     330: dup
+     331: invokespecial #146                // Method java/lang/StringBuilder."<init>":()V
+     334: ldc           #148                // String moretcon:other/material
+     336: invokevirtual #152                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     339: getstatic     #194                // Field com/existingeevee/moretcon/inits/ModMaterials.materialEtherstone:Lslimeknights/tconstruct/library/materials/Material;
+     342: invokevirtual #156                // Method slimeknights/tconstruct/library/materials/Material.getIdentifier:()Ljava/lang/String;
+     345: ldc           #158                // String moretcon.
+     347: ldc           #160                // String
+     349: invokevirtual #166                // Method java/lang/String.replaceFirst:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     352: invokevirtual #152                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     355: invokevirtual #169                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     358: invokespecial #172                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     361: invokespecial #188                // Method com/existingeevee/moretcon/client/textures/LightShadingTextureColoredTexture$RenderInfo."<init>":(Lnet/minecraft/util/ResourceLocation;)V
+     364: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     367: getstatic     #197                // Field com/existingeevee/moretcon/inits/ModMaterials.materialSolsteel:Lslimeknights/tconstruct/library/materials/Material;
+     370: new           #17                 // class com/existingeevee/moretcon/client/textures/LightShadingTextureColoredTexture$RenderInfo
+     373: dup
+     374: new           #143                // class net/minecraft/util/ResourceLocation
+     377: dup
+     378: new           #145                // class java/lang/StringBuilder
+     381: dup
+     382: invokespecial #146                // Method java/lang/StringBuilder."<init>":()V
+     385: ldc           #148                // String moretcon:other/material
+     387: invokevirtual #152                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     390: getstatic     #197                // Field com/existingeevee/moretcon/inits/ModMaterials.materialSolsteel:Lslimeknights/tconstruct/library/materials/Material;
+     393: invokevirtual #156                // Method slimeknights/tconstruct/library/materials/Material.getIdentifier:()Ljava/lang/String;
+     396: ldc           #158                // String moretcon.
+     398: ldc           #160                // String
+     400: invokevirtual #166                // Method java/lang/String.replaceFirst:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     403: invokevirtual #152                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     406: invokevirtual #169                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     409: invokespecial #172                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     412: invokespecial #188                // Method com/existingeevee/moretcon/client/textures/LightShadingTextureColoredTexture$RenderInfo."<init>":(Lnet/minecraft/util/ResourceLocation;)V
+     415: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     418: getstatic     #200                // Field com/existingeevee/moretcon/inits/ModMaterials.materialEbonite:Lslimeknights/tconstruct/library/materials/Material;
+     421: new           #21                 // class com/existingeevee/moretcon/client/textures/NoShadingTextureColoredTexture$RenderInfo
+     424: dup
+     425: new           #143                // class net/minecraft/util/ResourceLocation
+     428: dup
+     429: new           #145                // class java/lang/StringBuilder
+     432: dup
+     433: invokespecial #146                // Method java/lang/StringBuilder."<init>":()V
+     436: ldc           #148                // String moretcon:other/material
+     438: invokevirtual #152                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     441: getstatic     #200                // Field com/existingeevee/moretcon/inits/ModMaterials.materialEbonite:Lslimeknights/tconstruct/library/materials/Material;
+     444: invokevirtual #156                // Method slimeknights/tconstruct/library/materials/Material.getIdentifier:()Ljava/lang/String;
+     447: ldc           #158                // String moretcon.
+     449: ldc           #160                // String
+     451: invokevirtual #166                // Method java/lang/String.replaceFirst:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     454: invokevirtual #152                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     457: invokevirtual #169                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     460: invokespecial #172                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     463: invokespecial #201                // Method com/existingeevee/moretcon/client/textures/NoShadingTextureColoredTexture$RenderInfo."<init>":(Lnet/minecraft/util/ResourceLocation;)V
+     466: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     469: getstatic     #204                // Field com/existingeevee/moretcon/inits/ModMaterials.materialIgniglomerate:Lslimeknights/tconstruct/library/materials/Material;
+     472: new           #21                 // class com/existingeevee/moretcon/client/textures/NoShadingTextureColoredTexture$RenderInfo
+     475: dup
+     476: new           #143                // class net/minecraft/util/ResourceLocation
+     479: dup
+     480: new           #145                // class java/lang/StringBuilder
+     483: dup
+     484: invokespecial #146                // Method java/lang/StringBuilder."<init>":()V
+     487: ldc           #148                // String moretcon:other/material
+     489: invokevirtual #152                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     492: getstatic     #204                // Field com/existingeevee/moretcon/inits/ModMaterials.materialIgniglomerate:Lslimeknights/tconstruct/library/materials/Material;
+     495: invokevirtual #156                // Method slimeknights/tconstruct/library/materials/Material.getIdentifier:()Ljava/lang/String;
+     498: ldc           #158                // String moretcon.
+     500: ldc           #160                // String
+     502: invokevirtual #166                // Method java/lang/String.replaceFirst:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     505: invokevirtual #152                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     508: invokevirtual #169                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     511: invokespecial #172                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     514: invokespecial #201                // Method com/existingeevee/moretcon/client/textures/NoShadingTextureColoredTexture$RenderInfo."<init>":(Lnet/minecraft/util/ResourceLocation;)V
+     517: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     520: getstatic     #207                // Field com/existingeevee/moretcon/inits/ModMaterials.materialValkyrieMetal:Lslimeknights/tconstruct/library/materials/Material;
+     523: new           #12                 // class slimeknights/tconstruct/library/client/MaterialRenderInfo$MultiColor
+     526: dup
+     527: ldc           #208                // int 14393875
+     529: ldc           #209                // int 15663103
+     531: ldc           #210                // int 15396439
+     533: invokespecial #184                // Method slimeknights/tconstruct/library/client/MaterialRenderInfo$MultiColor."<init>":(III)V
+     536: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     539: getstatic     #213                // Field com/existingeevee/moretcon/inits/ModMaterials.materialValonite:Lslimeknights/tconstruct/library/materials/Material;
+     542: new           #25                 // class com/existingeevee/moretcon/client/textures/GlintTexture$RenderInfo
+     545: dup
+     546: ldc           #214                // int 9462672
+     548: ldc           #215                // int 5650518
+     550: ldc           #216                // int 15920370
+     552: ldc           #217                // int 14203096
+     554: ldc           #218                // int 12816579
+     556: ldc           #218                // int 12816579
+     558: invokespecial #221                // Method com/existingeevee/moretcon/client/textures/GlintTexture$RenderInfo."<init>":(IIIIII)V
+     561: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     564: getstatic     #224                // Field com/existingeevee/moretcon/inits/ModMaterials.materialOctine:Lslimeknights/tconstruct/library/materials/Material;
+     567: new           #25                 // class com/existingeevee/moretcon/client/textures/GlintTexture$RenderInfo
+     570: dup
+     571: ldc           #225                // int 16746758
+     573: ldc           #226                // int 13849868
+     575: ldc           #227                // int 16250871
+     577: ldc           #228                // int 16762911
+     579: ldc           #229                // int 16294144
+     581: ldc           #225                // int 16746758
+     583: invokespecial #221                // Method com/existingeevee/moretcon/client/textures/GlintTexture$RenderInfo."<init>":(IIIIII)V
+     586: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     589: getstatic     #232                // Field com/existingeevee/moretcon/inits/ModMaterials.materialAncientAlloy:Lslimeknights/tconstruct/library/materials/Material;
+     592: new           #17                 // class com/existingeevee/moretcon/client/textures/LightShadingTextureColoredTexture$RenderInfo
+     595: dup
+     596: new           #143                // class net/minecraft/util/ResourceLocation
+     599: dup
+     600: new           #145                // class java/lang/StringBuilder
+     603: dup
+     604: invokespecial #146                // Method java/lang/StringBuilder."<init>":()V
+     607: ldc           #148                // String moretcon:other/material
+     609: invokevirtual #152                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     612: getstatic     #232                // Field com/existingeevee/moretcon/inits/ModMaterials.materialAncientAlloy:Lslimeknights/tconstruct/library/materials/Material;
+     615: invokevirtual #156                // Method slimeknights/tconstruct/library/materials/Material.getIdentifier:()Ljava/lang/String;
+     618: ldc           #158                // String moretcon.
+     620: ldc           #160                // String
+     622: invokevirtual #166                // Method java/lang/String.replaceFirst:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     625: invokevirtual #152                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     628: invokevirtual #169                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     631: invokespecial #172                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     634: invokespecial #188                // Method com/existingeevee/moretcon/client/textures/LightShadingTextureColoredTexture$RenderInfo."<init>":(Lnet/minecraft/util/ResourceLocation;)V
+     637: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     640: getstatic     #235                // Field com/existingeevee/moretcon/inits/ModMaterials.materialAtronium:Lslimeknights/tconstruct/library/materials/Material;
+     643: new           #25                 // class com/existingeevee/moretcon/client/textures/GlintTexture$RenderInfo
+     646: dup
+     647: ldc           #236                // int 5128241
+     649: ldc           #237                // int 3089948
+     651: ldc           #238                // int 15781548
+     653: ldc           #239                // int 16170630
+     655: ldc           #240                // int 14260311
+     657: ldc           #240                // int 14260311
+     659: invokespecial #221                // Method com/existingeevee/moretcon/client/textures/GlintTexture$RenderInfo."<init>":(IIIIII)V
+     662: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     665: getstatic     #243                // Field com/existingeevee/moretcon/inits/ModMaterials.materialValasium:Lslimeknights/tconstruct/library/materials/Material;
+     668: new           #25                 // class com/existingeevee/moretcon/client/textures/GlintTexture$RenderInfo
+     671: dup
+     672: ldc           #244                // int 6579841
+     674: ldc           #244                // int 6579841
+     676: ldc           #245                // int 11781067
+     678: ldc           #246                // int 9804979
+     680: ldc           #246                // int 9804979
+     682: ldc           #246                // int 9804979
+     684: invokespecial #221                // Method com/existingeevee/moretcon/client/textures/GlintTexture$RenderInfo."<init>":(IIIIII)V
+     687: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     690: getstatic     #249                // Field com/existingeevee/moretcon/inits/ModMaterials.materialSanguiseelium:Lslimeknights/tconstruct/library/materials/Material;
+     693: new           #29                 // class com/existingeevee/moretcon/client/textures/SanguiseeliumTexture$RenderInfo
+     696: dup
+     697: invokespecial #250                // Method com/existingeevee/moretcon/client/textures/SanguiseeliumTexture$RenderInfo."<init>":()V
+     700: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     703: getstatic     #254                // Field com/existingeevee/moretcon/inits/ModMaterials.materialSearedStone:Lcom/existingeevee/moretcon/materials/DelagateFluidMaterial;
+     706: new           #33                 // class slimeknights/tconstruct/library/client/MaterialRenderInfo$Default
+     709: dup
+     710: ldc           #255                // int 5197647
+     712: invokespecial #258                // Method slimeknights/tconstruct/library/client/MaterialRenderInfo$Default."<init>":(I)V
+     715: invokevirtual #261                // Method com/existingeevee/moretcon/materials/DelagateFluidMaterial.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     718: getstatic     #264                // Field com/existingeevee/moretcon/inits/ModMaterials.materialIoximite:Lslimeknights/tconstruct/library/materials/Material;
+     721: new           #25                 // class com/existingeevee/moretcon/client/textures/GlintTexture$RenderInfo
+     724: dup
+     725: ldc_w         #265                // int 7495395
+     728: ldc_w         #266                // int 6770657
+     731: ldc_w         #267                // int 14144508
+     734: ldc_w         #268                // int 11643633
+     737: ldc_w         #269                // int 9932010
+     740: ldc_w         #270                // int 8615142
+     743: invokespecial #221                // Method com/existingeevee/moretcon/client/textures/GlintTexture$RenderInfo."<init>":(IIIIII)V
+     746: invokevirtual #57                 // Method slimeknights/tconstruct/library/materials/Material.setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+     749: return
+}

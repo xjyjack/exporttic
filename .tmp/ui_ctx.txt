@@ -1,0 +1,266 @@
+匠魂材料手册	 name="viewport" content="width=device-width,initial-scale=1"> <title>匠魂材料手册</title> <style> :root,[data-theme="dark"]{   --bg:#13151a; --panel:#1
+顶栏	der-radius:6px} ::-webkit-scrollbar-track{background:transparent}  /* 顶栏 */ #topbar{display:flex;align-items:center;gap:8px;padding:8px 12px;b
+布局	eg button.on{background:var(--accent);color:#fff;font-weight:600}  /* 布局 */ #layout{display:flex;height:calc(100% - 47px)} #sidebar{width:340p
+目录	#side-body{flex:1;min-height:0;overflow:auto;padding:0 10px 24px}  /* 目录 */ .dir-tools{display:flex;align-items:center;gap:6px;padding:2px 2px
+搜索面板	:9px;border:1px solid var(--border);color:var(--muted);flex:none}  /* 搜索面板 */ .search-panel{background:var(--panel2);border:1px solid var(--bord
+内容区	ng:26px 10px;text-align:center;color:var(--muted);font-size:13px}  /* 内容区 */ .page-head{display:flex;align-items:flex-start;gap:14px;margin-bot
+附加框	4px;image-rendering:pixelated;background:var(--panel3);flex:none}  /* 附加框 */ .blocks{display:grid;gap:12px;margin:14px 0} .block .blk-ctl{displ
+强化物品	px} .block-add{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}  /* 强化物品 */ .items-grid{display:grid;grid-template-columns:repeat(auto-fill,mi
+弹窗	font-size:13px;display:block} .item-card code{color:var(--muted)}  /* 弹窗 / 提示 */ #modal-root:empty{display:none} .modal-bg{position:fixed;inse
+提示	size:13px;display:block} .item-card code{color:var(--muted)}  /* 弹窗 / 提示 */ #modal-root:empty{display:none} .modal-bg{position:fixed;inset:0;b
+导入	enu-wrap">     <button class="btn" data-act="menu" data-menu="import">导入 ▾</button>     <div class="menu" id="menu-import" hidden>       <butt
+材料	port" hidden>       <button data-act="pick" data-target="f-materials">材料 JSON</button>       <button data-act="pick" data-target="f-traits">特性
+特性	材料 JSON</button>       <button data-act="pick" data-target="f-traits">特性 / 强化 JSON</button>       <button data-act="pick" data-target="f-itemn
+强化	ON</button>       <button data-act="pick" data-target="f-traits">特性 / 强化 JSON</button>       <button data-act="pick" data-target="f-itemnames"
+强化物品译名	JSON</button>       <button data-act="pick" data-target="f-itemnames">强化物品译名 TXT</button>       <button data-act="pick" data-target="f-texdir">贴图文
+贴图文件夹	品译名 TXT</button>       <button data-act="pick" data-target="f-texdir">贴图文件夹</button>       <button data-act="pick" data-target="f-texfiles">贴图文件<
+贴图文件	贴图文件夹</button>       <button data-act="pick" data-target="f-texfiles">贴图文件</button>       <button data-act="pick" data-target="f-extras">附加内容 JS
+附加内容	s">贴图文件</button>       <button data-act="pick" data-target="f-extras">附加内容 JSON</button>     </div>   </div>   <div class="menu-wrap">     <butt
+导出	enu-wrap">     <button class="btn" data-act="menu" data-menu="export">导出 ▾</button>     <div class="menu" id="menu-export" hidden>       <butt
+统计	>附加内容 JSON</button>       <button data-act="export" data-kind="stats">统计 JSON</button>       <button data-act="export" data-kind="manual">独立手册
+独立手册	">统计 JSON</button>       <button data-act="export" data-kind="manual">独立手册 HTML</button>     </div>   </div>   <div class="menu-wrap">     <butt
+新建	="menu-wrap">     <button class="btn" data-act="menu" data-menu="new">新建 ▾</button>     <div class="menu" id="menu-new" hidden>       <button 
+名单	化</button>     </div>   </div>   <button class="btn" data-act="lists">名单</button>   <button class="btn" data-act="clear">清空</button>   <button
+清空	" data-act="lists">名单</button>   <button class="btn" data-act="clear">清空</button>   <button class="btn" id="btn-edit" data-act="edit-toggle">编
+编辑模式	空</button>   <button class="btn" id="btn-edit" data-act="edit-toggle">编辑模式</button>   <span class="seg" id="theme-seg">     <button data-act="th
+深色	lass="seg" id="theme-seg">     <button data-act="theme" data-v="dark">深色</button>     <button data-act="theme" data-v="light">浅色</button>     
+浅色	data-v="dark">深色</button>     <button data-act="theme" data-v="light">浅色</button>     <button data-act="theme" data-v="eye">护眼</button>   </sp
+护眼	 data-v="light">浅色</button>     <button data-act="theme" data-v="eye">护眼</button>   </span> </header>  <div id="layout">   <aside id="sidebar"
+搜索	/button>       <button id="tab-search" data-act="tab" data-v="search">搜索 / 筛选</button>     </div>     <div id="side-body"></div>   </aside>   
+筛选	on>       <button id="tab-search" data-act="tab" data-v="search">搜索 / 筛选</button>     </div>     <div id="side-body"></div>   </aside>   <main
+松开以导入	div id="modal-root"></div> <div id="toast"></div> <div id="drop-hint">松开以导入</div>  <input type="file" id="f-materials" accept=".json,application/
+模板快照	lkmap" accept=".xmind,.mm,.xml" hidden>   <script> /* ============ 0. 模板快照（用于导出独立手册 HTML） ============ */ const TEMPLATE_HTML = '<!DOCTYPE html>
+用于导出独立手册	" accept=".xmind,.mm,.xml" hidden>   <script> /* ============ 0. 模板快照（用于导出独立手册 HTML） ============ */ const TEMPLATE_HTML = '<!DOCTYPE html>\n' + doc
+名称映射	) + Math.floor(Math.random() * 1e4).toString(36);  /* ============ 1. 名称映射 ============ */ const MOD_NAMES = {   tconstruct: "匠魂 Tinkers' Constr
+匠魂	========== 1. 名称映射 ============ */ const MOD_NAMES = {   tconstruct: "匠魂 Tinkers' Construct", conarm: "匠魂护甲 Construct's Armory", moretcon: 'Mo
+匠魂护甲	/ const MOD_NAMES = {   tconstruct: "匠魂 Tinkers' Construct", conarm: "匠魂护甲 Construct's Armory", moretcon: 'More TCon',   iceandfire: '冰与火之歌 Ice 
+冰与火之歌	arm: "匠魂护甲 Construct's Armory", moretcon: 'More TCon',   iceandfire: '冰与火之歌 Ice and Fire', plustic: 'Plustic', tconevo: 'TConEvo',   hydrogenatio
+工具头	aker: 'Hydrogenation Tinker Tweaker' }; const PART_NAMES = {   head: '工具头', handle: '手柄', extra: '额外部件', bow: '弓臂', shaft: '箭杆', core: '护甲核心', 
+手柄	ation Tinker Tweaker' }; const PART_NAMES = {   head: '工具头', handle: '手柄', extra: '额外部件', bow: '弓臂', shaft: '箭杆', core: '护甲核心',   plates: '护甲板
+额外部件	Tweaker' }; const PART_NAMES = {   head: '工具头', handle: '手柄', extra: '额外部件', bow: '弓臂', shaft: '箭杆', core: '护甲核心',   plates: '护甲板', trim: '镶边', 
+弓臂	onst PART_NAMES = {   head: '工具头', handle: '手柄', extra: '额外部件', bow: '弓臂', shaft: '箭杆', core: '护甲核心',   plates: '护甲板', trim: '镶边', fletching: 
+箭杆	ES = {   head: '工具头', handle: '手柄', extra: '额外部件', bow: '弓臂', shaft: '箭杆', core: '护甲核心',   plates: '护甲板', trim: '镶边', fletching: '箭羽', bowstri
+护甲核心	d: '工具头', handle: '手柄', extra: '额外部件', bow: '弓臂', shaft: '箭杆', core: '护甲核心',   plates: '护甲板', trim: '镶边', fletching: '箭羽', bowstring: '弓弦', proj
+护甲板	'手柄', extra: '额外部件', bow: '弓臂', shaft: '箭杆', core: '护甲核心',   plates: '护甲板', trim: '镶边', fletching: '箭羽', bowstring: '弓弦', projectile: '投射物',   
+镶边	'额外部件', bow: '弓臂', shaft: '箭杆', core: '护甲核心',   plates: '护甲板', trim: '镶边', fletching: '箭羽', bowstring: '弓弦', projectile: '投射物',   body: '本体', 
+箭羽	, shaft: '箭杆', core: '护甲核心',   plates: '护甲板', trim: '镶边', fletching: '箭羽', bowstring: '弓弦', projectile: '投射物',   body: '本体', explosivecore: '爆
+弓弦	re: '护甲核心',   plates: '护甲板', trim: '镶边', fletching: '箭羽', bowstring: '弓弦', projectile: '投射物',   body: '本体', explosivecore: '爆炸核心', laser_mediu
+投射物	es: '护甲板', trim: '镶边', fletching: '箭羽', bowstring: '弓弦', projectile: '投射物',   body: '本体', explosivecore: '爆炸核心', laser_medium: '激光介质', battery_
+本体	: '镶边', fletching: '箭羽', bowstring: '弓弦', projectile: '投射物',   body: '本体', explosivecore: '爆炸核心', laser_medium: '激光介质', battery_cell: '电池',   
+爆炸核心	羽', bowstring: '弓弦', projectile: '投射物',   body: '本体', explosivecore: '爆炸核心', laser_medium: '激光介质', battery_cell: '电池',   'tconevo.magic': '魔法部件'
+激光介质	rojectile: '投射物',   body: '本体', explosivecore: '爆炸核心', laser_medium: '激光介质', battery_cell: '电池',   'tconevo.magic': '魔法部件', 'hydrogenation_tinke
+电池	dy: '本体', explosivecore: '爆炸核心', laser_medium: '激光介质', battery_cell: '电池',   'tconevo.magic': '魔法部件', 'hydrogenation_tinker_tools:field': '力场'
+魔法部件	'爆炸核心', laser_medium: '激光介质', battery_cell: '电池',   'tconevo.magic': '魔法部件', 'hydrogenation_tinker_tools:field': '力场' }; const PART_ORDER = Obje
+力场	'电池',   'tconevo.magic': '魔法部件', 'hydrogenation_tinker_tools:field': '力场' }; const PART_ORDER = Object.keys(PART_NAMES); const partRank = p =>
+未分类	onst n = MOD_NAMES[m]; return (n && n !== m) ? `${n} (${m})` : (m || '未分类'); }; const modRank = m => { const i = Object.keys(MOD_NAMES).indexOf
+工具	D_NAMES).indexOf(m); return i < 0 ? 999 : i; }; const CATS = { tool: '工具', bow: '弓', arrow: '弹射物', armor: '盔甲', universal: '通用' }; const CAT_O
+弓	dexOf(m); return i < 0 ? 999 : i; }; const CATS = { tool: '工具', bow: '弓', arrow: '弹射物', armor: '盔甲', universal: '通用' }; const CAT_ORDER = ['t
+弹射物	turn i < 0 ? 999 : i; }; const CATS = { tool: '工具', bow: '弓', arrow: '弹射物', armor: '盔甲', universal: '通用' }; const CAT_ORDER = ['tool', 'bow', '
+盔甲	99 : i; }; const CATS = { tool: '工具', bow: '弓', arrow: '弹射物', armor: '盔甲', universal: '通用' }; const CAT_ORDER = ['tool', 'bow', 'arrow', 'armo
+通用	CATS = { tool: '工具', bow: '弓', arrow: '弹射物', armor: '盔甲', universal: '通用' }; const CAT_ORDER = ['tool', 'bow', 'arrow', 'armor', 'universal'];
+来源路线	'other'}">${esc(CATS[c] || c)}</span>`; const BLOCK_TYPES = { route: '来源路线', image: '额外图片', text: '额外文本' };  /* ============ 2. 状态 ============ 
+额外图片	(CATS[c] || c)}</span>`; const BLOCK_TYPES = { route: '来源路线', image: '额外图片', text: '额外文本' };  /* ============ 2. 状态 ============ */ const state 
+额外文本	}</span>`; const BLOCK_TYPES = { route: '来源路线', image: '额外图片', text: '额外文本' };  /* ============ 2. 状态 ============ */ const state = {   stamp: '
+状态	= { route: '来源路线', image: '额外图片', text: '额外文本' };  /* ============ 2. 状态 ============ */ const state = {   stamp: 'empty',   env: { materials:
+本地存储	nst rawCache = { materials: null, traits: null };  /* ============ 3. 本地存储 ============ */ /* 存储键按当前文件地址隔离：同一浏览器打开的不同副本互不共享数据 */ function hashSt
+存储键按当前文件地址隔离	ls: null, traits: null };  /* ============ 3. 本地存储 ============ */ /* 存储键按当前文件地址隔离：同一浏览器打开的不同副本互不共享数据 */ function hashStr(s){ let h = 5381; for (let i =
+同一浏览器打开的不同副本互不共享数据	its: null };  /* ============ 3. 本地存储 ============ */ /* 存储键按当前文件地址隔离：同一浏览器打开的不同副本互不共享数据 */ function hashStr(s){ let h = 5381; for (let i = 0; i < s.length; i
+本地保存失败	tras: state.extras, lists: state.lists   });   if (!ok) console.warn('本地保存失败'); }, 350); }  /* 折叠状态（内容区各分区 / 部件卡片，localStorage 持久化） */ let COLLAPS
+折叠状态	: state.lists   });   if (!ok) console.warn('本地保存失败'); }, 350); }  /* 折叠状态（内容区各分区 / 部件卡片，localStorage 持久化） */ let COLLAPSE = {}; try { COLLAPSE 
+内容区各分区	te.lists   });   if (!ok) console.warn('本地保存失败'); }, 350); }  /* 折叠状态（内容区各分区 / 部件卡片，localStorage 持久化） */ let COLLAPSE = {}; try { COLLAPSE = JSON.
+部件卡片	  });   if (!ok) console.warn('本地保存失败'); }, 350); }  /* 折叠状态（内容区各分区 / 部件卡片，localStorage 持久化） */ let COLLAPSE = {}; try { COLLAPSE = JSON.parse(l
+持久化	onsole.warn('本地保存失败'); }, 350); }  /* 折叠状态（内容区各分区 / 部件卡片，localStorage 持久化） */ let COLLAPSE = {}; try { COLLAPSE = JSON.parse(lsGet(CKEY) || '{}
+解析与索引	pan class="arrow">▾</span>${esc(label)}</div>`; }  /* ============ 4. 解析与索引 ============ */ function parseStat(line){   const s = String(line ?? 
+特性表中没有这个	d => { const t = idx.traitById.get(id); return t ? (t.desc || '') : '（特性表中没有这个 id）'; }; const colorHex = c => { const n = typeof c === 'string' ? Nu
+代表物品为	h).replace('#', ''), 16) || 0; return ((0xFF << 24) | rgb) | 0; }; /* 代表物品为 tconstruct:shard（含 meta 变体 tconstruct:shard:N）时按材料色上色 */ const isShar
+含	) || 0; return ((0xFF << 24) | rgb) | 0; }; /* 代表物品为 tconstruct:shard（含 meta 变体 tconstruct:shard:N）时按材料色上色 */ const isShardRep = item => /^tc
+变体	 return ((0xFF << 24) | rgb) | 0; }; /* 代表物品为 tconstruct:shard（含 meta 变体 tconstruct:shard:N）时按材料色上色 */ const isShardRep = item => /^tconstruct
+时按材料色上色	| rgb) | 0; }; /* 代表物品为 tconstruct:shard（含 meta 变体 tconstruct:shard:N）时按材料色上色 */ const isShardRep = item => /^tconstruct:shard(?:[^a-z]|$)/i.test(S
+词条引用次数	item => /^tconstruct:shard(?:[^a-z]|$)/i.test(String(item || '')); /* 词条引用次数：仅用于词条搜索的已使用 / 未使用筛选 */ const usedCount = id => (idx.traitUsage.get(id
+仅用于词条搜索的已使用	 /^tconstruct:shard(?:[^a-z]|$)/i.test(String(item || '')); /* 词条引用次数：仅用于词条搜索的已使用 / 未使用筛选 */ const usedCount = id => (idx.traitUsage.get(id) || []).len
+未使用筛选	shard(?:[^a-z]|$)/i.test(String(item || '')); /* 词条引用次数：仅用于词条搜索的已使用 / 未使用筛选 */ const usedCount = id => (idx.traitUsage.get(id) || []).length; con
+物品贴图	d) > 0; return used ? state.ui.showUsed : state.ui.showUnused; };  /* 物品贴图：mod:item[:meta] -> mod_item / mod_item(去 meta) / item */ function ite
+去	ate.ui.showUnused; };  /* 物品贴图：mod:item[:meta] -> mod_item / mod_item(去 meta) / item */ function itemTexKeys(id){   const p = String(id).spli
+黑白名单	const itemName = id => state.itemNames[id] || id;  /* ============ 5. 黑白名单 ============ */ const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '
+筛选引擎	rn { kept, dropped: arr.length - kept.length }; }  /* ============ 6. 筛选引擎 ============ */ const OPS = [['gte','≥'],['gt','>'],['lte','≤'],['lt'
+介于	,['gt','>'],['lte','≤'],['lt','<'],['eq','='],['neq','≠'],['between','介于'],['contains','包含'],['notcontains','不包含']]; function testOp(ps, c){  
+包含	,'≤'],['lt','<'],['eq','='],['neq','≠'],['between','介于'],['contains','包含'],['notcontains','不包含']]; function testOp(ps, c){   const v = String(
+不包含	','='],['neq','≠'],['between','介于'],['contains','包含'],['notcontains','不包含']]; function testOp(ps, c){   const v = String(c.val ?? '').trim();  
+通用渲染片段	u.conds.length || u.searchCat || u.searchMod); };  /* ============ 7. 通用渲染片段 ============ */ /* 可染色材料（代表物品为 tconstruct:shard）的贴图直接覆盖材料颜色 */ functi
+可染色材料	Cat || u.searchMod); };  /* ============ 7. 通用渲染片段 ============ */ /* 可染色材料（代表物品为 tconstruct:shard）的贴图直接覆盖材料颜色 */ function texTintOf(id){   const
+的贴图直接覆盖材料颜色	=========== 7. 通用渲染片段 ============ */ /* 可染色材料（代表物品为 tconstruct:shard）的贴图直接覆盖材料颜色 */ function texTintOf(id){   const m = idx.matById.get(id), pr = m &&
+处	onst right = type === 'trait' ? (usedCount(r.id) ? usedCount(r.id) + '处' : '未使用') : ((r.items || []).length + ' 物品');   return `<div class="i
+未使用	ight = type === 'trait' ? (usedCount(r.id) ? usedCount(r.id) + '处' : '未使用') : ((r.items || []).length + ' 物品');   return `<div class="item${on 
+物品	(r.id) ? usedCount(r.id) + '处' : '未使用') : ((r.items || []).length + ' 物品');   return `<div class="item${on ? ' on' : ''}" data-act="${type ===
+侧栏	}">${esc(traitName(id))}${extra || ''}</span>`; }  /* ============ 8. 侧栏 ============ */ /* 词条使用情况开关：绿=显示，灰=隐藏 */ function usageToggles(){   r
+词条使用情况开关	)}${extra || ''}</span>`; }  /* ============ 8. 侧栏 ============ */ /* 词条使用情况开关：绿=显示，灰=隐藏 */ function usageToggles(){   return `<button class="usage-
+绿	 || ''}</span>`; }  /* ============ 8. 侧栏 ============ */ /* 词条使用情况开关：绿=显示，灰=隐藏 */ function usageToggles(){   return `<button class="usage-bl
+显示	| ''}</span>`; }  /* ============ 8. 侧栏 ============ */ /* 词条使用情况开关：绿=显示，灰=隐藏 */ function usageToggles(){   return `<button class="usage-blk${
+灰	'}</span>`; }  /* ============ 8. 侧栏 ============ */ /* 词条使用情况开关：绿=显示，灰=隐藏 */ function usageToggles(){   return `<button class="usage-blk${st
+隐藏	</span>`; }  /* ============ 8. 侧栏 ============ */ /* 词条使用情况开关：绿=显示，灰=隐藏 */ function usageToggles(){   return `<button class="usage-blk${state
+已使用	tate.ui.showUsed ? ' on' : ''}" data-act="usage-toggle" data-v="used">已使用</button>`; } function renderSidebar(){   $('#tab-dir').classList.togg
+排序	ls.length || state.traits.length)     html += `<div class="dir-tools">排序：<button class="${ui.sort === 'name' ? 'on' : ''}" data-act="sort" dat
+名称	ass="${ui.sort === 'name' ? 'on' : ''}" data-act="sort" data-v="name">名称</button><button class="${ui.sort === 'id' ? 'on' : ''}" data-act="sor
+全部来源模组	`<div class="grp-sub"><select data-field="dirMatMod"><option value="">全部来源模组</option>${idx.mods.material.map(m => `<option value="${esc(m)}"${ui.d
+特性表	 closed'}" data-act="traits-open">     <span class="arrow">▾</span><b>特性表</b><span class="cnt">${list.length}/${state.traits.length}</span></di
+全部分类	+= `<div class="grp-sub"><select data-field="dirCat"><option value="">全部分类</option>${idx.allCats.map(c => `<option value="${esc(c)}"${ui.dirCat 
+搜索对象	   let html = `<div class="search-panel">     <div class="fld"><label>搜索对象</label>       <span class="seg"><button class="${ui.target === 'mater
+词条	{ui.target === 'trait' ? 'on' : ''}" data-act="target" data-v="trait">词条</button>         <button class="${ui.target === 'reinf' ? 'on' : ''}"
+关键词	" data-v="reinf">强化</button></span></div>     <div class="fld"><label>关键词（ID / 名称${ui.target === 'material' ? ' / 来源模组' : ' / 描述'}）</label>    
+来源模组	  <div class="fld"><label>关键词（ID / 名称${ui.target === 'material' ? ' / 来源模组' : ' / 描述'}）</label>       <input type="text" data-field="kw" value="
+描述	="fld"><label>关键词（ID / 名称${ui.target === 'material' ? ' / 来源模组' : ' / 描述'}）</label>       <input type="text" data-field="kw" value="${esc(ui.k
+名	t parts = idx.partsAll;     html += `<div class="fld"><label>特性（trait 名 / ID）</label>       <div class="row"><input type="text" list="dl-trai
+添加	itQ)}">         <button class="btn small" data-act="add-trait-filter">添加</button></div>       <datalist id="dl-trait-search">${state.traits.ma
+含任意	.traitMode === 'any' ? 'on' : ''}" data-act="trait-mode" data-v="any">含任意</button><button class="${ui.traitMode === 'all' ? 'on' : ''}" data-ac
+含全部	.traitMode === 'all' ? 'on' : ''}" data-act="trait-mode" data-v="all">含全部</button></span>         <select data-field="traitPart" style="flex:1"
+任意部件	       <select data-field="traitPart" style="flex:1"><option value="">任意部件</option>${parts.map(p => `<option value="${esc(p)}"${ui.traitPart ===
+部件数值筛选	>`).join('')}</select>       </div></div>     <div class="fld"><label>部件数值筛选</label>       <div class="cond-grid">         <select data-field="d-p
+无数据	 ' selected' : ''}>${esc(l)}</option>`).join('') : '<option value="">（无数据）</option>'}</select>         <select data-field="d-op">${OPS.map(([k,
+添加条件	'}</div>         <button class="btn small full" data-act="add-cond">+ 添加条件</button>       </div>       ${ui.conds.length ? `<div class="chips">$
+且	ui.condMode === 'and' ? 'on' : ''}" data-act="cond-mode" data-v="and">且</button><button class="${ui.condMode === 'or' ? 'on' : ''}" data-act=
+或	${ui.condMode === 'or' ? 'on' : ''}" data-act="cond-mode" data-v="or">或</button></span>           <button class="btn small" data-act="clear-c
+清空条件	ton class="btn small" data-act="clear-conds" style="margin-left:auto">清空条件</button></div>` : ''}     </div>`;   } else {     const mods = ui.tar
+分类	idx.mods.trait : idx.mods.reinf;     html += `<div class="fld"><label>分类</label>       <select data-field="searchCat"><option value="">全部分类</o
+清空筛选	style="margin-top:8px"><button class="btn small" data-act="clear-all">清空筛选</button>     ${ui.target === 'material' ? '<button class="btn small" 
+表格对比	tton class="btn small" data-act="view-table" style="margin-left:auto">表格对比 ▸</button>' : ''}</div></div>`;   html += `<div id="res-box">${result
+结果	    const res = runSearch();     let html = `<div class="res-head"><b>结果 ${res.length}</b> / ${state.materials.length}</div>`;     html += res
+无结果	 matItem(r.rec, r.notes, ui.selected)).join('') : '<div class="empty">无结果</div>';     return html;   }   const res = runWordSearch(ui.target); 
+删除	ton class="x" data-act="blk-del" data-key="${esc(key)}" data-i="${i}">删除</button></span>` : '';     const title = editable       ? `<input typ
+更换图片	 data-act="blk-img" data-key="${esc(key)}" data-i="${i}">${b.image ? '更换图片' : '导入图片'}</button>           ${b.type === 'route' ? `<button class="
+导入图片	="blk-img" data-key="${esc(key)}" data-i="${i}">${b.image ? '更换图片' : '导入图片'}</button>           ${b.type === 'route' ? `<button class="btn small
+导入思维导图	s="btn small" data-act="blk-map" data-key="${esc(key)}" data-i="${i}">导入思维导图</button>` : ''}           ${b.image ? `<button class="btn small" data
+移除图片	 small" data-act="blk-img-clear" data-key="${esc(key)}" data-i="${i}">移除图片</button>` : ''}           ${b.map ? `<button class="btn small" data-a
+移除导图	 small" data-act="blk-map-clear" data-key="${esc(key)}" data-i="${i}">移除导图</button>` : ''}</div>           <textarea data-blkf="text" data-key="
+无数值	s || !lines.length) return '<div class="muted" style="font-size:12px">无数值</div>';   return lines.map(l => { const ps = parseStat(l);     return
+无	 traitChip(t)).join('') : '<span class="muted" style="font-size:12px">无</span>'}</div>`}</div>`; } function materialHead(m){   const pr = m.p
+可合成	.source_mod))}</span>         ${pr.craftable ? '<span class="tag yes">可合成</span>' : '<span class="tag no">不可合成</span>'}         ${pr.castable ?
+不可合成	raftable ? '<span class="tag yes">可合成</span>' : '<span class="tag no">不可合成</span>'}         ${pr.castable ? '<span class="tag yes">可浇铸</span>' :
+可浇铸	"tag no">不可合成</span>'}         ${pr.castable ? '<span class="tag yes">可浇铸</span>' : '<span class="tag no">不可浇铸</span>'}         ${pr.representa
+不可浇铸	castable ? '<span class="tag yes">可浇铸</span>' : '<span class="tag no">不可浇铸</span>'}         ${pr.representative_item ? `<span class="tag">代表物品 <
+代表物品	">不可浇铸</span>'}         ${pr.representative_item ? `<span class="tag">代表物品 <code>${esc(pr.representative_item)}</code></span>` : ''}         ${p
+流体	e_item)}</code></span>` : ''}         ${pr.fluid ? `<span class="tag">流体 <code>${esc(pr.fluid)}</code></span>` : ''}       </div></div></div>`
+部件	 const pk = 'parts:' + m.id;   if (isCollapsed(pk)) html += secTitle('部件', pk);   else if (!parts.length) html += '<div class="empty">无部件数据</d
+无部件数据	itle('部件', pk);   else if (!parts.length) html += '<div class="empty">无部件数据</div>';   else html += secTitle('部件', pk) + '<div class="cards">' + p
+基本信息	pare);   let html = `<div class="card" style="margin-bottom:12px"><h3>基本信息</h3>     <div class="form-grid">       <div><label>ID（同时是贴图文件名）</labe
+同时是贴图文件名	:12px"><h3>基本信息</h3>     <div class="form-grid">       <div><label>ID（同时是贴图文件名）</label><input type="text" data-mfield="id" value="${esc(m.id)}"></di
+文字颜色	(modName(x))}</option>`).join('')}</datalist></div>       <div><label>文字颜色</label><input type="color" data-mfield="text_color" value="${col}" st
+贴图	-wrap:wrap;gap:8px">       <span class="muted" style="font-size:12px">贴图</span>${texImg(m.id, 'thumb')}       <button class="btn small" data-a
+上传图片	m.id, 'thumb')}       <button class="btn small" data-act="tex-upload">上传图片</button>       <select data-mfield="tex_pick" style="width:auto;max-w
+选择已有贴图	mfield="tex_pick" style="width:auto;max-width:220px"><option value="">选择已有贴图</option>${texKeys.map(k => `<option value="${esc(k)}"${k === m.id ? '
+清除贴图	in('')}</select>       <button class="btn small" data-act="tex-clear">清除贴图</button>     </div></div>`;    html += renderBlocks(key, true) + rend
+删除部件	x" style="margin-left:auto" data-act="del-part" data-part="${esc(p)}">删除部件</button></h3>       <div class="stat-list">${lines.map((l, i) => `<di
+数值	<button class="btn small" data-act="add-stat" data-part="${esc(p)}">+ 数值</button>       <div class="trait-row" style="margin-top:8px"><span cl
+选择部件	p">     <select id="new-part-sel" style="width:auto"><option value="">选择部件</option>${unused.map(p => `<option value="${esc(p)}">${esc(partName(p
+添加部件	yle="width:auto">     <button class="btn small" data-act="add-part">+ 添加部件</button></div>`;    html += `<div class="section-title">原始 JSON</div>
+原始	-part">+ 添加部件</button></div>`;    html += `<div class="section-title">原始 JSON</div>     <textarea data-mfield="raw" style="min-height:200px">$
+应用	style="margin-top:8px"><button class="btn small" data-act="apply-raw">应用 JSON</button>       <button class="btn small danger" data-act="del-ma
+删除该材料	s="btn small danger" data-act="del-material" style="margin-left:auto">删除该材料</button></div>`;   return html; }  /* ============ 11. 内容区：特性 / 强化 ==
+同名强化	t' ? 'reinf' : 'trait'}" data-id="${esc(r.id)}">${type === 'trait' ? '同名强化' : '同名特性'}</span>` : '';   return `<div class="page-head"><span class
+同名特性	nf' : 'trait'}" data-id="${esc(r.id)}">${type === 'trait' ? '同名强化' : '同名特性'}</span>` : '';   return `<div class="page-head"><span class="ph" sty
+被	p(catBadge).join('')}         ${type === 'trait' ? `<span class="tag">被 ${use} 处引用</span>` : `<span class="tag">${use} 个物品</span>`}${otherLin
+处引用	e).join('')}         ${type === 'trait' ? `<span class="tag">被 ${use} 处引用</span>` : `<span class="tag">${use} 个物品</span>`}${otherLink}</div></d
+个物品	? `<span class="tag">被 ${use} 处引用</span>` : `<span class="tag">${use} 个物品</span>`}${otherLink}</div></div></div>`; } function wordEdit(r, type)
+编辑	lean);   let html = `<div class="card" style="margin-bottom:14px"><h3>编辑</h3>     <datalist id="dl-wmods">${knownMods.map(m => `<option value=
+逗号分隔	}"></div>       <div><label>分类（tool / bow / arrow / armor / universal，逗号分隔）</label><input type="text" data-wfield="categories" data-wtype="${typ
+所需物品	tyle="font-size:12px;color:var(--muted);display:block;margin-top:8px">所需物品</label>       ${items.map((it, i) => `<div class="stat-row"><input ty
+拥有该特性的材料	t).push(u.mat); });   const uk = 'usage:' + t.id;   html += secTitle('拥有该特性的材料', uk);   if (isCollapsed(uk)) return html;   if (!use.length) html +=
+强化所需物品	Blocks(key, state.ui.edit) + renderBlockAdd(key);   html += secTitle('强化所需物品', 'items:' + r.id);   if (isCollapsed('items:' + r.id)) return html; 
+总览	v></div>`).join('') + '</div>';   return html; }  /* ============ 12. 总览 / 手册 / 表格 ============ */ function overview(){   if (!state.materials
+手册	iv>`).join('') + '</div>';   return html; }  /* ============ 12. 总览 / 手册 / 表格 ============ */ function overview(){   if (!state.materials.leng
+表格	.join('') + '</div>';   return html; }  /* ============ 12. 总览 / 手册 / 表格 ============ */ function overview(){   if (!state.materials.length &&
+个未使用	>     <div class="ov"><b>${state.traits.length}</b><span>特性（${unused} 个未使用）</span></div>     <div class="ov"><b>${state.reinforcements.length}</
+部件类型	图</span></div>     <div class="ov"><b>${idx.partsAll.length}</b><span>部件类型</span></div></div>   <div class="section-title">来源模组</div>   ${[...mo
+部件覆盖	oin('') || '<div class="muted">—</div>'}   <div class="section-title">部件覆盖</div>   ${sortParts([...parts.keys()]).map(p => `<div class="bar"><sp
+特性来源模组	/span></div>`).join('') || '<div class="muted">—</div>'}   ${modBars('特性来源模组', state.traits)}${modBars('强化来源模组', state.reinforcements)}`; } functi
+强化来源模组	lass="muted">—</div>'}   ${modBars('特性来源模组', state.traits)}${modBars('强化来源模组', state.reinforcements)}`; } function modBars(title, list){   if (!li
+个材料	>';   return `<div class="toolbar"><span class="muted">${list.length} 个材料</span></div>` +     list.map(m => `<section class="manual-sec" id="se
+详情	      <button class="btn small" data-act="mat" data-id="${esc(m.id)}">详情</button></div>       ${materialDetail(m)}</section>`).join(''); } fun
+返回	iv class="toolbar"><button class="btn small" data-act="view-detail">← 返回</button>     <span class="muted">部件</span>     <select data-field="ta
+该部件特性	table.dir === 'asc' ? '▲' : '▼'}</span>` : ''}</th>`).join('') + '<th>该部件特性</th></tr></thead><tbody>';   html += rows.map(({ m, vals }) => `<tr c
+主渲染	;   html += '</tbody></table>';   return html; }  /* ============ 13. 主渲染 ============ */ function renderMain(){   const main = $('#main'), ui 
+手册视图	"${ui.view === 'manual' ? 'on' : ''}" data-act="view" data-v="manual">手册视图</button>       <button class="${ui.view === 'table' ? 'on' : ''}" dat
+属性	  materials: [['name', '名称'], ['source_mod', '来源模组'], ['properties', '属性'], ['stats', '部件数值'], ['traits', '部件特性']],   traits: [['name', '名称'],
+部件数值	ame', '名称'], ['source_mod', '来源模组'], ['properties', '属性'], ['stats', '部件数值'], ['traits', '部件特性']],   traits: [['name', '名称'], ['source_mod', '来源
+部件特性	e_mod', '来源模组'], ['properties', '属性'], ['stats', '部件数值'], ['traits', '部件特性']],   traits: [['name', '名称'], ['source_mod', '来源模组'], ['desc', '描述']
+未识别到	t){   const arr = pickArrayFor(kind, raw);   if (!arr.length){ toast('未识别到' + KIND_LABEL[kind] + '数据'); return; }   const f = filterByLists(arr,
+数据	or(kind, raw);   if (!arr.length){ toast('未识别到' + KIND_LABEL[kind] + '数据'); return; }   const f = filterByLists(arr, 'import');   window.__imp
+共	     <h2>导入${KIND_LABEL[imp.kind]} · ${esc(imp.fileName)}</h2>     <p>共 ${imp.items.length} 条${imp.dropped ? `，另有 ${imp.dropped} 条被名单过滤` : ''
+条	L[imp.kind]} · ${esc(imp.fileName)}</h2>     <p>共 ${imp.items.length} 条${imp.dropped ? `，另有 ${imp.dropped} 条被名单过滤` : ''}。已选 ${onCount} 条。</p>
+另有	c(imp.fileName)}</h2>     <p>共 ${imp.items.length} 条${imp.dropped ? `，另有 ${imp.dropped} 条被名单过滤` : ''}。已选 ${onCount} 条。</p>     <div class="lin
+条被名单过滤	h2>     <p>共 ${imp.items.length} 条${imp.dropped ? `，另有 ${imp.dropped} 条被名单过滤` : ''}。已选 ${onCount} 条。</p>     <div class="line"><span class="lbl">方
+已选	{imp.items.length} 条${imp.dropped ? `，另有 ${imp.dropped} 条被名单过滤` : ''}。已选 ${onCount} 条。</p>     <div class="line"><span class="lbl">方式</span>  
+方式	滤` : ''}。已选 ${onCount} 条。</p>     <div class="line"><span class="lbl">方式</span>       <span class="seg"><button class="${imp.mode === 'merge' 
+合并	imp.mode === 'merge' ? 'on' : ''}" data-act="imp-mode" data-v="merge">合并（按 ID 覆盖）</button>         <button class="${imp.mode === 'replace' ? '
+按	.mode === 'merge' ? 'on' : ''}" data-act="imp-mode" data-v="merge">合并（按 ID 覆盖）</button>         <button class="${imp.mode === 'replace' ? 'on
+覆盖	 === 'merge' ? 'on' : ''}" data-act="imp-mode" data-v="merge">合并（按 ID 覆盖）</button>         <button class="${imp.mode === 'replace' ? 'on' : ''
+替换全部	mode === 'replace' ? 'on' : ''}" data-act="imp-mode" data-v="replace">替换全部</button></span></div>     <div class="line"><span class="lbl">保留字段</s
+保留字段	e">替换全部</button></span></div>     <div class="line"><span class="lbl">保留字段</span>       ${FIELDS[imp.kind].map(([k, n]) => `<label class="row" s
+未勾选时保留现有值	</label>`).join('')}       <span class="muted" style="font-size:12px">未勾选时保留现有值</span></div>     <div class="line"><input type="text" data-impq value
+全选	 名称">       <button class="btn small" data-act="imp-sel" data-v="all">全选</button>       <button class="btn small" data-act="imp-sel" data-v="n
+全不选	ton>       <button class="btn small" data-act="imp-sel" data-v="none">全不选</button>       <button class="btn small" data-act="imp-sel" data-v="i
+反选	n>       <button class="btn small" data-act="imp-sel" data-v="invert">反选</button>       <button class="btn small" data-act="imp-sel" data-v="s
+选中当前显示	on>       <button class="btn small" data-act="imp-sel" data-v="shown">选中当前显示</button></div>     <div class="imp-list">${rows.length ? rows.map(({ 
+取消	/div>     <div class="acts"><button class="btn" data-act="imp-cancel">取消</button>       <button class="btn on" data-act="imp-ok">导入所选（${onCoun
+导入所选	mp-cancel">取消</button>       <button class="btn on" data-act="imp-ok">导入所选（${onCount}）</button></div></div></div>`; } function mergeRec(old, r, 
+已导入	l; state.ui.view = 'detail';   rebuild(); save(); renderAll(); toast(`已导入 ${n} 条${KIND_LABEL[imp.kind]}`);   if (next) next(); } function parse
+格式兼容	 = s.slice(i + 1).trim();   });   return out; } /* tic_materials.json 格式兼容：dumper 导出的材料中 traits 是扁平特性 ID 数组，    各部件对应关系在 trait_groups（{ 部件: [特性I
+导出的材料中	 + 1).trim();   });   return out; } /* tic_materials.json 格式兼容：dumper 导出的材料中 traits 是扁平特性 ID 数组，    各部件对应关系在 trait_groups（{ 部件: [特性ID...] }）里；    
+是扁平特性	  });   return out; } /* tic_materials.json 格式兼容：dumper 导出的材料中 traits 是扁平特性 ID 数组，    各部件对应关系在 trait_groups（{ 部件: [特性ID...] }）里；    手册内部统一使用 trai
+数组	eturn out; } /* tic_materials.json 格式兼容：dumper 导出的材料中 traits 是扁平特性 ID 数组，    各部件对应关系在 trait_groups（{ 部件: [特性ID...] }）里；    手册内部统一使用 traits = {
+各部件对应关系在	ut; } /* tic_materials.json 格式兼容：dumper 导出的材料中 traits 是扁平特性 ID 数组，    各部件对应关系在 trait_groups（{ 部件: [特性ID...] }）里；    手册内部统一使用 traits = { 部件: [特性ID...
+里	导出的材料中 traits 是扁平特性 ID 数组，    各部件对应关系在 trait_groups（{ 部件: [特性ID...] }）里；    手册内部统一使用 traits = { 部件: [特性ID...] }，导入前先归一化 */ function normalize
+手册内部统一使用	 traits 是扁平特性 ID 数组，    各部件对应关系在 trait_groups（{ 部件: [特性ID...] }）里；    手册内部统一使用 traits = { 部件: [特性ID...] }，导入前先归一化 */ function normalizeMatTraits(m){
+导入前先归一化	it_groups（{ 部件: [特性ID...] }）里；    手册内部统一使用 traits = { 部件: [特性ID...] }，导入前先归一化 */ function normalizeMatTraits(m){   if (!m || typeof m !== 'object' 
+张贴图	     nImg++;   }   if (nImg){ save(); renderAll(); toast(`已导入 ${nImg} 张贴图`); }   for (const f of txts){     const map = parseItemNames(await f.
+未识别到译名	eItemNames(await f.text());     if (!Object.keys(map).length){ toast('未识别到译名'); continue; }     Object.assign(state.itemNames, map); save(); rende
+条物品译名	mes, map); save(); renderAll(); toast(`已导入 ${Object.keys(map).length} 条物品译名`);   }   for (const f of jsons){     let raw;     try { raw = JSON.pa
+解析失败	raw;     try { raw = JSON.parse(await f.text()); } catch (e) { toast('解析失败：' + f.name); continue; }     if (raw && raw.extras && typeof raw.extr
+已导入附加内容	ras = { ...state.extras, ...raw.extras }; save(); renderAll(); toast('已导入附加内容'); continue; }     if (raw && Array.isArray(raw.materials)) raw.mater
+无法识别	properties ? 'materials' : 'traits'));     if (!chain.length){ toast('无法识别：' + f.name); continue; }     rawCache.materials = raw; rawCache.trait
+每行一条	modal-bg" data-act="modal-bg"><div class="modal">     <h2>黑白名单</h2><p>每行一条，匹配 ID 或名称，支持 * 通配。</p>     <div class="cols2">       <div><label>白名单（
+匹配	-bg" data-act="modal-bg"><div class="modal">     <h2>黑白名单</h2><p>每行一条，匹配 ID 或名称，支持 * 通配。</p>     <div class="cols2">       <div><label>白名单（仅保留
+或名称	ata-act="modal-bg"><div class="modal">     <h2>黑白名单</h2><p>每行一条，匹配 ID 或名称，支持 * 通配。</p>     <div class="cols2">       <div><label>白名单（仅保留这些）</la
+支持	act="modal-bg"><div class="modal">     <h2>黑白名单</h2><p>每行一条，匹配 ID 或名称，支持 * 通配。</p>     <div class="cols2">       <div><label>白名单（仅保留这些）</label
+通配	modal-bg"><div class="modal">     <h2>黑白名单</h2><p>每行一条，匹配 ID 或名称，支持 * 通配。</p>     <div class="cols2">       <div><label>白名单（仅保留这些）</label><tex
+白名单	每行一条，匹配 ID 或名称，支持 * 通配。</p>     <div class="cols2">       <div><label>白名单（仅保留这些）</label><textarea id="list-white" style="min-height:170px">${es
+仅保留这些	，匹配 ID 或名称，支持 * 通配。</p>     <div class="cols2">       <div><label>白名单（仅保留这些）</label><textarea id="list-white" style="min-height:170px">${esc(L.wh
+黑名单	:170px">${esc(L.white.join('\n'))}</textarea></div>       <div><label>黑名单（排除这些）</label><textarea id="list-black" style="min-height:170px">${esc
+排除这些	px">${esc(L.white.join('\n'))}</textarea></div>       <div><label>黑名单（排除这些）</label><textarea id="list-black" style="min-height:170px">${esc(L.bl
+导入时生效	"><input type="checkbox" id="list-imp" ${L.onImport ? 'checked' : ''}>导入时生效</label>       <label class="row" style="gap:4px;cursor:pointer"><inpu
+导出时生效	"><input type="checkbox" id="list-exp" ${L.onExport ? 'checked' : ''}>导出时生效</label></div>     <div class="acts"><button class="btn danger" data-a
+清空名单	  <div class="acts"><button class="btn danger" data-act="lists-clear">清空名单</button>       <button class="btn" data-act="modal-close">取消</button>
+保存	close">取消</button>       <button class="btn on" data-act="lists-save">保存</button></div></div></div>`; } function saveLists(){   const sp = t =
+名单已保存	d, onExport: $('#list-exp').checked };   closeModal(); save(); toast('名单已保存'); } function openClear(){   const opt = [['materials', '材料 JSON'], [
+物品译名	 ['traits', '特性 JSON'], ['reinforcements', '强化 JSON'], ['itemNames', '物品译名'], ['textures', '贴图'], ['extras', '附加内容'], ['lists', '黑白名单']];   cons
+清空数据	<div class="modal-bg" data-act="modal-bg"><div class="modal">     <h2>清空数据</h2><p>选择要清除的内容。</p>     <div class="line">${opt.map(([k, n]) => `<la
+选择要清除的内容	modal-bg" data-act="modal-bg"><div class="modal">     <h2>清空数据</h2><p>选择要清除的内容。</p>     <div class="line">${opt.map(([k, n]) => `<label class="row" 
+清空所选	ose">取消</button>       <button class="btn danger" data-act="clear-ok">清空所选</button></div></div></div>`; } function doClear(){   const keys = [..
+已清空	ew = 'detail';   closeModal(); rebuild(); save(); renderAll(); toast('已清空'); }  /* ============ 17. 导出 ============ */ function download(name, 
+已导出	nload('tic_stats.json', JSON.stringify(stats, null, 2));   }   toast('已导出'); } function exportManual(){   const data = {     version: 2, env: s
+导出失败	eplace(/</g, '\\u003c');   if (!EMBED_RE.test(TEMPLATE_HTML)){ toast('导出失败'); return; }   const out = TEMPLATE_HTML.replace(EMBED_RE, (all, open
+已导出独立手册	;   download('匠魂材料手册.html', out, 'text/html;charset=utf-8');   toast('已导出独立手册 HTML'); }  /* ============ 18. 思维导图解析（.xmind / .mm） ============ */ a
+思维导图解析	html;charset=utf-8');   toast('已导出独立手册 HTML'); }  /* ============ 18. 思维导图解析（.xmind / .mm） ============ */ async function inflateRaw(u8){   const 
+不是有效的	== 0x06054b50){ eocd = i; break; } }   if (eocd < 0) throw new Error('不是有效的 xmind/zip');   const total = dv.getUint16(eocd + 10, true);   let off
+中没有	l, 'text/xml').querySelector('topic'))] };     throw new Error('xmind 中没有 content.json / content.xml');   }   const doc = new DOMParser().parse
+无法识别的导图格式	const root = doc.querySelector('node');   if (!root) throw new Error('无法识别的导图格式');   return { kind: 'mm', roots: [mmNode(root)] }; }  /* ============
+交互	 return { kind: 'mm', roots: [mmNode(root)] }; }  /* ============ 19. 交互 ============ */ function selectMat(id, fromList){   state.ui.selected
+新特性	se + n)) n++;   const rec = type === 'trait' ? { id: base + n, name: '新特性 ' + n, desc: '' } : { id: base + n, name: '新强化 ' + n, desc: '', items
+新强化	{ id: base + n, name: '新特性 ' + n, desc: '' } : { id: base + n, name: '新强化 ' + n, desc: '', items: [] };   wordList(type).push(rec); state.ui.ed
+新材料	w_material_' + n)) n++;   const m = { id: 'new_material_' + n, name: '新材料 ' + n, source_mod: 'tconstruct',     properties: { craftable: true, c
+请先选择属性	et(dr.part) || [])][0] : idx.allLabels[0]);       if (!label){ toast('请先选择属性'); break; }       if (String(dr.val).trim() === ''){ toast('请填写数值'); 
+请填写数值	t('请先选择属性'); break; }       if (String(dr.val).trim() === ''){ toast('请填写数值'); break; }       ui.conds.push({ part: dr.part, label, op: dr.op, va
+耐久	d); ensurePart(m, d.part);       m.stats[d.part].localized_info.push('耐久: 0'); rebuild(); save(); renderMain();       const inputs = document.
+请输入特性	nst id = resolveTraitId(inp ? inp.value : '');       if (!id){ toast('请输入特性 ID 或名称'); break; }       ensurePart(m, d.part);       if (!m.traits[d
+请选择或输入部件	alue || '').trim() || $('#new-part-sel').value;       if (!p){ toast('请选择或输入部件 ID'); break; }       ensurePart(m, p); rebuild(); save(); renderMain(
+缺少	);         if (!o || typeof o !== 'object' || !o.id) throw new Error('缺少 id');         state.materials[state.materials.indexOf(m)] = o;       
+已应用	 type: 'material', id: o.id }; rebuild(); save(); renderAll(); toast('已应用 JSON');       } catch (err) { toast('JSON 有误：' + err.message); }     
+有误	(); renderAll(); toast('已应用 JSON');       } catch (err) { toast('JSON 有误：' + err.message); }       break; }     case 'del-material': {       c
+删除材料	ial': {       const m = idx.matById.get(ui.selected.id);       modal('删除材料', `${m.name || m.id}（${m.id}）`, [         { label: '取消', fn: closeMod
+已删除	selected = null; closeModal(); rebuild(); save(); renderAll(); toast('已删除'); } }]);       break; }     case 'tex-upload': $('#f-texone').datase
+该	f (!nv || nv === m.id) return;       if (idx.matById.has(nv)){ toast('该 ID 已存在'); el.value = m.id; return; }       const old = m.id; m.id = n
+已存在	v || nv === m.id) return;       if (idx.matById.has(nv)){ toast('该 ID 已存在'); el.value = m.id; return; }       const old = m.id; m.id = nv;     
+贴图已更新	 = () => { state.textures[id] = r.result; save(); renderAll(); toast('贴图已更新'); };     r.readAsDataURL(f); el.value = '';   } else if (el.id === '
+导图已导入	map => { state.extras[key][i].map = map; save(); renderMain(); toast('导图已导入'); })       .catch(err => toast('导图解析失败：' + err.message));   } });  d
+导图解析失败	; save(); renderMain(); toast('导图已导入'); })       .catch(err => toast('导图解析失败：' + err.message));   } });  document.addEventListener('keydown', e =>
+启动	gth) handleFiles([...e.dataTransfer.files]); });  /* ============ 20. 启动 ============ */ (async function boot(){   const savedTheme = lsGet(TK
+内置数据解析失败	!== 'null'){ try { emb = JSON.parse(txt); } catch (e) { console.warn('内置数据解析失败', e); } }   const stamp = emb ? hashStr(txt) : 'empty';   const saved

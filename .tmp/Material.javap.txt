@@ -1,0 +1,932 @@
+Compiled from "Material.java"
+public class slimeknights.tconstruct.library.materials.Material extends slimeknights.mantle.util.RecipeMatchRegistry {
+  public static final slimeknights.tconstruct.library.materials.Material UNKNOWN;
+
+  public static final java.lang.String LOC_Name;
+
+  public static final java.lang.String LOC_Prefix;
+
+  public static final int VALUE_Ingot;
+
+  public static final int VALUE_Nugget;
+
+  public static final int VALUE_Fragment;
+
+  public static final int VALUE_Shard;
+
+  public static final int VALUE_Gem;
+
+  public static final int VALUE_Block;
+
+  public static final int VALUE_SearedBlock;
+
+  public static final int VALUE_SearedMaterial;
+
+  public static final int VALUE_Glass;
+
+  public static final int VALUE_BrickBlock;
+
+  public static final int VALUE_SlimeBall;
+
+  public final java.lang.String identifier;
+
+  protected net.minecraftforge.fluids.Fluid fluid;
+
+  protected boolean craftable;
+
+  protected boolean castable;
+
+  public slimeknights.tconstruct.library.client.MaterialRenderInfo renderInfo;
+
+  public int materialTextColor;
+
+  private net.minecraft.item.ItemStack representativeItem;
+
+  private java.lang.String representativeOre;
+
+  private net.minecraft.item.ItemStack shardItem;
+
+  private boolean hidden;
+
+  protected final java.util.Map<java.lang.String, slimeknights.tconstruct.library.materials.IMaterialStats> stats;
+
+  protected final java.util.Map<java.lang.String, java.util.List<slimeknights.tconstruct.library.traits.ITrait>> traits;
+
+  public static int VALUE_Ore();
+    Code:
+       0: ldc2_w        #82                 // double 144.0d
+       3: getstatic     #89                 // Field slimeknights/tconstruct/common/config/Config.oreToIngotRatio:D
+       6: dmul
+       7: d2i
+       8: ireturn
+
+  public slimeknights.tconstruct.library.materials.Material(java.lang.String, net.minecraft.util.text.TextFormatting);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #97                 // Method slimeknights/tconstruct/library/Util.enumChatFormattingToColor:(Lnet/minecraft/util/text/TextFormatting;)I
+       6: invokespecial #100                // Method "<init>":(Ljava/lang/String;I)V
+       9: return
+
+  public slimeknights.tconstruct.library.materials.Material(java.lang.String, int);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: iconst_0
+       4: invokespecial #106                // Method "<init>":(Ljava/lang/String;IZ)V
+       7: return
+
+  public slimeknights.tconstruct.library.materials.Material(java.lang.String, int, boolean);
+    Code:
+       0: aload_0
+       1: invokespecial #110                // Method slimeknights/mantle/util/RecipeMatchRegistry."<init>":()V
+       4: aload_0
+       5: ldc           #111                // int 16777215
+       7: putfield      #113                // Field materialTextColor:I
+      10: aload_0
+      11: getstatic     #118                // Field net/minecraft/item/ItemStack.field_190927_a:Lnet/minecraft/item/ItemStack;
+      14: putfield      #120                // Field representativeItem:Lnet/minecraft/item/ItemStack;
+      17: aload_0
+      18: aconst_null
+      19: putfield      #122                // Field representativeOre:Ljava/lang/String;
+      22: aload_0
+      23: getstatic     #118                // Field net/minecraft/item/ItemStack.field_190927_a:Lnet/minecraft/item/ItemStack;
+      26: putfield      #124                // Field shardItem:Lnet/minecraft/item/ItemStack;
+      29: aload_0
+      30: new           #126                // class java/util/LinkedHashMap
+      33: dup
+      34: invokespecial #127                // Method java/util/LinkedHashMap."<init>":()V
+      37: putfield      #129                // Field stats:Ljava/util/Map;
+      40: aload_0
+      41: new           #126                // class java/util/LinkedHashMap
+      44: dup
+      45: invokespecial #127                // Method java/util/LinkedHashMap."<init>":()V
+      48: putfield      #131                // Field traits:Ljava/util/Map;
+      51: aload_0
+      52: aload_1
+      53: invokestatic  #135                // Method slimeknights/tconstruct/library/Util.sanitizeLocalizationString:(Ljava/lang/String;)Ljava/lang/String;
+      56: putfield      #137                // Field identifier:Ljava/lang/String;
+      59: aload_0
+      60: iload_3
+      61: putfield      #139                // Field hidden:Z
+      64: iload_2
+      65: bipush        24
+      67: ishr
+      68: sipush        255
+      71: iand
+      72: ifne          80
+      75: iload_2
+      76: ldc           #140                // int -16777216
+      78: ior
+      79: istore_2
+      80: aload_0
+      81: iload_2
+      82: putfield      #113                // Field materialTextColor:I
+      85: invokestatic  #148                // Method net/minecraftforge/fml/common/FMLCommonHandler.instance:()Lnet/minecraftforge/fml/common/FMLCommonHandler;
+      88: invokevirtual #152                // Method net/minecraftforge/fml/common/FMLCommonHandler.getSide:()Lnet/minecraftforge/fml/relauncher/Side;
+      91: invokevirtual #158                // Method net/minecraftforge/fml/relauncher/Side.isClient:()Z
+      94: ifeq          103
+      97: aload_0
+      98: iload_2
+      99: invokevirtual #162                // Method setRenderInfo:(I)Lslimeknights/tconstruct/library/client/MaterialRenderInfo;
+     102: pop
+     103: return
+
+  public boolean isHidden();
+    Code:
+       0: aload_0
+       1: getfield      #139                // Field hidden:Z
+       4: ireturn
+
+  public void setVisible();
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: putfield      #139                // Field hidden:Z
+       5: return
+
+  public slimeknights.tconstruct.library.materials.Material setFluid(net.minecraftforge.fluids.Fluid);
+    Code:
+       0: aload_1
+       1: ifnull        21
+       4: aload_1
+       5: invokestatic  #172                // Method net/minecraftforge/fluids/FluidRegistry.isFluidRegistered:(Lnet/minecraftforge/fluids/Fluid;)Z
+       8: ifne          21
+      11: getstatic     #178                // Field slimeknights/tconstruct/library/TinkerRegistry.log:Lorg/apache/logging/log4j/Logger;
+      14: ldc           #180                // String Materials cannot have an unregistered fluid associated with them!
+      16: invokeinterface #186,  2          // InterfaceMethod org/apache/logging/log4j/Logger.warn:(Ljava/lang/String;)V
+      21: aload_0
+      22: aload_1
+      23: putfield      #188                // Field fluid:Lnet/minecraftforge/fluids/Fluid;
+      26: aload_0
+      27: areturn
+
+  public slimeknights.tconstruct.library.materials.Material setCraftable(boolean);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: putfield      #192                // Field craftable:Z
+       5: aload_0
+       6: areturn
+
+  public boolean isCraftable();
+    Code:
+       0: aload_0
+       1: getfield      #192                // Field craftable:Z
+       4: ifne          20
+       7: getstatic     #196                // Field slimeknights/tconstruct/common/config/Config.craftCastableMaterials:Z
+      10: ifeq          24
+      13: aload_0
+      14: getfield      #198                // Field castable:Z
+      17: ifeq          24
+      20: iconst_1
+      21: goto          25
+      24: iconst_0
+      25: ireturn
+
+  public slimeknights.tconstruct.library.materials.Material setCastable(boolean);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: putfield      #198                // Field castable:Z
+       5: aload_0
+       6: areturn
+
+  public boolean isCastable();
+    Code:
+       0: aload_0
+       1: invokevirtual #203                // Method hasFluid:()Z
+       4: ifeq          18
+       7: aload_0
+       8: getfield      #198                // Field castable:Z
+      11: ifeq          18
+      14: iconst_1
+      15: goto          19
+      18: iconst_0
+      19: ireturn
+
+  public void setRenderInfo(slimeknights.tconstruct.library.client.MaterialRenderInfo);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #206                // Field renderInfo:Lslimeknights/tconstruct/library/client/MaterialRenderInfo;
+       5: return
+
+  public slimeknights.tconstruct.library.client.MaterialRenderInfo setRenderInfo(int);
+    Code:
+       0: aload_0
+       1: new           #7                  // class slimeknights/tconstruct/library/client/MaterialRenderInfo$Default
+       4: dup
+       5: iload_1
+       6: invokespecial #209                // Method slimeknights/tconstruct/library/client/MaterialRenderInfo$Default."<init>":(I)V
+       9: invokevirtual #211                // Method setRenderInfo:(Lslimeknights/tconstruct/library/client/MaterialRenderInfo;)V
+      12: aload_0
+      13: getfield      #206                // Field renderInfo:Lslimeknights/tconstruct/library/client/MaterialRenderInfo;
+      16: areturn
+
+  public slimeknights.tconstruct.library.materials.Material addStats(slimeknights.tconstruct.library.materials.IMaterialStats);
+    Code:
+       0: aload_0
+       1: getfield      #129                // Field stats:Ljava/util/Map;
+       4: aload_1
+       5: invokeinterface #219,  1          // InterfaceMethod slimeknights/tconstruct/library/materials/IMaterialStats.getIdentifier:()Ljava/lang/String;
+      10: aload_1
+      11: invokeinterface #225,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      16: pop
+      17: aload_0
+      18: areturn
+
+  private slimeknights.tconstruct.library.materials.IMaterialStats getStatsSafe(java.lang.String);
+    Code:
+       0: aload_1
+       1: ifnull        11
+       4: aload_1
+       5: invokevirtual #232                // Method java/lang/String.isEmpty:()Z
+       8: ifeq          13
+      11: aconst_null
+      12: areturn
+      13: aload_0
+      14: getfield      #129                // Field stats:Ljava/util/Map;
+      17: invokeinterface #236,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+      22: invokeinterface #242,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      27: astore_2
+      28: aload_2
+      29: invokeinterface #247,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      34: ifeq          65
+      37: aload_2
+      38: invokeinterface #251,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      43: checkcast     #215                // class slimeknights/tconstruct/library/materials/IMaterialStats
+      46: astore_3
+      47: aload_1
+      48: aload_3
+      49: invokeinterface #219,  1          // InterfaceMethod slimeknights/tconstruct/library/materials/IMaterialStats.getIdentifier:()Ljava/lang/String;
+      54: invokevirtual #255                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      57: ifeq          62
+      60: aload_3
+      61: areturn
+      62: goto          28
+      65: aconst_null
+      66: areturn
+
+  public <T extends slimeknights.tconstruct.library.materials.IMaterialStats> T getStats(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #260                // Method getStatsSafe:(Ljava/lang/String;)Lslimeknights/tconstruct/library/materials/IMaterialStats;
+       5: areturn
+
+  public <T extends slimeknights.tconstruct.library.materials.IMaterialStats> T getStatsOrUnknown(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #260                // Method getStatsSafe:(Ljava/lang/String;)Lslimeknights/tconstruct/library/materials/IMaterialStats;
+       5: astore_2
+       6: aload_2
+       7: ifnonnull     25
+      10: aload_0
+      11: getstatic     #263                // Field UNKNOWN:Lslimeknights/tconstruct/library/materials/Material;
+      14: if_acmpeq     25
+      17: getstatic     #263                // Field UNKNOWN:Lslimeknights/tconstruct/library/materials/Material;
+      20: aload_1
+      21: invokevirtual #265                // Method getStats:(Ljava/lang/String;)Lslimeknights/tconstruct/library/materials/IMaterialStats;
+      24: areturn
+      25: aload_2
+      26: areturn
+
+  public java.util.Collection<slimeknights.tconstruct.library.materials.IMaterialStats> getAllStats();
+    Code:
+       0: aload_0
+       1: getfield      #129                // Field stats:Ljava/util/Map;
+       4: invokeinterface #236,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+       9: areturn
+
+  public boolean hasStats(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #265                // Method getStats:(Ljava/lang/String;)Lslimeknights/tconstruct/library/materials/IMaterialStats;
+       5: ifnull        12
+       8: iconst_1
+       9: goto          13
+      12: iconst_0
+      13: ireturn
+
+  public slimeknights.tconstruct.library.materials.Material addTrait(slimeknights.tconstruct.library.traits.ITrait);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aconst_null
+       3: invokevirtual #275                // Method addTrait:(Lslimeknights/tconstruct/library/traits/ITrait;Ljava/lang/String;)Lslimeknights/tconstruct/library/materials/Material;
+       6: areturn
+
+  public slimeknights.tconstruct.library.materials.Material addTrait(slimeknights.tconstruct.library.traits.ITrait, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #281                // Method slimeknights/tconstruct/library/TinkerRegistry.checkMaterialTrait:(Lslimeknights/tconstruct/library/materials/Material;Lslimeknights/tconstruct/library/traits/ITrait;Ljava/lang/String;)Z
+       6: ifeq          21
+       9: aload_0
+      10: aload_2
+      11: invokevirtual #285                // Method getStatTraits:(Ljava/lang/String;)Ljava/util/List;
+      14: aload_1
+      15: invokeinterface #290,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      20: pop
+      21: aload_0
+      22: areturn
+
+  protected java.util.List<slimeknights.tconstruct.library.traits.ITrait> getStatTraits(java.lang.String);
+    Code:
+       0: aload_0
+       1: getfield      #131                // Field traits:Ljava/util/Map;
+       4: aload_1
+       5: invokeinterface #295,  2          // InterfaceMethod java/util/Map.containsKey:(Ljava/lang/Object;)Z
+      10: ifne          31
+      13: aload_0
+      14: getfield      #131                // Field traits:Ljava/util/Map;
+      17: aload_1
+      18: new           #297                // class java/util/LinkedList
+      21: dup
+      22: invokespecial #298                // Method java/util/LinkedList."<init>":()V
+      25: invokeinterface #225,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      30: pop
+      31: aload_0
+      32: getfield      #131                // Field traits:Ljava/util/Map;
+      35: aload_1
+      36: invokeinterface #302,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      41: checkcast     #287                // class java/util/List
+      44: areturn
+
+  public boolean hasTrait(java.lang.String, java.lang.String);
+    Code:
+       0: aload_1
+       1: ifnull        11
+       4: aload_1
+       5: invokevirtual #232                // Method java/lang/String.isEmpty:()Z
+       8: ifeq          13
+      11: iconst_0
+      12: ireturn
+      13: aload_0
+      14: aload_2
+      15: invokevirtual #285                // Method getStatTraits:(Ljava/lang/String;)Ljava/util/List;
+      18: invokeinterface #306,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      23: astore_3
+      24: aload_3
+      25: invokeinterface #247,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      30: ifeq          63
+      33: aload_3
+      34: invokeinterface #251,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      39: checkcast     #308                // class slimeknights/tconstruct/library/traits/ITrait
+      42: astore        4
+      44: aload         4
+      46: invokeinterface #309,  1          // InterfaceMethod slimeknights/tconstruct/library/traits/ITrait.getIdentifier:()Ljava/lang/String;
+      51: aload_1
+      52: invokevirtual #255                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      55: ifeq          60
+      58: iconst_1
+      59: ireturn
+      60: goto          24
+      63: iconst_0
+      64: ireturn
+
+  public java.util.List<slimeknights.tconstruct.library.traits.ITrait> getDefaultTraits();
+    Code:
+       0: aload_0
+       1: aconst_null
+       2: invokevirtual #285                // Method getStatTraits:(Ljava/lang/String;)Ljava/util/List;
+       5: invokestatic  #319                // Method com/google/common/collect/ImmutableList.copyOf:(Ljava/util/Collection;)Lcom/google/common/collect/ImmutableList;
+       8: areturn
+
+  public java.util.List<slimeknights.tconstruct.library.traits.ITrait> getAllTraitsForStats(java.lang.String);
+    Code:
+       0: aload_0
+       1: getfield      #131                // Field traits:Ljava/util/Map;
+       4: aload_1
+       5: invokeinterface #295,  2          // InterfaceMethod java/util/Map.containsKey:(Ljava/lang/Object;)Z
+      10: ifeq          30
+      13: aload_0
+      14: getfield      #131                // Field traits:Ljava/util/Map;
+      17: aload_1
+      18: invokeinterface #302,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      23: checkcast     #238                // class java/util/Collection
+      26: invokestatic  #319                // Method com/google/common/collect/ImmutableList.copyOf:(Ljava/util/Collection;)Lcom/google/common/collect/ImmutableList;
+      29: areturn
+      30: aload_0
+      31: getfield      #131                // Field traits:Ljava/util/Map;
+      34: aconst_null
+      35: invokeinterface #295,  2          // InterfaceMethod java/util/Map.containsKey:(Ljava/lang/Object;)Z
+      40: ifeq          60
+      43: aload_0
+      44: getfield      #131                // Field traits:Ljava/util/Map;
+      47: aconst_null
+      48: invokeinterface #302,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      53: checkcast     #238                // class java/util/Collection
+      56: invokestatic  #319                // Method com/google/common/collect/ImmutableList.copyOf:(Ljava/util/Collection;)Lcom/google/common/collect/ImmutableList;
+      59: areturn
+      60: invokestatic  #324                // Method com/google/common/collect/ImmutableList.of:()Lcom/google/common/collect/ImmutableList;
+      63: areturn
+
+  public java.util.Collection<slimeknights.tconstruct.library.traits.ITrait> getAllTraits();
+    Code:
+       0: invokestatic  #330                // Method com/google/common/collect/ImmutableSet.builder:()Lcom/google/common/collect/ImmutableSet$Builder;
+       3: astore_1
+       4: aload_0
+       5: getfield      #131                // Field traits:Ljava/util/Map;
+       8: invokeinterface #236,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+      13: invokeinterface #242,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      18: astore_2
+      19: aload_2
+      20: invokeinterface #247,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      25: ifeq          47
+      28: aload_2
+      29: invokeinterface #251,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      34: checkcast     #287                // class java/util/List
+      37: astore_3
+      38: aload_1
+      39: aload_3
+      40: invokevirtual #334                // Method com/google/common/collect/ImmutableSet$Builder.addAll:(Ljava/lang/Iterable;)Lcom/google/common/collect/ImmutableSet$Builder;
+      43: pop
+      44: goto          19
+      47: aload_1
+      48: invokevirtual #338                // Method com/google/common/collect/ImmutableSet$Builder.build:()Lcom/google/common/collect/ImmutableSet;
+      51: areturn
+
+  public boolean hasFluid();
+    Code:
+       0: aload_0
+       1: getfield      #188                // Field fluid:Lnet/minecraftforge/fluids/Fluid;
+       4: ifnull        11
+       7: iconst_1
+       8: goto          12
+      11: iconst_0
+      12: ireturn
+
+  public net.minecraftforge.fluids.Fluid getFluid();
+    Code:
+       0: aload_0
+       1: getfield      #188                // Field fluid:Lnet/minecraftforge/fluids/Fluid;
+       4: areturn
+
+  public void addItemIngot(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iconst_1
+       3: sipush        144
+       6: invokevirtual #350                // Method addItem:(Ljava/lang/String;II)V
+       9: return
+
+  public void addCommonItems(java.lang.String);
+    Code:
+       0: aload_0
+       1: new           #354                // class java/lang/StringBuilder
+       4: dup
+       5: invokespecial #355                // Method java/lang/StringBuilder."<init>":()V
+       8: ldc_w         #357                // String ingot
+      11: invokevirtual #361                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      14: aload_1
+      15: invokevirtual #361                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      18: invokevirtual #364                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      21: iconst_1
+      22: sipush        144
+      25: invokevirtual #350                // Method addItem:(Ljava/lang/String;II)V
+      28: aload_0
+      29: new           #354                // class java/lang/StringBuilder
+      32: dup
+      33: invokespecial #355                // Method java/lang/StringBuilder."<init>":()V
+      36: ldc_w         #366                // String nugget
+      39: invokevirtual #361                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      42: aload_1
+      43: invokevirtual #361                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      46: invokevirtual #364                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      49: iconst_1
+      50: bipush        16
+      52: invokevirtual #350                // Method addItem:(Ljava/lang/String;II)V
+      55: aload_0
+      56: new           #354                // class java/lang/StringBuilder
+      59: dup
+      60: invokespecial #355                // Method java/lang/StringBuilder."<init>":()V
+      63: ldc_w         #368                // String block
+      66: invokevirtual #361                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      69: aload_1
+      70: invokevirtual #361                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      73: invokevirtual #364                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      76: iconst_1
+      77: sipush        1296
+      80: invokevirtual #350                // Method addItem:(Ljava/lang/String;II)V
+      83: return
+
+  public void setRepresentativeItem(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #122                // Field representativeOre:Ljava/lang/String;
+       5: return
+
+  public void setRepresentativeItem(net.minecraft.item.Item);
+    Code:
+       0: aload_0
+       1: new           #115                // class net/minecraft/item/ItemStack
+       4: dup
+       5: aload_1
+       6: invokespecial #373                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+       9: invokevirtual #376                // Method setRepresentativeItem:(Lnet/minecraft/item/ItemStack;)V
+      12: return
+
+  public void setRepresentativeItem(net.minecraft.block.Block);
+    Code:
+       0: aload_0
+       1: new           #115                // class net/minecraft/item/ItemStack
+       4: dup
+       5: aload_1
+       6: invokespecial #380                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/block/Block;)V
+       9: invokevirtual #376                // Method setRepresentativeItem:(Lnet/minecraft/item/ItemStack;)V
+      12: return
+
+  public void setRepresentativeItem(net.minecraft.item.ItemStack);
+    Code:
+       0: aload_1
+       1: ifnull        11
+       4: aload_1
+       5: invokevirtual #385                // Method net/minecraft/item/ItemStack.func_190926_b:()Z
+       8: ifeq          21
+      11: aload_0
+      12: getstatic     #118                // Field net/minecraft/item/ItemStack.field_190927_a:Lnet/minecraft/item/ItemStack;
+      15: putfield      #120                // Field representativeItem:Lnet/minecraft/item/ItemStack;
+      18: goto          66
+      21: aload_0
+      22: iconst_1
+      23: anewarray     #115                // class net/minecraft/item/ItemStack
+      26: dup
+      27: iconst_0
+      28: aload_1
+      29: aastore
+      30: invokevirtual #389                // Method matches:([Lnet/minecraft/item/ItemStack;)Ljava/util/Optional;
+      33: invokevirtual #394                // Method java/util/Optional.isPresent:()Z
+      36: ifeq          47
+      39: aload_0
+      40: aload_1
+      41: putfield      #120                // Field representativeItem:Lnet/minecraft/item/ItemStack;
+      44: goto          66
+      47: getstatic     #178                // Field slimeknights/tconstruct/library/TinkerRegistry.log:Lorg/apache/logging/log4j/Logger;
+      50: ldc_w         #396                // String Itemstack {} cannot represent material {} since it is not associated with the material!
+      53: aload_1
+      54: invokevirtual #397                // Method net/minecraft/item/ItemStack.toString:()Ljava/lang/String;
+      57: aload_0
+      58: getfield      #137                // Field identifier:Ljava/lang/String;
+      61: invokeinterface #400,  4          // InterfaceMethod org/apache/logging/log4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V
+      66: return
+
+  public net.minecraft.item.ItemStack getRepresentativeItem();
+    Code:
+       0: aload_0
+       1: getfield      #122                // Field representativeOre:Ljava/lang/String;
+       4: ifnull        24
+       7: aload_0
+       8: getfield      #122                // Field representativeOre:Ljava/lang/String;
+      11: invokestatic  #408                // Method slimeknights/tconstruct/library/utils/RecipeUtil.getPreference:(Ljava/lang/String;)Lnet/minecraft/item/ItemStack;
+      14: astore_1
+      15: aload_1
+      16: invokevirtual #385                // Method net/minecraft/item/ItemStack.func_190926_b:()Z
+      19: ifne          24
+      22: aload_1
+      23: areturn
+      24: aload_0
+      25: getfield      #120                // Field representativeItem:Lnet/minecraft/item/ItemStack;
+      28: areturn
+
+  public void setShard(net.minecraft.item.Item);
+    Code:
+       0: aload_0
+       1: new           #115                // class net/minecraft/item/ItemStack
+       4: dup
+       5: aload_1
+       6: invokespecial #373                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+       9: invokevirtual #412                // Method setShard:(Lnet/minecraft/item/ItemStack;)V
+      12: return
+
+  public void setShard(net.minecraft.item.ItemStack);
+    Code:
+       0: aload_1
+       1: invokevirtual #385                // Method net/minecraft/item/ItemStack.func_190926_b:()Z
+       4: ifeq          17
+       7: aload_0
+       8: getstatic     #118                // Field net/minecraft/item/ItemStack.field_190927_a:Lnet/minecraft/item/ItemStack;
+      11: putfield      #124                // Field shardItem:Lnet/minecraft/item/ItemStack;
+      14: goto          139
+      17: aload_0
+      18: iconst_1
+      19: anewarray     #115                // class net/minecraft/item/ItemStack
+      22: dup
+      23: iconst_0
+      24: aload_1
+      25: aastore
+      26: invokevirtual #389                // Method matches:([Lnet/minecraft/item/ItemStack;)Ljava/util/Optional;
+      29: astore_2
+      30: aload_2
+      31: invokevirtual #394                // Method java/util/Optional.isPresent:()Z
+      34: ifeq          120
+      37: aload_2
+      38: invokevirtual #416                // Method java/util/Optional.get:()Ljava/lang/Object;
+      41: checkcast     #17                 // class slimeknights/mantle/util/RecipeMatch$Match
+      44: astore_3
+      45: aload_3
+      46: getfield      #419                // Field slimeknights/mantle/util/RecipeMatch$Match.amount:I
+      49: bipush        72
+      51: if_icmpne     83
+      54: aload_0
+      55: aload_1
+      56: putfield      #124                // Field shardItem:Lnet/minecraft/item/ItemStack;
+      59: aload_0
+      60: getfield      #120                // Field representativeItem:Lnet/minecraft/item/ItemStack;
+      63: invokevirtual #385                // Method net/minecraft/item/ItemStack.func_190926_b:()Z
+      66: ifeq          117
+      69: aload_0
+      70: aload_0
+      71: getfield      #124                // Field shardItem:Lnet/minecraft/item/ItemStack;
+      74: invokevirtual #422                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+      77: invokevirtual #376                // Method setRepresentativeItem:(Lnet/minecraft/item/ItemStack;)V
+      80: goto          117
+      83: getstatic     #178                // Field slimeknights/tconstruct/library/TinkerRegistry.log:Lorg/apache/logging/log4j/Logger;
+      86: ldc_w         #424                // String Itemstack {} cannot be shard of material {} since it does not have the correct value! (is {}, has to be {})
+      89: aload_0
+      90: getfield      #120                // Field representativeItem:Lnet/minecraft/item/ItemStack;
+      93: invokevirtual #397                // Method net/minecraft/item/ItemStack.toString:()Ljava/lang/String;
+      96: aload_0
+      97: getfield      #137                // Field identifier:Ljava/lang/String;
+     100: aload_3
+     101: getfield      #419                // Field slimeknights/mantle/util/RecipeMatch$Match.amount:I
+     104: invokestatic  #430                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     107: bipush        72
+     109: invokestatic  #430                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     112: invokeinterface #433,  6          // InterfaceMethod org/apache/logging/log4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+     117: goto          139
+     120: getstatic     #178                // Field slimeknights/tconstruct/library/TinkerRegistry.log:Lorg/apache/logging/log4j/Logger;
+     123: ldc_w         #435                // String Itemstack {} cannot be shard of material {} since it is not associated with the material!
+     126: aload_1
+     127: invokevirtual #397                // Method net/minecraft/item/ItemStack.toString:()Ljava/lang/String;
+     130: aload_0
+     131: getfield      #137                // Field identifier:Ljava/lang/String;
+     134: invokeinterface #400,  4          // InterfaceMethod org/apache/logging/log4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V
+     139: return
+
+  public net.minecraft.item.ItemStack getShard();
+    Code:
+       0: aload_0
+       1: getfield      #124                // Field shardItem:Lnet/minecraft/item/ItemStack;
+       4: getstatic     #118                // Field net/minecraft/item/ItemStack.field_190927_a:Lnet/minecraft/item/ItemStack;
+       7: if_acmpeq     18
+      10: aload_0
+      11: getfield      #124                // Field shardItem:Lnet/minecraft/item/ItemStack;
+      14: invokevirtual #422                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+      17: areturn
+      18: getstatic     #118                // Field net/minecraft/item/ItemStack.field_190927_a:Lnet/minecraft/item/ItemStack;
+      21: areturn
+
+  public boolean hasItems();
+    Code:
+       0: aload_0
+       1: getfield      #447                // Field items:Ljava/util/PriorityQueue;
+       4: invokevirtual #450                // Method java/util/PriorityQueue.isEmpty:()Z
+       7: ifne          14
+      10: iconst_1
+      11: goto          15
+      14: iconst_0
+      15: ireturn
+
+  public java.lang.String getLocalizedName();
+    Code:
+       0: ldc           #31                 // String material.%s.name
+       2: iconst_1
+       3: anewarray     #453                // class java/lang/Object
+       6: dup
+       7: iconst_0
+       8: aload_0
+       9: invokevirtual #454                // Method getIdentifier:()Ljava/lang/String;
+      12: aastore
+      13: invokestatic  #458                // Method slimeknights/tconstruct/library/Util.translate:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      16: areturn
+
+  public java.lang.String getLocalizedItemName(java.lang.String);
+    Code:
+       0: aload_0
+       1: getstatic     #263                // Field UNKNOWN:Lslimeknights/tconstruct/library/materials/Material;
+       4: if_acmpne     9
+       7: aload_1
+       8: areturn
+       9: ldc           #34                 // String material.%s.prefix
+      11: iconst_1
+      12: anewarray     #453                // class java/lang/Object
+      15: dup
+      16: iconst_0
+      17: aload_0
+      18: invokevirtual #454                // Method getIdentifier:()Ljava/lang/String;
+      21: aastore
+      22: invokestatic  #462                // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      25: invokestatic  #467                // Method net/minecraft/util/text/translation/I18n.func_94522_b:(Ljava/lang/String;)Z
+      28: ifeq          62
+      31: ldc           #34                 // String material.%s.prefix
+      33: iconst_1
+      34: anewarray     #453                // class java/lang/Object
+      37: dup
+      38: iconst_0
+      39: aload_0
+      40: getfield      #137                // Field identifier:Ljava/lang/String;
+      43: invokestatic  #135                // Method slimeknights/tconstruct/library/Util.sanitizeLocalizationString:(Ljava/lang/String;)Ljava/lang/String;
+      46: aastore
+      47: invokestatic  #462                // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      50: iconst_1
+      51: anewarray     #453                // class java/lang/Object
+      54: dup
+      55: iconst_0
+      56: aload_1
+      57: aastore
+      58: invokestatic  #470                // Method net/minecraft/util/text/translation/I18n.func_74837_a:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      61: areturn
+      62: new           #354                // class java/lang/StringBuilder
+      65: dup
+      66: invokespecial #355                // Method java/lang/StringBuilder."<init>":()V
+      69: aload_0
+      70: invokevirtual #472                // Method getLocalizedName:()Ljava/lang/String;
+      73: invokevirtual #361                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      76: ldc_w         #474                // String
+      79: invokevirtual #361                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      82: aload_1
+      83: invokevirtual #361                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      86: invokevirtual #364                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      89: areturn
+
+  public java.lang.String getLocalizedNameColored();
+    Code:
+       0: new           #354                // class java/lang/StringBuilder
+       3: dup
+       4: invokespecial #355                // Method java/lang/StringBuilder."<init>":()V
+       7: aload_0
+       8: invokevirtual #479                // Method getTextColor:()Ljava/lang/String;
+      11: invokevirtual #361                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      14: aload_0
+      15: invokevirtual #472                // Method getLocalizedName:()Ljava/lang/String;
+      18: invokevirtual #361                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      21: invokevirtual #364                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      24: areturn
+
+  public java.lang.String getIdentifier();
+    Code:
+       0: aload_0
+       1: getfield      #137                // Field identifier:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String getTextColor();
+    Code:
+       0: aload_0
+       1: getfield      #113                // Field materialTextColor:I
+       4: invokestatic  #485                // Method slimeknights/tconstruct/library/client/CustomFontColor.encodeColor:(I)Ljava/lang/String;
+       7: areturn
+
+  public static java.lang.String getCombinedItemName(java.lang.String, java.util.Collection<slimeknights.tconstruct.library.materials.Material>);
+    Code:
+       0: aload_1
+       1: invokeinterface #489,  1          // InterfaceMethod java/util/Collection.isEmpty:()Z
+       6: ifne          36
+       9: aload_1
+      10: invokeinterface #493,  1          // InterfaceMethod java/util/Collection.stream:()Ljava/util/stream/Stream;
+      15: getstatic     #263                // Field UNKNOWN:Lslimeknights/tconstruct/library/materials/Material;
+      18: dup
+      19: invokestatic  #498                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      22: pop
+      23: invokedynamic #514,  0            // InvokeDynamic #0:test:(Lslimeknights/tconstruct/library/materials/Material;)Ljava/util/function/Predicate;
+      28: invokeinterface #520,  2          // InterfaceMethod java/util/stream/Stream.allMatch:(Ljava/util/function/Predicate;)Z
+      33: ifeq          38
+      36: aload_0
+      37: areturn
+      38: aload_1
+      39: invokeinterface #523,  1          // InterfaceMethod java/util/Collection.size:()I
+      44: iconst_1
+      45: if_icmpne     67
+      48: aload_1
+      49: invokeinterface #242,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      54: invokeinterface #251,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      59: checkcast     #2                  // class slimeknights/tconstruct/library/materials/Material
+      62: aload_0
+      63: invokevirtual #525                // Method getLocalizedItemName:(Ljava/lang/String;)Ljava/lang/String;
+      66: areturn
+      67: new           #354                // class java/lang/StringBuilder
+      70: dup
+      71: invokespecial #355                // Method java/lang/StringBuilder."<init>":()V
+      74: astore_2
+      75: aload_1
+      76: invokeinterface #242,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      81: astore_3
+      82: aload_3
+      83: invokeinterface #251,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      88: checkcast     #2                  // class slimeknights/tconstruct/library/materials/Material
+      91: astore        4
+      93: aload_2
+      94: aload         4
+      96: invokevirtual #472                // Method getLocalizedName:()Ljava/lang/String;
+      99: invokevirtual #361                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     102: pop
+     103: aload_3
+     104: invokeinterface #247,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     109: ifeq          144
+     112: aload_3
+     113: invokeinterface #251,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     118: checkcast     #2                  // class slimeknights/tconstruct/library/materials/Material
+     121: astore        4
+     123: aload_2
+     124: ldc_w         #527                // String -
+     127: invokevirtual #361                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     130: pop
+     131: aload_2
+     132: aload         4
+     134: invokevirtual #472                // Method getLocalizedName:()Ljava/lang/String;
+     137: invokevirtual #361                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     140: pop
+     141: goto          103
+     144: aload_2
+     145: ldc_w         #474                // String
+     148: invokevirtual #361                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     151: pop
+     152: aload_2
+     153: aload_0
+     154: invokevirtual #361                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     157: pop
+     158: aload_2
+     159: invokevirtual #364                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     162: areturn
+
+  static {};
+    Code:
+       0: new           #2                  // class slimeknights/tconstruct/library/materials/Material
+       3: dup
+       4: ldc_w         #539                // String unknown
+       7: getstatic     #544                // Field net/minecraft/util/text/TextFormatting.WHITE:Lnet/minecraft/util/text/TextFormatting;
+      10: invokespecial #546                // Method "<init>":(Ljava/lang/String;Lnet/minecraft/util/text/TextFormatting;)V
+      13: putstatic     #263                // Field UNKNOWN:Lslimeknights/tconstruct/library/materials/Material;
+      16: getstatic     #263                // Field UNKNOWN:Lslimeknights/tconstruct/library/materials/Material;
+      19: new           #548                // class slimeknights/tconstruct/library/materials/HeadMaterialStats
+      22: dup
+      23: iconst_1
+      24: fconst_1
+      25: fconst_1
+      26: iconst_0
+      27: invokespecial #551                // Method slimeknights/tconstruct/library/materials/HeadMaterialStats."<init>":(IFFI)V
+      30: invokevirtual #553                // Method addStats:(Lslimeknights/tconstruct/library/materials/IMaterialStats;)Lslimeknights/tconstruct/library/materials/Material;
+      33: pop
+      34: getstatic     #263                // Field UNKNOWN:Lslimeknights/tconstruct/library/materials/Material;
+      37: new           #555                // class slimeknights/tconstruct/library/materials/HandleMaterialStats
+      40: dup
+      41: fconst_1
+      42: iconst_0
+      43: invokespecial #558                // Method slimeknights/tconstruct/library/materials/HandleMaterialStats."<init>":(FI)V
+      46: invokevirtual #553                // Method addStats:(Lslimeknights/tconstruct/library/materials/IMaterialStats;)Lslimeknights/tconstruct/library/materials/Material;
+      49: pop
+      50: getstatic     #263                // Field UNKNOWN:Lslimeknights/tconstruct/library/materials/Material;
+      53: new           #560                // class slimeknights/tconstruct/library/materials/ExtraMaterialStats
+      56: dup
+      57: iconst_0
+      58: invokespecial #561                // Method slimeknights/tconstruct/library/materials/ExtraMaterialStats."<init>":(I)V
+      61: invokevirtual #553                // Method addStats:(Lslimeknights/tconstruct/library/materials/IMaterialStats;)Lslimeknights/tconstruct/library/materials/Material;
+      64: pop
+      65: getstatic     #263                // Field UNKNOWN:Lslimeknights/tconstruct/library/materials/Material;
+      68: new           #563                // class slimeknights/tconstruct/library/materials/BowMaterialStats
+      71: dup
+      72: fconst_1
+      73: fconst_1
+      74: fconst_0
+      75: invokespecial #566                // Method slimeknights/tconstruct/library/materials/BowMaterialStats."<init>":(FFF)V
+      78: invokevirtual #553                // Method addStats:(Lslimeknights/tconstruct/library/materials/IMaterialStats;)Lslimeknights/tconstruct/library/materials/Material;
+      81: pop
+      82: getstatic     #263                // Field UNKNOWN:Lslimeknights/tconstruct/library/materials/Material;
+      85: new           #568                // class slimeknights/tconstruct/library/materials/BowStringMaterialStats
+      88: dup
+      89: fconst_1
+      90: invokespecial #571                // Method slimeknights/tconstruct/library/materials/BowStringMaterialStats."<init>":(F)V
+      93: invokevirtual #553                // Method addStats:(Lslimeknights/tconstruct/library/materials/IMaterialStats;)Lslimeknights/tconstruct/library/materials/Material;
+      96: pop
+      97: getstatic     #263                // Field UNKNOWN:Lslimeknights/tconstruct/library/materials/Material;
+     100: new           #573                // class slimeknights/tconstruct/library/materials/ArrowShaftMaterialStats
+     103: dup
+     104: fconst_1
+     105: iconst_0
+     106: invokespecial #574                // Method slimeknights/tconstruct/library/materials/ArrowShaftMaterialStats."<init>":(FI)V
+     109: invokevirtual #553                // Method addStats:(Lslimeknights/tconstruct/library/materials/IMaterialStats;)Lslimeknights/tconstruct/library/materials/Material;
+     112: pop
+     113: getstatic     #263                // Field UNKNOWN:Lslimeknights/tconstruct/library/materials/Material;
+     116: new           #576                // class slimeknights/tconstruct/library/materials/FletchingMaterialStats
+     119: dup
+     120: fconst_1
+     121: fconst_1
+     122: invokespecial #579                // Method slimeknights/tconstruct/library/materials/FletchingMaterialStats."<init>":(FF)V
+     125: invokevirtual #553                // Method addStats:(Lslimeknights/tconstruct/library/materials/IMaterialStats;)Lslimeknights/tconstruct/library/materials/Material;
+     128: pop
+     129: getstatic     #263                // Field UNKNOWN:Lslimeknights/tconstruct/library/materials/Material;
+     132: new           #581                // class slimeknights/tconstruct/library/materials/ProjectileMaterialStats
+     135: dup
+     136: invokespecial #582                // Method slimeknights/tconstruct/library/materials/ProjectileMaterialStats."<init>":()V
+     139: invokevirtual #553                // Method addStats:(Lslimeknights/tconstruct/library/materials/IMaterialStats;)Lslimeknights/tconstruct/library/materials/Material;
+     142: pop
+     143: return
+}

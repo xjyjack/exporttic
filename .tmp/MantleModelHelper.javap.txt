@@ -1,0 +1,270 @@
+Compiled from "ModelHelper.java"
+public class slimeknights.mantle.client.ModelHelper {
+  public static final net.minecraftforge.common.model.IModelState DEFAULT_ITEM_STATE;
+
+  public static final net.minecraftforge.common.model.IModelState DEFAULT_TOOL_STATE;
+
+  public static final net.minecraftforge.common.model.TRSRTransformation BLOCK_THIRD_PERSON_RIGHT;
+
+  public static final net.minecraftforge.common.model.TRSRTransformation BLOCK_THIRD_PERSON_LEFT;
+
+  public slimeknights.mantle.client.ModelHelper();
+    Code:
+       0: aload_0
+       1: invokespecial #28                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static net.minecraft.client.renderer.texture.TextureAtlasSprite getTextureFromBlock(net.minecraft.block.Block, int);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: invokevirtual #38                 // Method net/minecraft/block/Block.func_176203_a:(I)Lnet/minecraft/block/state/IBlockState;
+       5: astore_2
+       6: invokestatic  #44                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       9: invokevirtual #48                 // Method net/minecraft/client/Minecraft.func_175602_ab:()Lnet/minecraft/client/renderer/BlockRendererDispatcher;
+      12: invokevirtual #54                 // Method net/minecraft/client/renderer/BlockRendererDispatcher.func_175023_a:()Lnet/minecraft/client/renderer/BlockModelShapes;
+      15: aload_2
+      16: invokevirtual #60                 // Method net/minecraft/client/renderer/BlockModelShapes.func_178122_a:(Lnet/minecraft/block/state/IBlockState;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+      19: areturn
+
+  public static net.minecraft.client.renderer.texture.TextureAtlasSprite getTextureFromBlockstate(net.minecraft.block.state.IBlockState);
+    Code:
+       0: invokestatic  #44                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       3: invokevirtual #48                 // Method net/minecraft/client/Minecraft.func_175602_ab:()Lnet/minecraft/client/renderer/BlockRendererDispatcher;
+       6: invokevirtual #54                 // Method net/minecraft/client/renderer/BlockRendererDispatcher.func_175023_a:()Lnet/minecraft/client/renderer/BlockModelShapes;
+       9: aload_0
+      10: invokevirtual #60                 // Method net/minecraft/client/renderer/BlockModelShapes.func_178122_a:(Lnet/minecraft/block/state/IBlockState;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+      13: areturn
+
+  public static net.minecraft.client.renderer.block.model.BakedQuad colorQuad(int, net.minecraft.client.renderer.block.model.BakedQuad);
+    Code:
+       0: new           #7                  // class slimeknights/mantle/client/ModelHelper$ColorTransformer
+       3: dup
+       4: iload_0
+       5: aload_1
+       6: invokevirtual #75                 // Method net/minecraft/client/renderer/block/model/BakedQuad.getFormat:()Lnet/minecraft/client/renderer/vertex/VertexFormat;
+       9: invokespecial #78                 // Method slimeknights/mantle/client/ModelHelper$ColorTransformer."<init>":(ILnet/minecraft/client/renderer/vertex/VertexFormat;)V
+      12: astore_2
+      13: aload_1
+      14: aload_2
+      15: invokevirtual #82                 // Method net/minecraft/client/renderer/block/model/BakedQuad.pipe:(Lnet/minecraftforge/client/model/pipeline/IVertexConsumer;)V
+      18: aload_2
+      19: invokevirtual #86                 // Method slimeknights/mantle/client/ModelHelper$ColorTransformer.build:()Lnet/minecraftforge/client/model/pipeline/UnpackedBakedQuad;
+      22: areturn
+
+  private static net.minecraftforge.common.model.TRSRTransformation get(float, float, float, float, float, float, float);
+    Code:
+       0: new           #95                 // class net/minecraftforge/common/model/TRSRTransformation
+       3: dup
+       4: new           #97                 // class javax/vecmath/Vector3f
+       7: dup
+       8: fload_0
+       9: ldc           #98                 // float 16.0f
+      11: fdiv
+      12: fload_1
+      13: ldc           #98                 // float 16.0f
+      15: fdiv
+      16: fload_2
+      17: ldc           #98                 // float 16.0f
+      19: fdiv
+      20: invokespecial #101                // Method javax/vecmath/Vector3f."<init>":(FFF)V
+      23: new           #97                 // class javax/vecmath/Vector3f
+      26: dup
+      27: fload_3
+      28: fload         4
+      30: fload         5
+      32: invokespecial #101                // Method javax/vecmath/Vector3f."<init>":(FFF)V
+      35: invokestatic  #105                // Method net/minecraftforge/common/model/TRSRTransformation.quatFromXYZDegrees:(Ljavax/vecmath/Vector3f;)Ljavax/vecmath/Quat4f;
+      38: new           #97                 // class javax/vecmath/Vector3f
+      41: dup
+      42: fload         6
+      44: fload         6
+      46: fload         6
+      48: invokespecial #101                // Method javax/vecmath/Vector3f."<init>":(FFF)V
+      51: aconst_null
+      52: invokespecial #108                // Method net/minecraftforge/common/model/TRSRTransformation."<init>":(Ljavax/vecmath/Vector3f;Ljavax/vecmath/Quat4f;Ljavax/vecmath/Vector3f;Ljavax/vecmath/Quat4f;)V
+      55: invokestatic  #112                // Method net/minecraftforge/common/model/TRSRTransformation.blockCenterToCorner:(Lnet/minecraftforge/common/model/TRSRTransformation;)Lnet/minecraftforge/common/model/TRSRTransformation;
+      58: areturn
+
+  static {};
+    Code:
+       0: invokestatic  #125                // Method com/google/common/collect/ImmutableMap.builder:()Lcom/google/common/collect/ImmutableMap$Builder;
+       3: astore_0
+       4: aload_0
+       5: getstatic     #129                // Field net/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType.GROUND:Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;
+       8: fconst_0
+       9: fconst_2
+      10: fconst_0
+      11: fconst_0
+      12: fconst_0
+      13: fconst_0
+      14: ldc           #130                // float 0.5f
+      16: invokestatic  #132                // Method get:(FFFFFFF)Lnet/minecraftforge/common/model/TRSRTransformation;
+      19: invokevirtual #136                // Method com/google/common/collect/ImmutableMap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
+      22: pop
+      23: aload_0
+      24: getstatic     #139                // Field net/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType.HEAD:Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;
+      27: fconst_0
+      28: ldc           #140                // float 13.0f
+      30: ldc           #141                // float 7.0f
+      32: fconst_0
+      33: ldc           #142                // float 180.0f
+      35: fconst_0
+      36: fconst_1
+      37: invokestatic  #132                // Method get:(FFFFFFF)Lnet/minecraftforge/common/model/TRSRTransformation;
+      40: invokevirtual #136                // Method com/google/common/collect/ImmutableMap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
+      43: pop
+      44: aload_0
+      45: getstatic     #145                // Field net/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType.THIRD_PERSON_RIGHT_HAND:Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;
+      48: fconst_0
+      49: ldc           #146                // float 3.0f
+      51: fconst_1
+      52: fconst_0
+      53: fconst_0
+      54: fconst_0
+      55: ldc           #147                // float 0.55f
+      57: invokestatic  #132                // Method get:(FFFFFFF)Lnet/minecraftforge/common/model/TRSRTransformation;
+      60: invokevirtual #136                // Method com/google/common/collect/ImmutableMap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
+      63: pop
+      64: aload_0
+      65: getstatic     #150                // Field net/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType.THIRD_PERSON_LEFT_HAND:Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;
+      68: fconst_0
+      69: ldc           #146                // float 3.0f
+      71: fconst_1
+      72: fconst_0
+      73: fconst_0
+      74: fconst_0
+      75: ldc           #147                // float 0.55f
+      77: invokestatic  #132                // Method get:(FFFFFFF)Lnet/minecraftforge/common/model/TRSRTransformation;
+      80: invokevirtual #136                // Method com/google/common/collect/ImmutableMap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
+      83: pop
+      84: aload_0
+      85: getstatic     #153                // Field net/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType.FIRST_PERSON_RIGHT_HAND:Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;
+      88: ldc           #154                // float 1.13f
+      90: ldc           #155                // float 3.2f
+      92: ldc           #154                // float 1.13f
+      94: fconst_0
+      95: ldc           #156                // float -90.0f
+      97: ldc           #157                // float 25.0f
+      99: ldc           #158                // float 0.68f
+     101: invokestatic  #132                // Method get:(FFFFFFF)Lnet/minecraftforge/common/model/TRSRTransformation;
+     104: invokevirtual #136                // Method com/google/common/collect/ImmutableMap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
+     107: pop
+     108: aload_0
+     109: getstatic     #161                // Field net/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType.FIRST_PERSON_LEFT_HAND:Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;
+     112: ldc           #154                // float 1.13f
+     114: ldc           #155                // float 3.2f
+     116: ldc           #154                // float 1.13f
+     118: fconst_0
+     119: ldc           #162                // float 90.0f
+     121: ldc           #163                // float -25.0f
+     123: ldc           #158                // float 0.68f
+     125: invokestatic  #132                // Method get:(FFFFFFF)Lnet/minecraftforge/common/model/TRSRTransformation;
+     128: invokevirtual #136                // Method com/google/common/collect/ImmutableMap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
+     131: pop
+     132: new           #165                // class net/minecraftforge/client/model/SimpleModelState
+     135: dup
+     136: aload_0
+     137: invokevirtual #168                // Method com/google/common/collect/ImmutableMap$Builder.build:()Lcom/google/common/collect/ImmutableMap;
+     140: invokespecial #171                // Method net/minecraftforge/client/model/SimpleModelState."<init>":(Lcom/google/common/collect/ImmutableMap;)V
+     143: putstatic     #173                // Field DEFAULT_ITEM_STATE:Lnet/minecraftforge/common/model/IModelState;
+     146: invokestatic  #125                // Method com/google/common/collect/ImmutableMap.builder:()Lcom/google/common/collect/ImmutableMap$Builder;
+     149: astore_0
+     150: aload_0
+     151: getstatic     #129                // Field net/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType.GROUND:Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;
+     154: fconst_0
+     155: fconst_2
+     156: fconst_0
+     157: fconst_0
+     158: fconst_0
+     159: fconst_0
+     160: ldc           #130                // float 0.5f
+     162: invokestatic  #132                // Method get:(FFFFFFF)Lnet/minecraftforge/common/model/TRSRTransformation;
+     165: invokevirtual #136                // Method com/google/common/collect/ImmutableMap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
+     168: pop
+     169: aload_0
+     170: getstatic     #139                // Field net/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType.HEAD:Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;
+     173: fconst_0
+     174: ldc           #140                // float 13.0f
+     176: ldc           #141                // float 7.0f
+     178: fconst_0
+     179: ldc           #142                // float 180.0f
+     181: fconst_0
+     182: fconst_1
+     183: invokestatic  #132                // Method get:(FFFFFFF)Lnet/minecraftforge/common/model/TRSRTransformation;
+     186: invokevirtual #136                // Method com/google/common/collect/ImmutableMap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
+     189: pop
+     190: aload_0
+     191: getstatic     #145                // Field net/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType.THIRD_PERSON_RIGHT_HAND:Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;
+     194: fconst_0
+     195: ldc           #174                // float 4.0f
+     197: ldc           #130                // float 0.5f
+     199: fconst_0
+     200: ldc           #156                // float -90.0f
+     202: ldc           #175                // float 55.0f
+     204: ldc           #176                // float 0.85f
+     206: invokestatic  #132                // Method get:(FFFFFFF)Lnet/minecraftforge/common/model/TRSRTransformation;
+     209: invokevirtual #136                // Method com/google/common/collect/ImmutableMap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
+     212: pop
+     213: aload_0
+     214: getstatic     #150                // Field net/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType.THIRD_PERSON_LEFT_HAND:Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;
+     217: fconst_0
+     218: ldc           #174                // float 4.0f
+     220: ldc           #130                // float 0.5f
+     222: fconst_0
+     223: ldc           #162                // float 90.0f
+     225: ldc           #177                // float -55.0f
+     227: ldc           #176                // float 0.85f
+     229: invokestatic  #132                // Method get:(FFFFFFF)Lnet/minecraftforge/common/model/TRSRTransformation;
+     232: invokevirtual #136                // Method com/google/common/collect/ImmutableMap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
+     235: pop
+     236: aload_0
+     237: getstatic     #153                // Field net/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType.FIRST_PERSON_RIGHT_HAND:Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;
+     240: ldc           #154                // float 1.13f
+     242: ldc           #155                // float 3.2f
+     244: ldc           #154                // float 1.13f
+     246: fconst_0
+     247: ldc           #156                // float -90.0f
+     249: ldc           #157                // float 25.0f
+     251: ldc           #158                // float 0.68f
+     253: invokestatic  #132                // Method get:(FFFFFFF)Lnet/minecraftforge/common/model/TRSRTransformation;
+     256: invokevirtual #136                // Method com/google/common/collect/ImmutableMap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
+     259: pop
+     260: aload_0
+     261: getstatic     #161                // Field net/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType.FIRST_PERSON_LEFT_HAND:Lnet/minecraft/client/renderer/block/model/ItemCameraTransforms$TransformType;
+     264: ldc           #154                // float 1.13f
+     266: ldc           #155                // float 3.2f
+     268: ldc           #154                // float 1.13f
+     270: fconst_0
+     271: ldc           #162                // float 90.0f
+     273: ldc           #163                // float -25.0f
+     275: ldc           #158                // float 0.68f
+     277: invokestatic  #132                // Method get:(FFFFFFF)Lnet/minecraftforge/common/model/TRSRTransformation;
+     280: invokevirtual #136                // Method com/google/common/collect/ImmutableMap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
+     283: pop
+     284: new           #165                // class net/minecraftforge/client/model/SimpleModelState
+     287: dup
+     288: aload_0
+     289: invokevirtual #168                // Method com/google/common/collect/ImmutableMap$Builder.build:()Lcom/google/common/collect/ImmutableMap;
+     292: invokespecial #171                // Method net/minecraftforge/client/model/SimpleModelState."<init>":(Lcom/google/common/collect/ImmutableMap;)V
+     295: putstatic     #179                // Field DEFAULT_TOOL_STATE:Lnet/minecraftforge/common/model/IModelState;
+     298: fconst_0
+     299: ldc           #180                // float 2.5f
+     301: fconst_0
+     302: ldc           #181                // float 75.0f
+     304: ldc           #182                // float 45.0f
+     306: fconst_0
+     307: ldc           #183                // float 0.375f
+     309: invokestatic  #132                // Method get:(FFFFFFF)Lnet/minecraftforge/common/model/TRSRTransformation;
+     312: putstatic     #185                // Field BLOCK_THIRD_PERSON_RIGHT:Lnet/minecraftforge/common/model/TRSRTransformation;
+     315: fconst_0
+     316: fconst_0
+     317: fconst_0
+     318: fconst_0
+     319: ldc           #186                // float 255.0f
+     321: fconst_0
+     322: ldc           #187                // float 0.4f
+     324: invokestatic  #132                // Method get:(FFFFFFF)Lnet/minecraftforge/common/model/TRSRTransformation;
+     327: putstatic     #189                // Field BLOCK_THIRD_PERSON_LEFT:Lnet/minecraftforge/common/model/TRSRTransformation;
+     330: return
+}

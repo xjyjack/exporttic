@@ -1,0 +1,236 @@
+Compiled from "ItemMetal.java"
+public final class xyz.phanta.tconevo.item.ItemMetal$Type extends java.lang.Enum<xyz.phanta.tconevo.item.ItemMetal$Type> implements net.minecraft.util.IStringSerializable {
+  public static final xyz.phanta.tconevo.item.ItemMetal$Type WYVERN_METAL;
+
+  public static final xyz.phanta.tconevo.item.ItemMetal$Type DRACONIC_METAL;
+
+  public static final xyz.phanta.tconevo.item.ItemMetal$Type CHAOTIC_METAL;
+
+  public static final xyz.phanta.tconevo.item.ItemMetal$Type ESSENCE_METAL;
+
+  public static final xyz.phanta.tconevo.item.ItemMetal$Type PRIMAL_METAL;
+
+  public static final xyz.phanta.tconevo.item.ItemMetal$Type BOUND_METAL;
+
+  public static final xyz.phanta.tconevo.item.ItemMetal$Type SENTIENT_METAL;
+
+  public static final xyz.phanta.tconevo.item.ItemMetal$Type ENERGETIC_METAL;
+
+  public static final xyz.phanta.tconevo.item.ItemMetal$Type UNIVERSAL_METAL;
+
+  public static final xyz.phanta.tconevo.item.ItemMetal$Type[] VALUES;
+
+  public final java.lang.String oreName;
+
+  private final java.lang.String dependentMod;
+
+  private io.github.phantamanta44.libnine.util.TriBool enabled;
+
+  private static final xyz.phanta.tconevo.item.ItemMetal$Type[] $VALUES;
+
+  public static xyz.phanta.tconevo.item.ItemMetal$Type[] values();
+    Code:
+       0: getstatic     #34                 // Field $VALUES:[Lxyz/phanta/tconevo/item/ItemMetal$Type;
+       3: invokevirtual #39                 // Method "[Lxyz/phanta/tconevo/item/ItemMetal$Type;".clone:()Ljava/lang/Object;
+       6: checkcast     #35                 // class "[Lxyz/phanta/tconevo/item/ItemMetal$Type;"
+       9: areturn
+
+  public static xyz.phanta.tconevo.item.ItemMetal$Type valueOf(java.lang.String);
+    Code:
+       0: ldc           #2                  // class xyz/phanta/tconevo/item/ItemMetal$Type
+       2: aload_0
+       3: invokestatic  #44                 // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+       6: checkcast     #2                  // class xyz/phanta/tconevo/item/ItemMetal$Type
+       9: areturn
+
+  public static xyz.phanta.tconevo.item.ItemMetal$Type getForMeta(int);
+    Code:
+       0: iload_0
+       1: iconst_5
+       2: idiv
+       3: istore_0
+       4: iload_0
+       5: iflt          24
+       8: iload_0
+       9: getstatic     #49                 // Field VALUES:[Lxyz/phanta/tconevo/item/ItemMetal$Type;
+      12: arraylength
+      13: if_icmpge     24
+      16: getstatic     #49                 // Field VALUES:[Lxyz/phanta/tconevo/item/ItemMetal$Type;
+      19: iload_0
+      20: aaload
+      21: goto          27
+      24: getstatic     #51                 // Field WYVERN_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+      27: areturn
+
+  public static xyz.phanta.tconevo.item.ItemMetal$Type getForStack(net.minecraft.item.ItemStack);
+    Code:
+       0: aload_0
+       1: invokevirtual #61                 // Method net/minecraft/item/ItemStack.func_77960_j:()I
+       4: invokestatic  #63                 // Method getForMeta:(I)Lxyz/phanta/tconevo/item/ItemMetal$Type;
+       7: areturn
+
+  private xyz.phanta.tconevo.item.ItemMetal$Type(java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #71                 // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+       6: aload_0
+       7: getstatic     #76                 // Field io/github/phantamanta44/libnine/util/TriBool.NONE:Lio/github/phantamanta44/libnine/util/TriBool;
+      10: putfield      #78                 // Field enabled:Lio/github/phantamanta44/libnine/util/TriBool;
+      13: aload_0
+      14: aload_3
+      15: putfield      #80                 // Field oreName:Ljava/lang/String;
+      18: aload_0
+      19: aload         4
+      21: putfield      #82                 // Field dependentMod:Ljava/lang/String;
+      24: return
+
+  public boolean isEnabled();
+    Code:
+       0: aload_0
+       1: getfield      #78                 // Field enabled:Lio/github/phantamanta44/libnine/util/TriBool;
+       4: getstatic     #76                 // Field io/github/phantamanta44/libnine/util/TriBool.NONE:Lio/github/phantamanta44/libnine/util/TriBool;
+       7: if_acmpne     39
+      10: aload_0
+      11: aload_0
+      12: getfield      #82                 // Field dependentMod:Ljava/lang/String;
+      15: ifnull        28
+      18: aload_0
+      19: getfield      #82                 // Field dependentMod:Ljava/lang/String;
+      22: invokestatic  #91                 // Method net/minecraftforge/fml/common/Loader.isModLoaded:(Ljava/lang/String;)Z
+      25: ifeq          32
+      28: iconst_1
+      29: goto          33
+      32: iconst_0
+      33: invokestatic  #95                 // Method io/github/phantamanta44/libnine/util/TriBool.wrap:(Z)Lio/github/phantamanta44/libnine/util/TriBool;
+      36: putfield      #78                 // Field enabled:Lio/github/phantamanta44/libnine/util/TriBool;
+      39: aload_0
+      40: getfield      #78                 // Field enabled:Lio/github/phantamanta44/libnine/util/TriBool;
+      43: getfield      #99                 // Field io/github/phantamanta44/libnine/util/TriBool.value:Z
+      46: ireturn
+
+  public java.lang.String func_176610_l();
+    Code:
+       0: aload_0
+       1: invokevirtual #103                // Method name:()Ljava/lang/String;
+       4: invokevirtual #108                // Method java/lang/String.toLowerCase:()Ljava/lang/String;
+       7: areturn
+
+  static {};
+    Code:
+       0: new           #2                  // class xyz/phanta/tconevo/item/ItemMetal$Type
+       3: dup
+       4: ldc           #111                // String WYVERN_METAL
+       6: iconst_0
+       7: ldc           #113                // String WyvernMetal
+       9: ldc           #115                // String draconicevolution
+      11: invokespecial #117                // Method "<init>":(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+      14: putstatic     #51                 // Field WYVERN_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+      17: new           #2                  // class xyz/phanta/tconevo/item/ItemMetal$Type
+      20: dup
+      21: ldc           #118                // String DRACONIC_METAL
+      23: iconst_1
+      24: ldc           #120                // String DraconicMetal
+      26: ldc           #115                // String draconicevolution
+      28: invokespecial #117                // Method "<init>":(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+      31: putstatic     #122                // Field DRACONIC_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+      34: new           #2                  // class xyz/phanta/tconevo/item/ItemMetal$Type
+      37: dup
+      38: ldc           #123                // String CHAOTIC_METAL
+      40: iconst_2
+      41: ldc           #125                // String ChaoticMetal
+      43: ldc           #115                // String draconicevolution
+      45: invokespecial #117                // Method "<init>":(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+      48: putstatic     #127                // Field CHAOTIC_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+      51: new           #2                  // class xyz/phanta/tconevo/item/ItemMetal$Type
+      54: dup
+      55: ldc           #128                // String ESSENCE_METAL
+      57: iconst_3
+      58: ldc           #130                // String EssenceMetal
+      60: ldc           #132                // String industrialforegoing
+      62: invokespecial #117                // Method "<init>":(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+      65: putstatic     #134                // Field ESSENCE_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+      68: new           #2                  // class xyz/phanta/tconevo/item/ItemMetal$Type
+      71: dup
+      72: ldc           #135                // String PRIMAL_METAL
+      74: iconst_4
+      75: ldc           #137                // String Primordial
+      77: ldc           #139                // String thaumcraft
+      79: invokespecial #117                // Method "<init>":(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+      82: putstatic     #141                // Field PRIMAL_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+      85: new           #2                  // class xyz/phanta/tconevo/item/ItemMetal$Type
+      88: dup
+      89: ldc           #142                // String BOUND_METAL
+      91: iconst_5
+      92: ldc           #144                // String BoundMetal
+      94: ldc           #146                // String bloodmagic
+      96: invokespecial #117                // Method "<init>":(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+      99: putstatic     #148                // Field BOUND_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+     102: new           #2                  // class xyz/phanta/tconevo/item/ItemMetal$Type
+     105: dup
+     106: ldc           #149                // String SENTIENT_METAL
+     108: bipush        6
+     110: ldc           #151                // String SentientMetal
+     112: ldc           #146                // String bloodmagic
+     114: invokespecial #117                // Method "<init>":(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+     117: putstatic     #153                // Field SENTIENT_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+     120: new           #2                  // class xyz/phanta/tconevo/item/ItemMetal$Type
+     123: dup
+     124: ldc           #154                // String ENERGETIC_METAL
+     126: bipush        7
+     128: ldc           #156                // String Energium
+     130: ldc           #158                // String ic2
+     132: invokespecial #117                // Method "<init>":(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+     135: putstatic     #160                // Field ENERGETIC_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+     138: new           #2                  // class xyz/phanta/tconevo/item/ItemMetal$Type
+     141: dup
+     142: ldc           #161                // String UNIVERSAL_METAL
+     144: bipush        8
+     146: ldc           #163                // String UUMatter
+     148: ldc           #158                // String ic2
+     150: invokespecial #117                // Method "<init>":(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+     153: putstatic     #165                // Field UNIVERSAL_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+     156: bipush        9
+     158: anewarray     #2                  // class xyz/phanta/tconevo/item/ItemMetal$Type
+     161: dup
+     162: iconst_0
+     163: getstatic     #51                 // Field WYVERN_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+     166: aastore
+     167: dup
+     168: iconst_1
+     169: getstatic     #122                // Field DRACONIC_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+     172: aastore
+     173: dup
+     174: iconst_2
+     175: getstatic     #127                // Field CHAOTIC_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+     178: aastore
+     179: dup
+     180: iconst_3
+     181: getstatic     #134                // Field ESSENCE_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+     184: aastore
+     185: dup
+     186: iconst_4
+     187: getstatic     #141                // Field PRIMAL_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+     190: aastore
+     191: dup
+     192: iconst_5
+     193: getstatic     #148                // Field BOUND_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+     196: aastore
+     197: dup
+     198: bipush        6
+     200: getstatic     #153                // Field SENTIENT_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+     203: aastore
+     204: dup
+     205: bipush        7
+     207: getstatic     #160                // Field ENERGETIC_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+     210: aastore
+     211: dup
+     212: bipush        8
+     214: getstatic     #165                // Field UNIVERSAL_METAL:Lxyz/phanta/tconevo/item/ItemMetal$Type;
+     217: aastore
+     218: putstatic     #34                 // Field $VALUES:[Lxyz/phanta/tconevo/item/ItemMetal$Type;
+     221: invokestatic  #167                // Method values:()[Lxyz/phanta/tconevo/item/ItemMetal$Type;
+     224: putstatic     #49                 // Field VALUES:[Lxyz/phanta/tconevo/item/ItemMetal$Type;
+     227: return
+}

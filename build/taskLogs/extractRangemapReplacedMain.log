@@ -1,0 +1,34 @@
+Unsupposrted library path: D:\document\extra\exporttic\build\classes\java\api
+Unsupposrted library path: D:\document\extra\exporttic\build\resources\api
+Symbol range map extraction starting
+Processing 10 files
+startProcessing "exporttic/ClassReferenceScanner.java" md5: aacb4975b5f2fee634a3e3c681af3f81
+endProcessing "exporttic/ClassReferenceScanner.java"
+
+startProcessing "exporttic/CommandExportTicMaterial.java" md5: 34cce3670394e03114cb7d8a5731bf0e
+endProcessing "exporttic/CommandExportTicMaterial.java"
+
+startProcessing "exporttic/CommandExportTicTrait.java" md5: 1b82b8f65be1c8b7da597b9ec6829bd2
+endProcessing "exporttic/CommandExportTicTrait.java"
+
+startProcessing "exporttic/ExportTic.java" md5: 2faa124447aa979106afd495e57398bf
+endProcessing "exporttic/ExportTic.java"
+
+startProcessing "exporttic/GifWriter.java" md5: 5ef771dc5f282e37a294e84cf5a5c0db
+endProcessing "exporttic/GifWriter.java"
+
+startProcessing "exporttic/LangUtil.java" md5: 4319085dae7cc87445e75a5101a49b08
+endProcessing "exporttic/LangUtil.java"
+
+startProcessing "exporttic/TextureAnimation.java" md5: b42d78bd254df14c76abd7380d23ca83
+endProcessing "exporttic/TextureAnimation.java"
+
+startProcessing "exporttic/TextureExporter.java" md5: 63f15ad4503c3c3ed1bec7b3912f0773
+endProcessing "exporttic/TextureExporter.java"
+
+startProcessing "exporttic/TicExporter.java" md5: a75c7f4cde82df00dbe2ae2d8bfb071f
+endProcessing "exporttic/TicExporter.java"
+
+startProcessing "exporttic/TraitExporter.java" md5: 3f0f8c328bb35ae94f7deb44eb360cf0
+endProcessing "exporttic/TraitExporter.java"
+

@@ -1,0 +1,215 @@
+Compiled from "TextureColoredTexture.java"
+public class slimeknights.tconstruct.library.client.texture.TextureColoredTexture extends slimeknights.tconstruct.library.client.texture.AbstractColoredTexture {
+  protected final net.minecraft.util.ResourceLocation addTextureLocation;
+
+  protected net.minecraft.client.renderer.texture.TextureAtlasSprite addTexture;
+
+  protected int[] textureData;
+
+  protected int addTextureWidth;
+
+  protected int addTextureHeight;
+
+  protected float scale;
+
+  protected int offsetX;
+
+  protected int offsetY;
+
+  public boolean stencil;
+
+  public slimeknights.tconstruct.library.client.texture.TextureColoredTexture(net.minecraft.util.ResourceLocation, net.minecraft.util.ResourceLocation, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: aload_3
+       3: invokespecial #30                 // Method slimeknights/tconstruct/library/client/texture/AbstractColoredTexture."<init>":(Lnet/minecraft/util/ResourceLocation;Ljava/lang/String;)V
+       6: aload_0
+       7: iconst_0
+       8: putfield      #32                 // Field offsetX:I
+      11: aload_0
+      12: iconst_0
+      13: putfield      #34                 // Field offsetY:I
+      16: aload_0
+      17: iconst_0
+      18: putfield      #36                 // Field stencil:Z
+      21: aload_0
+      22: aload_1
+      23: putfield      #38                 // Field addTextureLocation:Lnet/minecraft/util/ResourceLocation;
+      26: return
+
+  public java.util.Collection<net.minecraft.util.ResourceLocation> getDependencies();
+    Code:
+       0: invokestatic  #50                 // Method com/google/common/collect/ImmutableList.builder:()Lcom/google/common/collect/ImmutableList$Builder;
+       3: aload_0
+       4: invokespecial #52                 // Method slimeknights/tconstruct/library/client/texture/AbstractColoredTexture.getDependencies:()Ljava/util/Collection;
+       7: invokevirtual #56                 // Method com/google/common/collect/ImmutableList$Builder.addAll:(Ljava/lang/Iterable;)Lcom/google/common/collect/ImmutableList$Builder;
+      10: aload_0
+      11: getfield      #38                 // Field addTextureLocation:Lnet/minecraft/util/ResourceLocation;
+      14: invokevirtual #60                 // Method com/google/common/collect/ImmutableList$Builder.add:(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList$Builder;
+      17: invokevirtual #64                 // Method com/google/common/collect/ImmutableList$Builder.build:()Lcom/google/common/collect/ImmutableList;
+      20: areturn
+
+  public boolean load(net.minecraft.client.resources.IResourceManager, net.minecraft.util.ResourceLocation, java.util.function.Function<net.minecraft.util.ResourceLocation, net.minecraft.client.renderer.texture.TextureAtlasSprite>);
+    Code:
+       0: aload_0
+       1: aload_3
+       2: aload_0
+       3: getfield      #38                 // Field addTextureLocation:Lnet/minecraft/util/ResourceLocation;
+       6: invokeinterface #73,  2           // InterfaceMethod java/util/function/Function.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+      11: checkcast     #75                 // class net/minecraft/client/renderer/texture/TextureAtlasSprite
+      14: putfield      #77                 // Field addTexture:Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+      17: aload_0
+      18: aload_1
+      19: aload_2
+      20: aload_3
+      21: invokespecial #79                 // Method slimeknights/tconstruct/library/client/texture/AbstractColoredTexture.load:(Lnet/minecraft/client/resources/IResourceManager;Lnet/minecraft/util/ResourceLocation;Ljava/util/function/Function;)Z
+      24: pop
+      25: iconst_0
+      26: ireturn
+
+  protected void preProcess(int[]);
+    Code:
+       0: aload_0
+       1: aload_0
+       2: getfield      #77                 // Field addTexture:Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+       5: iconst_0
+       6: invokevirtual #91                 // Method net/minecraft/client/renderer/texture/TextureAtlasSprite.func_147965_a:(I)[[I
+       9: iconst_0
+      10: aaload
+      11: putfield      #93                 // Field textureData:[I
+      14: aload_0
+      15: aload_0
+      16: getfield      #77                 // Field addTexture:Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+      19: invokevirtual #97                 // Method net/minecraft/client/renderer/texture/TextureAtlasSprite.func_94211_a:()I
+      22: putfield      #99                 // Field addTextureWidth:I
+      25: aload_0
+      26: aload_0
+      27: getfield      #77                 // Field addTexture:Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+      30: invokevirtual #102                // Method net/minecraft/client/renderer/texture/TextureAtlasSprite.func_94216_b:()I
+      33: putfield      #104                // Field addTextureHeight:I
+      36: aload_0
+      37: aload_0
+      38: getfield      #104                // Field addTextureHeight:I
+      41: i2f
+      42: aload_0
+      43: getfield      #107                // Field field_130223_c:I
+      46: i2f
+      47: fdiv
+      48: putfield      #109                // Field scale:F
+      51: return
+
+  protected void postProcess(int[]);
+    Code:
+       0: aload_0
+       1: aconst_null
+       2: putfield      #93                 // Field textureData:[I
+       5: return
+
+  protected int colorPixel(int, int);
+    Code:
+       0: iload_1
+       1: invokestatic  #119                // Method slimeknights/tconstruct/library/client/RenderUtil.alpha:(I)I
+       4: istore_3
+       5: iload_3
+       6: ifne          11
+       9: iload_1
+      10: ireturn
+      11: iload_2
+      12: istore        4
+      14: aload_0
+      15: getfield      #107                // Field field_130223_c:I
+      18: aload_0
+      19: getfield      #99                 // Field addTextureWidth:I
+      22: if_icmple     63
+      25: iload_2
+      26: aload_0
+      27: getfield      #107                // Field field_130223_c:I
+      30: irem
+      31: aload_0
+      32: getfield      #99                 // Field addTextureWidth:I
+      35: irem
+      36: istore        5
+      38: iload_2
+      39: aload_0
+      40: getfield      #122                // Field field_130224_d:I
+      43: idiv
+      44: aload_0
+      45: getfield      #104                // Field addTextureHeight:I
+      48: irem
+      49: istore        6
+      51: iload         6
+      53: aload_0
+      54: getfield      #99                 // Field addTextureWidth:I
+      57: imul
+      58: iload         5
+      60: iadd
+      61: istore        4
+      63: aload_0
+      64: getfield      #93                 // Field textureData:[I
+      67: iload         4
+      69: iaload
+      70: istore        5
+      72: iload         5
+      74: invokestatic  #125                // Method slimeknights/tconstruct/library/client/RenderUtil.red:(I)I
+      77: istore        6
+      79: iload         5
+      81: invokestatic  #128                // Method slimeknights/tconstruct/library/client/RenderUtil.blue:(I)I
+      84: istore        7
+      86: iload         5
+      88: invokestatic  #131                // Method slimeknights/tconstruct/library/client/RenderUtil.green:(I)I
+      91: istore        8
+      93: aload_0
+      94: getfield      #36                 // Field stencil:Z
+      97: ifne          154
+     100: iload         6
+     102: iload_1
+     103: invokestatic  #125                // Method slimeknights/tconstruct/library/client/RenderUtil.red:(I)I
+     106: invokestatic  #134                // Method mult:(II)I
+     109: iload_1
+     110: invokestatic  #125                // Method slimeknights/tconstruct/library/client/RenderUtil.red:(I)I
+     113: invokestatic  #134                // Method mult:(II)I
+     116: istore        6
+     118: iload         8
+     120: iload_1
+     121: invokestatic  #131                // Method slimeknights/tconstruct/library/client/RenderUtil.green:(I)I
+     124: invokestatic  #134                // Method mult:(II)I
+     127: iload_1
+     128: invokestatic  #131                // Method slimeknights/tconstruct/library/client/RenderUtil.green:(I)I
+     131: invokestatic  #134                // Method mult:(II)I
+     134: istore        8
+     136: iload         7
+     138: iload_1
+     139: invokestatic  #128                // Method slimeknights/tconstruct/library/client/RenderUtil.blue:(I)I
+     142: invokestatic  #134                // Method mult:(II)I
+     145: iload_1
+     146: invokestatic  #128                // Method slimeknights/tconstruct/library/client/RenderUtil.blue:(I)I
+     149: invokestatic  #134                // Method mult:(II)I
+     152: istore        7
+     154: iload         6
+     156: iload         8
+     158: iload         7
+     160: iload_3
+     161: invokestatic  #138                // Method slimeknights/tconstruct/library/client/RenderUtil.compose:(IIII)I
+     164: ireturn
+
+  public void setOffset(int, int);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: putfield      #32                 // Field offsetX:I
+       5: aload_0
+       6: iload_2
+       7: putfield      #34                 // Field offsetY:I
+      10: return
+
+  protected int coord2(int, int);
+    Code:
+       0: iload_2
+       1: aload_0
+       2: getfield      #99                 // Field addTextureWidth:I
+       5: imul
+       6: iload_1
+       7: iadd
+       8: ireturn
+}

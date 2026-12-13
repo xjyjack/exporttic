@@ -1,0 +1,50 @@
+Compiled from "BakedMaterialModel.java"
+public class slimeknights.tconstruct.library.client.model.BakedMaterialModel extends slimeknights.mantle.client.model.BakedWrapper$Perspective implements net.minecraft.client.renderer.block.model.IBakedModel {
+  protected java.util.Map<java.lang.String, net.minecraft.client.renderer.block.model.IBakedModel> parts;
+
+  public slimeknights.tconstruct.library.client.model.BakedMaterialModel(net.minecraft.client.renderer.block.model.IBakedModel, com.google.common.collect.ImmutableMap<net.minecraft.client.renderer.block.model.ItemCameraTransforms$TransformType, net.minecraftforge.common.model.TRSRTransformation>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokespecial #26                 // Method slimeknights/mantle/client/model/BakedWrapper$Perspective."<init>":(Lnet/minecraft/client/renderer/block/model/IBakedModel;Lcom/google/common/collect/ImmutableMap;)V
+       6: aload_0
+       7: new           #28                 // class gnu/trove/map/hash/THashMap
+      10: dup
+      11: invokestatic  #34                 // Method slimeknights/tconstruct/library/TinkerRegistry.getAllMaterials:()Ljava/util/Collection;
+      14: invokeinterface #40,  1           // InterfaceMethod java/util/Collection.size:()I
+      19: invokespecial #43                 // Method gnu/trove/map/hash/THashMap."<init>":(I)V
+      22: putfield      #45                 // Field parts:Ljava/util/Map;
+      25: return
+
+  public void addMaterialModel(slimeknights.tconstruct.library.materials.Material, net.minecraft.client.renderer.block.model.IBakedModel);
+    Code:
+       0: aload_0
+       1: getfield      #45                 // Field parts:Ljava/util/Map;
+       4: aload_1
+       5: getfield      #60                 // Field slimeknights/tconstruct/library/materials/Material.identifier:Ljava/lang/String;
+       8: aload_2
+       9: invokeinterface #66,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      14: pop
+      15: return
+
+  public net.minecraft.client.renderer.block.model.IBakedModel getModelByIdentifier(java.lang.String);
+    Code:
+       0: aload_0
+       1: getfield      #45                 // Field parts:Ljava/util/Map;
+       4: aload_1
+       5: invokeinterface #75,  2           // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      10: checkcast     #6                  // class net/minecraft/client/renderer/block/model/IBakedModel
+      13: astore_2
+      14: aload_2
+      15: ifnonnull     20
+      18: aload_0
+      19: areturn
+      20: aload_2
+      21: areturn
+
+  public net.minecraft.client.renderer.block.model.ItemOverrideList func_188617_f();
+    Code:
+       0: getstatic     #83                 // Field slimeknights/tconstruct/library/client/model/BakedMaterialModel$MaterialItemOverrideList.INSTANCE:Lslimeknights/tconstruct/library/client/model/BakedMaterialModel$MaterialItemOverrideList;
+       3: areturn
+}

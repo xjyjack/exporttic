@@ -1,0 +1,32 @@
+{
+	"traits.bloody_arc.slash": {
+	    "category": "entity",
+	    "subtitle": "traits.bloody_arc.slash",
+	    "sounds": [
+	    	{
+	    		"name": "moretcon:traits/bloody_arc/slash",
+	    		"stream": true
+	    	}
+	    ]
+	},
+	"traits.kinetic_battery.swoosh_explosion": {
+	    "category": "entity",
+	    "subtitle": "traits.kinetic_battery.swoosh_explosion",
+	    "sounds": [
+	    	{
+	    		"name": "moretcon:traits/kinetic_battery/swoosh_explosion",
+	    		"stream": true
+	    	}
+	    ]
+	},
+	"traits.hailshot.icy_explosion": {
+	    "category": "entity",
+	    "subtitle": "traits.hailshot.icy_explosion",
+	    "sounds": [
+	    	{
+	    		"name": "moretcon:traits/hailshot/icy_explosion",
+	    		"stream": true
+	    	}
+	    ]
+	}
+}

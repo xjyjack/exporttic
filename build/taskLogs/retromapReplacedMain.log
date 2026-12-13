@@ -1,0 +1,315 @@
+Processing 10 files
+Start Processing: exporttic/ClassReferenceScanner.java
+FOUND CONSTR method exporttic/ClassReferenceScanner/ClassReferenceScanner ()V exporttic/ClassReferenceScanner
+New Key: class java/util/Map
+Import: java.io.ByteArrayOutputStream
+Import: java.io.InputStream
+Import: java.nio.ByteBuffer
+Import: java.nio.ByteOrder
+Import: java.nio.charset.StandardCharsets
+Import: java.util.LinkedHashMap
+Import: java.util.LinkedHashSet
+Import: java.util.Map
+Import: java.util.Set
+End  Processing: exporttic/ClassReferenceScanner.java
+
+Start Processing: exporttic/CommandExportTicMaterial.java
+Rename method net/minecraft/command/ICommand/getName ()Ljava/lang/String;[367,374]::getName->func_71517_b
+Rename method net/minecraft/command/ICommand/getUsage (Lnet/minecraft/command/ICommandSender;)Ljava/lang/String;[459,467]::getUsage->func_71518_a
+Rename method net/minecraft/command/CommandBase/getRequiredPermissionLevel ()I[655,681]::getRequiredPermissionLevel->func_82362_a
+Rename method net/minecraft/command/ICommand/execute (Lnet/minecraft/server/MinecraftServer;Lnet/minecraft/command/ICommandSender;[Ljava/lang/String;)V[727,734]::execute->func_184881_a
+Rename method net/minecraft/server/MinecraftServer/getDataDirectory ()Ljava/io/File;[858,874]::getDataDirectory->func_71238_n
+New Key: class exporttic/TicExporter
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[1076,1087]::sendMessage->func_145747_a
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[1281,1292]::sendMessage->func_145747_a
+Rename method net/minecraft/server/MinecraftServer/isSinglePlayer ()Z[1504,1518]::isSinglePlayer->func_71264_H
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[1545,1556]::sendMessage->func_145747_a
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[1668,1679]::sendMessage->func_145747_a
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[1796,1807]::sendMessage->func_145747_a
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[1941,1952]::sendMessage->func_145747_a
+Import: net.minecraft.command.CommandBase
+Import: net.minecraft.command.CommandException
+Import: net.minecraft.command.ICommandSender
+Import: net.minecraft.server.MinecraftServer
+Import: net.minecraft.util.text.TextComponentString
+Import: java.io.File
+End  Processing: exporttic/CommandExportTicMaterial.java
+
+Start Processing: exporttic/CommandExportTicTrait.java
+Rename method net/minecraft/command/ICommand/getName ()Ljava/lang/String;[364,371]::getName->func_71517_b
+Rename method net/minecraft/command/ICommand/getUsage (Lnet/minecraft/command/ICommandSender;)Ljava/lang/String;[453,461]::getUsage->func_71518_a
+Rename method net/minecraft/command/CommandBase/getRequiredPermissionLevel ()I[645,671]::getRequiredPermissionLevel->func_82362_a
+Rename method net/minecraft/command/ICommand/execute (Lnet/minecraft/server/MinecraftServer;Lnet/minecraft/command/ICommandSender;[Ljava/lang/String;)V[717,724]::execute->func_184881_a
+Rename method net/minecraft/server/MinecraftServer/getDataDirectory ()Ljava/io/File;[848,864]::getDataDirectory->func_71238_n
+New Key: class exporttic/TraitExporter
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[1069,1080]::sendMessage->func_145747_a
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[1347,1358]::sendMessage->func_145747_a
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[1573,1584]::sendMessage->func_145747_a
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[1751,1762]::sendMessage->func_145747_a
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[1908,1919]::sendMessage->func_145747_a
+Import: net.minecraft.command.CommandBase
+Import: net.minecraft.command.CommandException
+Import: net.minecraft.command.ICommandSender
+Import: net.minecraft.server.MinecraftServer
+Import: net.minecraft.util.text.TextComponentString
+Import: java.io.File
+End  Processing: exporttic/CommandExportTicTrait.java
+
+Start Processing: exporttic/ExportTic.java
+New Key: class net/minecraftforge/fml/common/Mod
+New Key: class net/minecraftforge/fml/common/Mod
+Import: net.minecraftforge.fml.common.Mod
+Import: net.minecraftforge.fml.common.event.FMLPreInitializationEvent
+Import: net.minecraftforge.fml.common.event.FMLServerStartingEvent
+Import: org.apache.logging.log4j.Logger
+End  Processing: exporttic/ExportTic.java
+
+Start Processing: exporttic/GifWriter.java
+FOUND CONSTR method exporttic/GifWriter/GifWriter ()V exporttic/GifWriter
+Import: javax.imageio.IIOImage
+Import: javax.imageio.ImageIO
+Import: javax.imageio.ImageTypeSpecifier
+Import: javax.imageio.ImageWriteParam
+Import: javax.imageio.ImageWriter
+Import: javax.imageio.metadata.IIOMetadata
+Import: javax.imageio.metadata.IIOMetadataNode
+Import: javax.imageio.stream.ImageOutputStream
+Import: java.awt.image.BufferedImage
+Import: java.awt.image.IndexColorModel
+Import: java.awt.image.WritableRaster
+Import: java.io.File
+Import: java.io.IOException
+Import: java.util.ArrayList
+Import: java.util.HashMap
+Import: java.util.LinkedHashSet
+Import: java.util.List
+Import: java.util.Map
+End  Processing: exporttic/GifWriter.java
+
+Start Processing: exporttic/LangUtil.java
+FOUND CONSTR method exporttic/LangUtil/LangUtil ()V exporttic/LangUtil
+Import: java.lang.reflect.Field
+Import: java.util.Locale
+End  Processing: exporttic/LangUtil.java
+
+Start Processing: exporttic/TextureAnimation.java
+FOUND CONSTR method exporttic/TextureAnimation/TextureAnimation ([I[I)V exporttic/TextureAnimation
+Import: com.google.gson.JsonArray
+Import: com.google.gson.JsonElement
+Import: com.google.gson.JsonObject
+Import: com.google.gson.JsonParser
+Import: java.io.ByteArrayInputStream
+Import: java.io.InputStreamReader
+Import: java.nio.charset.StandardCharsets
+Import: java.util.ArrayList
+Import: java.util.List
+End  Processing: exporttic/TextureAnimation.java
+
+Start Processing: exporttic/TextureExporter.java
+FOUND CONSTR method exporttic/TextureExporter/TextureExporter ()V exporttic/TextureExporter
+Rename method net/minecraft/item/ItemStack/isEmpty ()Z[1667,1674]::isEmpty->func_190926_b
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getIconName ()Ljava/lang/String;[2983,2994]::getIconName->func_94215_i
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getFrameCount ()I[3020,3033]::getFrameCount->func_110970_k
+Rename method net/minecraft/item/ItemStack/isEmpty ()Z[3341,3348]::isEmpty->func_190926_b
+Rename method net/minecraft/item/ItemStack/getItem ()Lnet/minecraft/item/Item;[3382,3389]::getItem->func_77973_b
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getIconName ()Ljava/lang/String;[4877,4888]::getIconName->func_94215_i
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getFrameCount ()I[4914,4927]::getFrameCount->func_110970_k
+Rename method net/minecraft/item/ItemStack/isEmpty ()Z[5239,5246]::isEmpty->func_190926_b
+Rename method net/minecraft/client/Minecraft/getMinecraft ()Lnet/minecraft/client/Minecraft;[5349,5361]::getMinecraft->func_71410_x
+Rename method net/minecraft/client/Minecraft/getRenderItem ()Lnet/minecraft/client/renderer/RenderItem;[5364,5377]::getRenderItem->func_175599_af
+Rename method net/minecraft/client/renderer/RenderItem/getItemModelWithOverrides (Lnet/minecraft/item/ItemStack;Lnet/minecraft/world/World;Lnet/minecraft/entity/EntityLivingBase;)Lnet/minecraft/client/renderer/block/model/IBakedModel;[5402,5427]::getItemModelWithOverrides->func_184393_a
+Rename method net/minecraft/client/renderer/block/model/IBakedModel/getQuads (Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/util/EnumFacing;J)Ljava/util/List;[5554,5562]::getQuads->func_188616_a
+Rename method net/minecraft/client/renderer/block/model/IBakedModel/getQuads (Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/util/EnumFacing;J)Ljava/util/List;[5802,5810]::getQuads->func_188616_a
+Rename method net/minecraft/client/renderer/block/model/BakedQuad/getSprite ()Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;[6283,6292]::getSprite->func_187508_a
+Rename method net/minecraft/client/renderer/block/model/BakedQuad/getSprite ()Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;[6341,6350]::getSprite->func_187508_a
+Rename method net/minecraft/client/renderer/block/model/IBakedModel/getParticleTexture ()Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;[6532,6550]::getParticleTexture->func_177554_e
+Rename method net/minecraft/client/renderer/block/model/IBakedModel/getParticleTexture ()Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;[6583,6601]::getParticleTexture->func_177554_e
+Rename method net/minecraft/client/Minecraft/getMinecraft ()Lnet/minecraft/client/Minecraft;[6729,6741]::getMinecraft->func_71410_x
+Rename method net/minecraft/client/renderer/color/ItemColors/colorMultiplier (Lnet/minecraft/item/ItemStack;I)I[6760,6775]::colorMultiplier->func_186728_a
+Rename method net/minecraft/client/renderer/block/model/BakedQuad/getVertexData ()[I[7213,7226]::getVertexData->func_178209_a
+FOUND CONSTR method exporttic/TextureExporter/BakedAppearance/BakedAppearance (Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;I)V exporttic/TextureExporter/BakedAppearance
+New Key: class java/util/Map
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getIconName ()Ljava/lang/String;[12248,12259]::getIconName->func_94215_i
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getIconName ()Ljava/lang/String;[12304,12315]::getIconName->func_94215_i
+Rename method net/minecraft/client/Minecraft/getMinecraft ()Lnet/minecraft/client/Minecraft;[12537,12549]::getMinecraft->func_71410_x
+Rename method net/minecraft/client/Minecraft/getTextureMapBlocks ()Lnet/minecraft/client/renderer/texture/TextureMap;[12552,12571]::getTextureMapBlocks->func_147117_R
+Rename method net/minecraft/item/ItemStack/isEmpty ()Z[15315,15322]::isEmpty->func_190926_b
+Rename method net/minecraft/item/ItemStack/isEmpty ()Z[15543,15550]::isEmpty->func_190926_b
+Rename method net/minecraft/item/ItemStack/isEmpty ()Z[16636,16643]::isEmpty->func_190926_b
+Rename method net/minecraft/item/ItemStack/getItem ()Lnet/minecraft/item/Item;[16726,16733]::getItem->func_77973_b
+Rename method net/minecraft/item/ItemStack/isEmpty ()Z[17423,17430]::isEmpty->func_190926_b
+Rename method net/minecraft/client/Minecraft/getMinecraft ()Lnet/minecraft/client/Minecraft;[17533,17545]::getMinecraft->func_71410_x
+Rename method net/minecraft/client/Minecraft/getRenderItem ()Lnet/minecraft/client/renderer/RenderItem;[17548,17561]::getRenderItem->func_175599_af
+Rename method net/minecraft/client/renderer/RenderItem/getItemModelWithOverrides (Lnet/minecraft/item/ItemStack;Lnet/minecraft/world/World;Lnet/minecraft/entity/EntityLivingBase;)Lnet/minecraft/client/renderer/block/model/IBakedModel;[17586,17611]::getItemModelWithOverrides->func_184393_a
+Rename method net/minecraft/client/Minecraft/getMinecraft ()Lnet/minecraft/client/Minecraft;[18589,18601]::getMinecraft->func_71410_x
+Rename method net/minecraft/client/Minecraft/getRenderItem ()Lnet/minecraft/client/renderer/RenderItem;[18604,18617]::getRenderItem->func_175599_af
+Rename method net/minecraft/client/renderer/RenderItem/getItemModelWithOverrides (Lnet/minecraft/item/ItemStack;Lnet/minecraft/world/World;Lnet/minecraft/entity/EntityLivingBase;)Lnet/minecraft/client/renderer/block/model/IBakedModel;[18642,18667]::getItemModelWithOverrides->func_184393_a
+Rename method net/minecraft/client/renderer/block/model/IBakedModel/getQuads (Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/util/EnumFacing;J)Ljava/util/List;[19510,19518]::getQuads->func_188616_a
+Rename method net/minecraft/client/renderer/block/model/IBakedModel/getQuads (Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/util/EnumFacing;J)Ljava/util/List;[19630,19638]::getQuads->func_188616_a
+Rename method net/minecraft/client/renderer/block/model/IBakedModel/getParticleTexture ()Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;[19718,19736]::getParticleTexture->func_177554_e
+Rename method net/minecraft/client/renderer/block/model/BakedQuad/getSprite ()Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;[20064,20073]::getSprite->func_187508_a
+Rename method net/minecraft/client/renderer/block/model/BakedQuad/getSprite ()Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;[20113,20122]::getSprite->func_187508_a
+New Key: class java/util/Map
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getIconName ()Ljava/lang/String;[22126,22137]::getIconName->func_94215_i
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getIconName ()Ljava/lang/String;[22487,22498]::getIconName->func_94215_i
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getIconName ()Ljava/lang/String;[26001,26012]::getIconName->func_94215_i
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getIconName ()Ljava/lang/String;[26305,26316]::getIconName->func_94215_i
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getIconWidth ()I[26568,26580]::getIconWidth->func_94211_a
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getIconHeight ()I[26597,26610]::getIconHeight->func_94216_b
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getIconName ()Ljava/lang/String;[26662,26673]::getIconName->func_94215_i
+Rename method net/minecraft/item/ItemStack/getItem ()Lnet/minecraft/item/Item;[26906,26913]::getItem->func_77973_b
+Rename method net/minecraft/util/ResourceLocation/getNamespace ()Ljava/lang/String;[27048,27060]::getNamespace->func_110624_b
+Rename method net/minecraft/util/ResourceLocation/getPath ()Ljava/lang/String;[27096,27103]::getPath->func_110623_a
+Rename method net/minecraft/client/Minecraft/getMinecraft ()Lnet/minecraft/client/Minecraft;[27395,27407]::getMinecraft->func_71410_x
+Rename method net/minecraft/client/Minecraft/getResourceManager ()Lnet/minecraft/client/resources/IResourceManager;[27410,27428]::getResourceManager->func_110442_L
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getIconWidth ()I[29378,29390]::getIconWidth->func_94211_a
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getIconHeight ()I[29426,29439]::getIconHeight->func_94216_b
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getFrameCount ()I[29486,29499]::getFrameCount->func_110970_k
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getFrameTextureData (I)[[I[29735,29754]::getFrameTextureData->func_147965_a
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getIconName ()Ljava/lang/String;[30983,30994]::getIconName->func_94215_i
+Rename method net/minecraft/client/Minecraft/getMinecraft ()Lnet/minecraft/client/Minecraft;[31398,31410]::getMinecraft->func_71410_x
+Rename method net/minecraft/client/Minecraft/getResourceManager ()Lnet/minecraft/client/resources/IResourceManager;[31413,31431]::getResourceManager->func_110442_L
+Rename method net/minecraft/item/ItemStack/isEmpty ()Z[34302,34309]::isEmpty->func_190926_b
+Rename method net/minecraft/client/Minecraft/getMinecraft ()Lnet/minecraft/client/Minecraft;[34909,34921]::getMinecraft->func_71410_x
+Rename method net/minecraft/client/Minecraft/getResourceManager ()Lnet/minecraft/client/resources/IResourceManager;[34924,34942]::getResourceManager->func_110442_L
+Rename method net/minecraft/client/Minecraft/getMinecraft ()Lnet/minecraft/client/Minecraft;[39618,39630]::getMinecraft->func_71410_x
+Rename method net/minecraft/client/Minecraft/getRenderItem ()Lnet/minecraft/client/renderer/RenderItem;[39633,39646]::getRenderItem->func_175599_af
+Rename method net/minecraft/client/renderer/RenderItem/getItemModelWithOverrides (Lnet/minecraft/item/ItemStack;Lnet/minecraft/world/World;Lnet/minecraft/entity/EntityLivingBase;)Lnet/minecraft/client/renderer/block/model/IBakedModel;[39671,39696]::getItemModelWithOverrides->func_184393_a
+Rename method net/minecraft/client/renderer/block/model/IBakedModel/getQuads (Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/util/EnumFacing;J)Ljava/util/List;[39823,39831]::getQuads->func_188616_a
+Rename method net/minecraft/client/renderer/block/model/BakedQuad/getSprite ()Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;[40058,40067]::getSprite->func_187508_a
+Rename method net/minecraft/client/renderer/block/model/IBakedModel/getParticleTexture ()Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;[40301,40319]::getParticleTexture->func_177554_e
+Rename method net/minecraft/client/renderer/texture/TextureAtlasSprite/getIconName ()Ljava/lang/String;[40382,40393]::getIconName->func_94215_i
+Rename method net/minecraft/client/resources/IResourceManager/getResource (Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/client/resources/IResource;[41103,41114]::getResource->func_110536_a
+Rename method net/minecraft/client/resources/IResource/getInputStream ()Ljava/io/InputStream;[41170,41184]::getInputStream->func_110527_b
+Import: net.minecraft.client.Minecraft
+Import: net.minecraft.client.renderer.block.model.BakedQuad
+Import: net.minecraft.client.renderer.block.model.IBakedModel
+Import: net.minecraft.client.renderer.texture.TextureAtlasSprite
+Import: net.minecraft.client.resources.IResource
+Import: net.minecraft.client.resources.IResourceManager
+Import: net.minecraft.item.Item
+Import: net.minecraft.item.ItemStack
+Import: net.minecraft.util.EnumFacing
+Import: net.minecraft.util.ResourceLocation
+Import: slimeknights.tconstruct.library.TinkerRegistry
+Import: slimeknights.tconstruct.library.client.CustomTextureCreator
+Import: slimeknights.tconstruct.library.materials.Material
+Import: slimeknights.tconstruct.library.tinkering.IMaterialItem
+Import: slimeknights.tconstruct.library.tinkering.PartMaterialType
+Import: slimeknights.tconstruct.library.tools.IToolPart
+Import: slimeknights.tconstruct.library.tools.ToolCore
+Import: javax.imageio.ImageIO
+Import: java.awt.image.BufferedImage
+Import: java.io.ByteArrayInputStream
+Import: java.io.ByteArrayOutputStream
+Import: java.io.File
+Import: java.io.FileOutputStream
+Import: java.io.IOException
+Import: java.io.InputStream
+Import: java.io.OutputStream
+Import: java.nio.charset.StandardCharsets
+Import: java.util.ArrayList
+Import: java.util.LinkedHashSet
+Import: java.util.List
+Import: java.util.Map
+Import: java.util.Set
+End  Processing: exporttic/TextureExporter.java
+
+Start Processing: exporttic/TicExporter.java
+FOUND CONSTR method exporttic/TicExporter/TicExporter ()V exporttic/TicExporter
+FOUND CONSTR method exporttic/TicExporter/ExportResult/ExportResult (IILjava/lang/String;Ljava/io/File;)V exporttic/TicExporter/ExportResult
+Rename method net/minecraft/util/text/translation/I18n/translateToLocal (Ljava/lang/String;)Ljava/lang/String;[9279,9295]::translateToLocal->func_74838_a
+Rename method net/minecraft/item/ItemStack/getMetadata ()I[9719,9730]::getMetadata->func_77960_j
+Rename method net/minecraft/item/ItemStack/isEmpty ()Z[12876,12883]::isEmpty->func_190926_b
+Rename method net/minecraft/item/ItemStack/getItem ()Lnet/minecraft/item/Item;[12984,12991]::getItem->func_77973_b
+Rename method net/minecraft/item/ItemStack/getItem ()Lnet/minecraft/item/Item;[13058,13065]::getItem->func_77973_b
+Import: com.google.gson.Gson
+Import: com.google.gson.GsonBuilder
+Import: com.google.gson.JsonArray
+Import: com.google.gson.JsonElement
+Import: com.google.gson.JsonObject
+Import: net.minecraft.item.ItemStack
+Import: net.minecraft.util.ResourceLocation
+Import: net.minecraftforge.fluids.Fluid
+Import: net.minecraftforge.fml.common.FMLCommonHandler
+Import: net.minecraftforge.fml.common.ModContainer
+Import: slimeknights.tconstruct.library.TinkerRegistry
+Import: slimeknights.tconstruct.library.materials.IMaterialStats
+Import: slimeknights.tconstruct.library.materials.Material
+Import: slimeknights.tconstruct.library.traits.ITrait
+Import: java.io.File
+Import: java.io.FileOutputStream
+Import: java.io.IOException
+Import: java.io.OutputStreamWriter
+Import: java.io.Writer
+Import: java.nio.charset.StandardCharsets
+Import: java.text.SimpleDateFormat
+Import: java.util.ArrayList
+Import: java.util.Collection
+Import: java.util.Date
+Import: java.util.LinkedHashMap
+Import: java.util.LinkedHashSet
+Import: java.util.List
+Import: java.util.Locale
+Import: java.util.Map
+Import: java.util.Set
+Import: java.util.function.Supplier
+End  Processing: exporttic/TicExporter.java
+
+Start Processing: exporttic/TraitExporter.java
+FOUND CONSTR method exporttic/TraitExporter/TraitExporter ()V exporttic/TraitExporter
+FOUND CONSTR method exporttic/TraitExporter/TraitResult/TraitResult (IIILjava/lang/String;Ljava/io/File;Ljava/io/File;)V exporttic/TraitExporter/TraitResult
+New Key: class java/util/Map
+New Key: class slimeknights/tconstruct/library/modifiers/ModifierAspect
+Rename method net/minecraft/item/ItemStack/isEmpty ()Z[19362,19369]::isEmpty->func_190926_b
+New Key: class java/util/Map
+Rename method net/minecraft/item/ItemStack/isEmpty ()Z[37699,37706]::isEmpty->func_190926_b
+Rename method net/minecraft/item/ItemStack/isEmpty ()Z[41206,41213]::isEmpty->func_190926_b
+Rename method net/minecraft/item/ItemStack/getItem ()Lnet/minecraft/item/Item;[41314,41321]::getItem->func_77973_b
+Rename method net/minecraft/item/ItemStack/isEmpty ()Z[41562,41569]::isEmpty->func_190926_b
+Rename method net/minecraft/item/ItemStack/getMetadata ()I[41652,41663]::getMetadata->func_77960_j
+Rename method net/minecraft/item/ItemStack/isEmpty ()Z[41849,41856]::isEmpty->func_190926_b
+Rename method net/minecraft/item/ItemStack/getDisplayName ()Ljava/lang/String;[41940,41954]::getDisplayName->func_82833_r
+Import: com.google.gson.Gson
+Import: com.google.gson.GsonBuilder
+Import: com.google.gson.JsonArray
+Import: com.google.gson.JsonObject
+Import: net.minecraft.item.ItemStack
+Import: net.minecraft.util.ResourceLocation
+Import: net.minecraftforge.fml.common.FMLCommonHandler
+Import: slimeknights.mantle.util.RecipeMatch
+Import: slimeknights.tconstruct.library.TinkerRegistry
+Import: slimeknights.tconstruct.library.materials.Material
+Import: slimeknights.tconstruct.library.modifiers.IModifier
+Import: slimeknights.tconstruct.library.modifiers.ModifierAspect
+Import: slimeknights.tconstruct.library.traits.ITrait
+Import: slimeknights.tconstruct.library.tools.ToolCore
+Import: slimeknights.tconstruct.library.tools.ranged.BowCore
+Import: slimeknights.tconstruct.library.tools.ranged.ProjectileCore
+Import: java.io.File
+Import: java.io.ByteArrayOutputStream
+Import: java.io.FileOutputStream
+Import: java.io.InputStream
+Import: java.io.IOException
+Import: java.io.OutputStreamWriter
+Import: java.io.Writer
+Import: java.lang.reflect.Field
+Import: java.lang.reflect.Method
+Import: java.lang.reflect.Modifier
+Import: java.nio.charset.StandardCharsets
+Import: java.text.SimpleDateFormat
+Import: java.util.ArrayList
+Import: java.util.Collection
+Import: java.util.Collections
+Import: java.util.Comparator
+Import: java.util.Date
+Import: java.util.HashMap
+Import: java.util.HashSet
+Import: java.util.LinkedHashMap
+Import: java.util.LinkedHashSet
+Import: java.util.List
+Import: java.util.Locale
+Import: java.util.Map
+Import: java.util.Set
+End  Processing: exporttic/TraitExporter.java
+

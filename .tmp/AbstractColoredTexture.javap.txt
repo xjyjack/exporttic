@@ -1,0 +1,242 @@
+Compiled from "AbstractColoredTexture.java"
+public abstract class slimeknights.tconstruct.library.client.texture.AbstractColoredTexture extends slimeknights.tconstruct.library.client.texture.TinkerTexture {
+  private net.minecraft.util.ResourceLocation backupTextureLocation;
+
+  protected slimeknights.tconstruct.library.client.texture.AbstractColoredTexture(net.minecraft.util.ResourceLocation, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: invokespecial #12                 // Method slimeknights/tconstruct/library/client/texture/TinkerTexture."<init>":(Ljava/lang/String;)V
+       5: aload_0
+       6: aload_1
+       7: putfield      #14                 // Field backupTextureLocation:Lnet/minecraft/util/ResourceLocation;
+      10: return
+
+  public java.util.Collection<net.minecraft.util.ResourceLocation> getDependencies();
+    Code:
+       0: aload_0
+       1: getfield      #14                 // Field backupTextureLocation:Lnet/minecraft/util/ResourceLocation;
+       4: invokestatic  #28                 // Method com/google/common/collect/ImmutableList.of:(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList;
+       7: areturn
+
+  public boolean hasCustomLoader(net.minecraft.client.resources.IResourceManager, net.minecraft.util.ResourceLocation);
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public boolean load(net.minecraft.client.resources.IResourceManager, net.minecraft.util.ResourceLocation, java.util.function.Function<net.minecraft.util.ResourceLocation, net.minecraft.client.renderer.texture.TextureAtlasSprite>);
+    Code:
+       0: aload_0
+       1: invokestatic  #42                 // Method com/google/common/collect/Lists.newArrayList:()Ljava/util/ArrayList;
+       4: putfield      #46                 // Field field_110976_a:Ljava/util/List;
+       7: aload_0
+       8: iconst_0
+       9: putfield      #50                 // Field field_110973_g:I
+      12: aload_0
+      13: iconst_0
+      14: putfield      #53                 // Field field_110983_h:I
+      17: aload_3
+      18: aload_0
+      19: getfield      #14                 // Field backupTextureLocation:Lnet/minecraft/util/ResourceLocation;
+      22: invokeinterface #59,  2           // InterfaceMethod java/util/function/Function.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+      27: checkcast     #61                 // class net/minecraft/client/renderer/texture/TextureAtlasSprite
+      30: astore        4
+      32: aload         4
+      34: ifnull        45
+      37: aload         4
+      39: invokevirtual #65                 // Method net/minecraft/client/renderer/texture/TextureAtlasSprite.func_110970_k:()I
+      42: ifgt          57
+      45: aload_0
+      46: iconst_1
+      47: putfield      #68                 // Field field_130223_c:I
+      50: aload_0
+      51: iconst_1
+      52: putfield      #71                 // Field field_130224_d:I
+      55: iconst_0
+      56: ireturn
+      57: aload_0
+      58: aload         4
+      60: invokevirtual #75                 // Method func_94217_a:(Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;)V
+      63: aload         4
+      65: iconst_0
+      66: invokevirtual #79                 // Method net/minecraft/client/renderer/texture/TextureAtlasSprite.func_147965_a:(I)[[I
+      69: astore        6
+      71: aload         6
+      73: arraylength
+      74: anewarray     #81                 // class "[I"
+      77: astore        5
+      79: aload         5
+      81: iconst_0
+      82: aload         6
+      84: iconst_0
+      85: aaload
+      86: aload         6
+      88: iconst_0
+      89: aaload
+      90: arraylength
+      91: invokestatic  #87                 // Method java/util/Arrays.copyOf:([II)[I
+      94: aastore
+      95: aload_0
+      96: aload         5
+      98: iconst_0
+      99: aaload
+     100: invokevirtual #91                 // Method processData:([I)V
+     103: aload_0
+     104: getfield      #46                 // Field field_110976_a:Ljava/util/List;
+     107: invokeinterface #97,  1           // InterfaceMethod java/util/List.isEmpty:()Z
+     112: ifeq          127
+     115: aload_0
+     116: getfield      #46                 // Field field_110976_a:Ljava/util/List;
+     119: aload         5
+     121: invokeinterface #101,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     126: pop
+     127: iconst_0
+     128: ireturn
+
+  protected void processData(int[]);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #115                // Method preProcess:([I)V
+       5: iconst_0
+       6: istore_2
+       7: iload_2
+       8: aload_1
+       9: arraylength
+      10: if_icmpge     30
+      13: aload_1
+      14: iload_2
+      15: aload_0
+      16: aload_1
+      17: iload_2
+      18: iaload
+      19: iload_2
+      20: invokevirtual #119                // Method colorPixel:(II)I
+      23: iastore
+      24: iinc          2, 1
+      27: goto          7
+      30: aload_0
+      31: aload_1
+      32: invokevirtual #122                // Method postProcess:([I)V
+      35: goto          70
+      38: astore_2
+      39: new           #124                // class slimeknights/tconstruct/library/TinkerAPIException
+      42: dup
+      43: new           #126                // class java/lang/StringBuilder
+      46: dup
+      47: invokespecial #129                // Method java/lang/StringBuilder."<init>":()V
+      50: ldc           #131                // String Error occured while processing:
+      52: invokevirtual #135                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      55: aload_0
+      56: invokevirtual #139                // Method func_94215_i:()Ljava/lang/String;
+      59: invokevirtual #135                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      62: invokevirtual #142                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      65: aload_2
+      66: invokespecial #145                // Method slimeknights/tconstruct/library/TinkerAPIException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+      69: athrow
+      70: return
+    Exception table:
+       from    to  target type
+           0    35    38   Class java/lang/Exception
+
+  protected void preProcess(int[]);
+    Code:
+       0: return
+
+  protected void postProcess(int[]);
+    Code:
+       0: return
+
+  protected abstract int colorPixel(int, int);
+
+  public static int getPerceptualBrightness(int);
+    Code:
+       0: iload_0
+       1: invokestatic  #155                // Method slimeknights/tconstruct/library/client/RenderUtil.red:(I)I
+       4: i2d
+       5: ldc2_w        #156                // double 255.0d
+       8: ddiv
+       9: dstore_1
+      10: iload_0
+      11: invokestatic  #160                // Method slimeknights/tconstruct/library/client/RenderUtil.green:(I)I
+      14: i2d
+      15: ldc2_w        #156                // double 255.0d
+      18: ddiv
+      19: dstore_3
+      20: iload_0
+      21: invokestatic  #163                // Method slimeknights/tconstruct/library/client/RenderUtil.blue:(I)I
+      24: i2d
+      25: ldc2_w        #156                // double 255.0d
+      28: ddiv
+      29: dstore        5
+      31: dload_1
+      32: dload_3
+      33: dload         5
+      35: invokestatic  #166                // Method getPerceptualBrightness:(DDD)I
+      38: ireturn
+
+  public static int getPerceptualBrightness(double, double, double);
+    Code:
+       0: ldc2_w        #172                // double 0.241d
+       3: dload_0
+       4: dmul
+       5: dload_0
+       6: dmul
+       7: ldc2_w        #174                // double 0.691d
+      10: dload_2
+      11: dmul
+      12: dload_2
+      13: dmul
+      14: dadd
+      15: ldc2_w        #176                // double 0.068d
+      18: dload         4
+      20: dmul
+      21: dload         4
+      23: dmul
+      24: dadd
+      25: invokestatic  #183                // Method java/lang/Math.sqrt:(D)D
+      28: dstore        6
+      30: dload         6
+      32: ldc2_w        #156                // double 255.0d
+      35: dmul
+      36: d2i
+      37: ireturn
+
+  protected static int mult(int, int);
+    Code:
+       0: iload_0
+       1: i2f
+       2: iload_1
+       3: i2f
+       4: ldc           #186                // float 255.0f
+       6: fdiv
+       7: fmul
+       8: f2i
+       9: ireturn
+
+  protected int getX(int);
+    Code:
+       0: iload_1
+       1: aload_0
+       2: getfield      #68                 // Field field_130223_c:I
+       5: irem
+       6: ireturn
+
+  protected int getY(int);
+    Code:
+       0: iload_1
+       1: aload_0
+       2: getfield      #68                 // Field field_130223_c:I
+       5: idiv
+       6: ireturn
+
+  protected int coord(int, int);
+    Code:
+       0: iload_2
+       1: aload_0
+       2: getfield      #68                 // Field field_130223_c:I
+       5: imul
+       6: iload_1
+       7: iadd
+       8: ireturn
+}

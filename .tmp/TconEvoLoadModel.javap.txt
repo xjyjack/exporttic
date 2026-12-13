@@ -1,0 +1,181 @@
+Compiled from "TransformCustomMaterialRender.java"
+class xyz.phanta.tconevo.coremod.transform.TransformCustomMaterialRender$MethodTransformerLoadModel extends org.objectweb.asm.MethodVisitor {
+  private final boolean renderHalo;
+
+  private boolean dropDup;
+
+  xyz.phanta.tconevo.coremod.transform.TransformCustomMaterialRender$MethodTransformerLoadModel(int, org.objectweb.asm.MethodVisitor, boolean);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: aload_2
+       3: invokespecial #16                 // Method org/objectweb/asm/MethodVisitor."<init>":(ILorg/objectweb/asm/MethodVisitor;)V
+       6: aload_0
+       7: iconst_0
+       8: putfield      #18                 // Field dropDup:Z
+      11: aload_0
+      12: iload_3
+      13: putfield      #20                 // Field renderHalo:Z
+      16: return
+
+  public void visitTypeInsn(int, java.lang.String);
+    Code:
+       0: iload_1
+       1: sipush        187
+       4: if_icmpne     33
+       7: aload_2
+       8: ldc           #30                 // String slimeknights/tconstruct/library/client/model/MaterialModel
+      10: invokevirtual #36                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      13: ifne          25
+      16: aload_2
+      17: ldc           #38                 // String slimeknights/tconstruct/library/client/model/ToolModel
+      19: invokevirtual #36                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      22: ifeq          33
+      25: aload_0
+      26: iconst_1
+      27: putfield      #18                 // Field dropDup:Z
+      30: goto          39
+      33: aload_0
+      34: iload_1
+      35: aload_2
+      36: invokespecial #40                 // Method org/objectweb/asm/MethodVisitor.visitTypeInsn:(ILjava/lang/String;)V
+      39: return
+
+  public void visitInsn(int);
+    Code:
+       0: aload_0
+       1: getfield      #18                 // Field dropDup:Z
+       4: ifeq          21
+       7: iload_1
+       8: bipush        89
+      10: if_icmpne     21
+      13: aload_0
+      14: iconst_0
+      15: putfield      #18                 // Field dropDup:Z
+      18: goto          26
+      21: aload_0
+      22: iload_1
+      23: invokespecial #47                 // Method org/objectweb/asm/MethodVisitor.visitInsn:(I)V
+      26: return
+
+  public void visitLineNumber(int, org.objectweb.asm.Label);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: aload_2
+       3: invokespecial #51                 // Method org/objectweb/asm/MethodVisitor.visitLineNumber:(ILorg/objectweb/asm/Label;)V
+       6: aload_0
+       7: iconst_0
+       8: putfield      #18                 // Field dropDup:Z
+      11: return
+
+  public void visitMethodInsn(int, java.lang.String, java.lang.String, java.lang.String, boolean);
+    Code:
+       0: iload_1
+       1: sipush        183
+       4: if_icmpne     267
+       7: aload_3
+       8: ldc           #57                 // String <init>
+      10: invokevirtual #36                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      13: ifeq          267
+      16: aload_2
+      17: astore        6
+      19: iconst_m1
+      20: istore        7
+      22: aload         6
+      24: invokevirtual #61                 // Method java/lang/String.hashCode:()I
+      27: lookupswitch  { // 2
+           -1884586218: 68
+            1955498599: 52
+               default: 81
+          }
+      52: aload         6
+      54: ldc           #30                 // String slimeknights/tconstruct/library/client/model/MaterialModel
+      56: invokevirtual #36                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      59: ifeq          81
+      62: iconst_0
+      63: istore        7
+      65: goto          81
+      68: aload         6
+      70: ldc           #38                 // String slimeknights/tconstruct/library/client/model/ToolModel
+      72: invokevirtual #36                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      75: ifeq          81
+      78: iconst_1
+      79: istore        7
+      81: iload         7
+      83: lookupswitch  { // 2
+                     0: 108
+                     1: 252
+               default: 267
+          }
+     108: aload_0
+     109: aload_0
+     110: getfield      #20                 // Field renderHalo:Z
+     113: ifeq          120
+     116: iconst_4
+     117: goto          121
+     120: iconst_3
+     121: invokespecial #47                 // Method org/objectweb/asm/MethodVisitor.visitInsn:(I)V
+     124: aload         4
+     126: astore        8
+     128: iconst_m1
+     129: istore        9
+     131: aload         8
+     133: invokevirtual #61                 // Method java/lang/String.hashCode:()I
+     136: lookupswitch  { // 2
+            1302586413: 164
+            1951001933: 180
+               default: 193
+          }
+     164: aload         8
+     166: ldc           #63                 // String (Lcom/google/common/collect/ImmutableList;)V
+     168: invokevirtual #36                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     171: ifeq          193
+     174: iconst_0
+     175: istore        9
+     177: goto          193
+     180: aload         8
+     182: ldc           #65                 // String (Lcom/google/common/collect/ImmutableList;II)V
+     184: invokevirtual #36                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     187: ifeq          193
+     190: iconst_1
+     191: istore        9
+     193: iload         9
+     195: lookupswitch  { // 2
+                     0: 220
+                     1: 237
+               default: 251
+          }
+     220: aload_0
+     221: sipush        184
+     224: ldc           #67                 // String xyz/phanta/tconevo/client/handler/CustomModelRenderCoreHooks
+     226: ldc           #69                 // String createMaterialModel
+     228: ldc           #71                 // String (Lcom/google/common/collect/ImmutableList;Z)Lslimeknights/tconstruct/library/client/model/MaterialModel;
+     230: iconst_0
+     231: invokespecial #73                 // Method org/objectweb/asm/MethodVisitor.visitMethodInsn:(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+     234: goto          251
+     237: aload_0
+     238: sipush        184
+     241: ldc           #67                 // String xyz/phanta/tconevo/client/handler/CustomModelRenderCoreHooks
+     243: ldc           #69                 // String createMaterialModel
+     245: ldc           #75                 // String (Lcom/google/common/collect/ImmutableList;IIZ)Lslimeknights/tconstruct/library/client/model/MaterialModel;
+     247: iconst_0
+     248: invokespecial #73                 // Method org/objectweb/asm/MethodVisitor.visitMethodInsn:(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+     251: return
+     252: aload_0
+     253: sipush        184
+     256: ldc           #67                 // String xyz/phanta/tconevo/client/handler/CustomModelRenderCoreHooks
+     258: ldc           #77                 // String createToolModel
+     260: ldc           #79                 // String (Lcom/google/common/collect/ImmutableList;Ljava/util/List;Ljava/util/List;[Ljava/lang/Float;Lslimeknights/tconstruct/library/client/model/ModifierModel;Lcom/google/common/collect/ImmutableMap;Lcom/google/common/collect/ImmutableList;Lslimeknights/tconstruct/library/client/model/format/AmmoPosition;)Lslimeknights/tconstruct/library/client/model/ToolModel;
+     262: iconst_0
+     263: invokespecial #73                 // Method org/objectweb/asm/MethodVisitor.visitMethodInsn:(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+     266: return
+     267: aload_0
+     268: iload_1
+     269: aload_2
+     270: aload_3
+     271: aload         4
+     273: iload         5
+     275: invokespecial #73                 // Method org/objectweb/asm/MethodVisitor.visitMethodInsn:(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+     278: return
+}

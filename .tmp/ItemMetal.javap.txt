@@ -1,0 +1,98 @@
+Compiled from "ItemMetal.java"
+public class xyz.phanta.tconevo.item.ItemMetal extends io.github.phantamanta44.libnine.item.L9ItemSubs implements io.github.phantamanta44.libnine.client.model.ParameterizedItemModel$IParamaterized {
+  public xyz.phanta.tconevo.item.ItemMetal();
+    Code:
+       0: aload_0
+       1: ldc           #23                 // String metal
+       3: getstatic     #27                 // Field xyz/phanta/tconevo/item/ItemMetal$Type.VALUES:[Lxyz/phanta/tconevo/item/ItemMetal$Type;
+       6: arraylength
+       7: getstatic     #30                 // Field xyz/phanta/tconevo/item/ItemMetal$Form.VALUES:[Lxyz/phanta/tconevo/item/ItemMetal$Form;
+      10: arraylength
+      11: imul
+      12: invokespecial #33                 // Method io/github/phantamanta44/libnine/item/L9ItemSubs."<init>":(Ljava/lang/String;I)V
+      15: return
+
+  public void func_150895_a(net.minecraft.creativetab.CreativeTabs, net.minecraft.util.NonNullList<net.minecraft.item.ItemStack>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #42                 // Method func_194125_a:(Lnet/minecraft/creativetab/CreativeTabs;)Z
+       5: ifeq          93
+       8: getstatic     #27                 // Field xyz/phanta/tconevo/item/ItemMetal$Type.VALUES:[Lxyz/phanta/tconevo/item/ItemMetal$Type;
+      11: astore_3
+      12: aload_3
+      13: arraylength
+      14: istore        4
+      16: iconst_0
+      17: istore        5
+      19: iload         5
+      21: iload         4
+      23: if_icmpge     93
+      26: aload_3
+      27: iload         5
+      29: aaload
+      30: astore        6
+      32: aload         6
+      34: invokevirtual #47                 // Method xyz/phanta/tconevo/item/ItemMetal$Type.isEnabled:()Z
+      37: ifeq          87
+      40: getstatic     #30                 // Field xyz/phanta/tconevo/item/ItemMetal$Form.VALUES:[Lxyz/phanta/tconevo/item/ItemMetal$Form;
+      43: astore        7
+      45: aload         7
+      47: arraylength
+      48: istore        8
+      50: iconst_0
+      51: istore        9
+      53: iload         9
+      55: iload         8
+      57: if_icmpge     87
+      60: aload         7
+      62: iload         9
+      64: aaload
+      65: astore        10
+      67: aload_2
+      68: aload_0
+      69: aload         6
+      71: aload         10
+      73: iconst_1
+      74: invokevirtual #56                 // Method newStack:(Lxyz/phanta/tconevo/item/ItemMetal$Type;Lxyz/phanta/tconevo/item/ItemMetal$Form;I)Lnet/minecraft/item/ItemStack;
+      77: invokevirtual #60                 // Method net/minecraft/util/NonNullList.add:(Ljava/lang/Object;)Z
+      80: pop
+      81: iinc          9, 1
+      84: goto          53
+      87: iinc          5, 1
+      90: goto          19
+      93: return
+
+  public void getModelMutations(net.minecraft.item.ItemStack, io.github.phantamanta44.libnine.client.model.ParameterizedItemModel$Mutation);
+    Code:
+       0: aload_2
+       1: ldc           #72                 // String type
+       3: aload_1
+       4: invokestatic  #76                 // Method xyz/phanta/tconevo/item/ItemMetal$Type.getForStack:(Lnet/minecraft/item/ItemStack;)Lxyz/phanta/tconevo/item/ItemMetal$Type;
+       7: invokevirtual #80                 // Method xyz/phanta/tconevo/item/ItemMetal$Type.name:()Ljava/lang/String;
+      10: invokevirtual #84                 // Method io/github/phantamanta44/libnine/client/model/ParameterizedItemModel$Mutation.mutate:(Ljava/lang/String;Ljava/lang/String;)Lio/github/phantamanta44/libnine/client/model/ParameterizedItemModel$Mutation;
+      13: ldc           #85                 // String form
+      15: aload_1
+      16: invokestatic  #88                 // Method xyz/phanta/tconevo/item/ItemMetal$Form.getForStack:(Lnet/minecraft/item/ItemStack;)Lxyz/phanta/tconevo/item/ItemMetal$Form;
+      19: invokevirtual #89                 // Method xyz/phanta/tconevo/item/ItemMetal$Form.name:()Ljava/lang/String;
+      22: invokevirtual #84                 // Method io/github/phantamanta44/libnine/client/model/ParameterizedItemModel$Mutation.mutate:(Ljava/lang/String;Ljava/lang/String;)Lio/github/phantamanta44/libnine/client/model/ParameterizedItemModel$Mutation;
+      25: pop
+      26: return
+
+  public net.minecraft.item.ItemStack newStack(xyz.phanta.tconevo.item.ItemMetal$Type, xyz.phanta.tconevo.item.ItemMetal$Form, int);
+    Code:
+       0: new           #95                 // class net/minecraft/item/ItemStack
+       3: dup
+       4: aload_0
+       5: iload_3
+       6: aload_1
+       7: invokevirtual #99                 // Method xyz/phanta/tconevo/item/ItemMetal$Type.ordinal:()I
+      10: getstatic     #30                 // Field xyz/phanta/tconevo/item/ItemMetal$Form.VALUES:[Lxyz/phanta/tconevo/item/ItemMetal$Form;
+      13: arraylength
+      14: imul
+      15: aload_2
+      16: invokevirtual #100                // Method xyz/phanta/tconevo/item/ItemMetal$Form.ordinal:()I
+      19: iadd
+      20: invokespecial #103                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;II)V
+      23: areturn
+}

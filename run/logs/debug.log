@@ -1,0 +1,1000 @@
+[21:59:05] [main/DEBUG] [FML]: Instantiating coremod class FMLCorePlugininecraftFormatting
+[21:59:05] [main/INFO] [FML]: Ignoring missing certificate for coremod FMLCorePlugin (net.minecraftforge.fml.relauncher.FMLCorePlugin), we are in deobf and it's a forge core plugininecraftFormatting
+[21:59:05] [main/DEBUG] [FML]: Added access transformer class net.minecraftforge.fml.common.asm.transformers.AccessTransformer to enqueued access transformersinecraftFormatting
+[21:59:05] [main/DEBUG] [FML]: Enqueued coremod FMLCorePlugininecraftFormatting
+[21:59:05] [main/DEBUG] [FML]: Instantiating coremod class FMLForgePlugininecraftFormatting
+[21:59:05] [main/INFO] [FML]: Ignoring missing certificate for coremod FMLForgePlugin (net.minecraftforge.classloading.FMLForgePlugin), we are in deobf and it's a forge core plugininecraftFormatting
+[21:59:05] [main/DEBUG] [FML]: Enqueued coremod FMLForgePlugininecraftFormatting
+[21:59:05] [main/DEBUG] [FML]: All fundamental core mods are successfully locatedinecraftFormatting
+[21:59:05] [main/DEBUG] [FML]: Discovering coremodsinecraftFormatting
+[21:59:05] [main/INFO] [FML]: Searching D:\document\extra\exporttic\run\.\mods for modsinecraftFormatting
+[21:59:05] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.gradle.tweakers.CoremodTweakerinecraftFormatting
+[21:59:05] [main/INFO] [GradleStart]: Injecting location in coremod net.minecraftforge.fml.relauncher.FMLCorePlugininecraftFormatting
+[21:59:05] [main/INFO] [GradleStart]: Injecting location in coremod net.minecraftforge.classloading.FMLForgePlugininecraftFormatting
+[21:59:05] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweakerinecraftFormatting
+[21:59:05] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLDeobfTweakerinecraftFormatting
+[21:59:05] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.gradle.tweakers.AccessTransformerTweakerinecraftFormatting
+[21:59:05] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweakerinecraftFormatting
+[21:59:05] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweakerinecraftFormatting
+[21:59:05] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapperinecraftFormatting
+[21:59:05] [main/DEBUG] [FML]: Injecting coremod FMLCorePlugin \{net.minecraftforge.fml.relauncher.FMLCorePlugin\} class transformersinecraftFormatting
+[21:59:05] [main/TRACE] [FML]: Registering transformer net.minecraftforge.fml.common.asm.transformers.SideTransformerinecraftFormatting
+[21:59:05] [main/TRACE] [FML]: Registering transformer net.minecraftforge.fml.common.asm.transformers.EventSubscriptionTransformerinecraftFormatting
+[21:59:05] [main/TRACE] [FML]: Registering transformer net.minecraftforge.fml.common.asm.transformers.EventSubscriberTransformerinecraftFormatting
+[21:59:05] [main/TRACE] [FML]: Registering transformer net.minecraftforge.fml.common.asm.transformers.SoundEngineFixTransformerinecraftFormatting
+[21:59:05] [main/DEBUG] [FML]: Injection completeinecraftFormatting
+[21:59:05] [main/DEBUG] [FML]: Running coremod plugin for FMLCorePlugin \{net.minecraftforge.fml.relauncher.FMLCorePlugin\}inecraftFormatting
+[21:59:05] [main/DEBUG] [FML]: Running coremod plugin FMLCorePlugininecraftFormatting
+[21:59:05] [main/DEBUG] [FML]: Loading deobfuscation resource C:\Users\xjyjack\.gradle\caches\minecraft\de\oceanlabs\mcp\mcp_stable\39\1.12.2\srgs\srg-mcp.srg with 36076 recordsinecraftFormatting
+[21:59:06] [main/ERROR] [FML]: FML appears to be missing any signature data. This is not a good thinginecraftFormatting
+[21:59:06] [main/DEBUG] [FML]: Coremod plugin class FMLCorePlugin run successfullyinecraftFormatting
+[21:59:06] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapperinecraftFormatting
+[21:59:06] [main/DEBUG] [FML]: Injecting coremod FMLForgePlugin \{net.minecraftforge.classloading.FMLForgePlugin\} class transformersinecraftFormatting
+[21:59:06] [main/DEBUG] [FML]: Injection completeinecraftFormatting
+[21:59:06] [main/DEBUG] [FML]: Running coremod plugin for FMLForgePlugin \{net.minecraftforge.classloading.FMLForgePlugin\}inecraftFormatting
+[21:59:06] [main/DEBUG] [FML]: Running coremod plugin FMLForgePlugininecraftFormatting
+[21:59:06] [main/DEBUG] [FML]: Coremod plugin class FMLForgePlugin run successfullyinecraftFormatting
+[21:59:06] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLDeobfTweakerinecraftFormatting
+[21:59:06] [main/DEBUG] [FML]: Loaded 215 rules from AccessTransformer config file forge_at.cfginecraftFormatting
+[21:59:06] [main/DEBUG] [FML]: Loaded 39 rules from AccessTransformer mod jar file C:\Users\xjyjack\.gradle\caches\minecraft\deobfedDeps\deobf\curse\maven\tinkers-antique-1242239\8089154\tinkers-antique-1242239-8089154.jar!META-INF/tconstruct_at.cfg
+inecraftFormatting
+[21:59:06] [main/DEBUG] [FML]: Loaded 8 rules from AccessTransformer mod jar file C:\Users\xjyjack\.gradle\caches\minecraft\deobfedDeps\deobf\curse\maven\mantle-74924\2713386\mantle-74924-2713386.jar!META-INF/mantle_at.cfg
+inecraftFormatting
+[21:59:06] [main/DEBUG] [FML]: Validating minecraftinecraftFormatting
+[21:59:06] [main/DEBUG] [FML]: Minecraft validated, launching...inecraftFormatting
+[21:59:06] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.gradle.tweakers.AccessTransformerTweakerinecraftFormatting
+[21:59:06] [main/DEBUG] [GradleStart]: Reading CSV file: C:\Users\xjyjack\.gradle\caches\minecraft\de\oceanlabs\mcp\mcp_stable\39\fields.csvinecraftFormatting
+[21:59:06] [main/DEBUG] [GradleStart]: Reading CSV file: C:\Users\xjyjack\.gradle\caches\minecraft\de\oceanlabs\mcp\mcp_stable\39\methods.csvinecraftFormatting
+[21:59:06] [main/INFO] [GradleStart]: Remapping AccessTransformer rules...inecraftFormatting
+[21:59:06] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.TerminalTweakerinecraftFormatting
+[21:59:06] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.TerminalTweakerinecraftFormatting
+[21:59:06] [main/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.client.main.Main}inecraftFormatting
+[21:59:08] [Client thread/INFO] [net.minecraft.client.Minecraft]: Setting user: Player959inecraftFormatting
+[21:59:10] [Client thread/DEBUG] [FML]: Creating vanilla freeze snapshotinecraftFormatting
+[21:59:10] [Client thread/DEBUG] [FML]: Vanilla freeze snapshot createdinecraftFormatting
+[21:59:10] [Client thread/WARN] [net.minecraft.client.settings.GameSettings]: Skipping bad option: lastServer:inecraftFormatting
+[21:59:10] [Client thread/INFO] [net.minecraft.client.Minecraft]: LWJGL Version: 2.9.4inecraftFormatting
+[21:59:12] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - LanguageManager took 0.002sinecraftFormatting
+[21:59:12] [Client thread/INFO] [FML]: -- System Details --
+Details:
+	Minecraft Version: 1.12.2
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 1.8.0_503, Oracle Corporation
+	Java VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode), Oracle Corporation
+	Memory: 251415552 bytes (239 MB) / 578813952 bytes (552 MB) up to 3307208704 bytes (3154 MB)
+	JVM Flags: 0 total; 
+	IntCache: cache: 0, tcache: 0, allocated: 0, tallocated: 0
+	FML: 
+	Loaded coremods (and transformers): 
+	GL info: ' Vendor: 'NVIDIA Corporation' Version: '4.6.0 NVIDIA 526.56' Renderer: 'NVIDIA GeForce RTX 3050 Laptop GPU/PCIe/SSE2'inecraftFormatting
+[21:59:12] [Client thread/INFO] [FML]: MinecraftForge v14.23.5.2847 InitializedinecraftFormatting
+[21:59:12] [Client thread/INFO] [FML]: Starts to replace vanilla recipe ingredients with ore ingredients.inecraftFormatting
+[21:59:12] [Client thread/INFO] [FML]: Invalid recipe found with multiple oredict ingredients in the same ingredient...inecraftFormatting
+[21:59:12] [Client thread/INFO] [FML]: Replaced 1227 ore ingredientsinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: File D:\document\extra\exporttic\run\config\injectedDependencies.json not found. No dependencies injectedinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Building injected Mod Containers [net.minecraftforge.fml.common.FMLContainer, net.minecraftforge.common.ForgeModContainer]inecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Attempting to load mods contained in the minecraft jar file and associated classesinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Found a minecraft related file at C:\Users\xjyjack\.gradle\caches\minecraft\deobfedDeps\compileDummy.jar, examining for mod candidatesinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Found a minecraft related file at C:\Users\xjyjack\.gradle\caches\minecraft\deobfedDeps\providedDummy.jar, examining for mod candidatesinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Found a minecraft related file at C:\Users\xjyjack\.gradle\caches\minecraft\deobfedDeps\deobf\curse\maven\tinkers-antique-1242239\8089154\tinkers-antique-1242239-8089154.jar, examining for mod candidatesinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Found a minecraft related file at C:\Users\xjyjack\.gradle\caches\minecraft\deobfedDeps\deobf\curse\maven\mantle-74924\2713386\mantle-74924-2713386.jar, examining for mod candidatesinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Found a minecraft related file at C:\Users\xjyjack\.gradle\caches\minecraft\net\minecraftforge\forge\1.12.2-14.23.5.2847\stable\39\forgeBin-1.12.2-14.23.5.2847.jar, examining for mod candidatesinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\com.mojang\authlib\1.5.25\9834cdf236c22e84b946bba989e2f94ef5897c3c\authlib-1.5.25.jarinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Found a minecraft related file at C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\com.google.code.findbugs\jsr305\3.0.1\f7be08ec23c21485b9b5a1cf1654c2ec8c58168d\jsr305-3.0.1.jar, examining for mod candidatesinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Found a minecraft related file at C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\com.mojang\patchy\1.3.9\eb8bb7b66fa0e2152b1b40b3856e82f7619439ee\patchy-1.3.9.jar, examining for mod candidatesinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\oshi-project\oshi-core\1.1\9ddf7b048a8d701be231c0f4f95fd986198fd2d8\oshi-core-1.1.jarinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Found a minecraft related file at C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\com.mojang\text2speech\1.10.3\48fd510879dff266c3815947de66e3d4809f8668\text2speech-1.10.3.jar, examining for mod candidatesinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Found a minecraft related file at C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\ca.weblite\java-objc-bridge\1.0.0\6ef160c3133a78de015830860197602ca1c855d3\java-objc-bridge-1.0.0.jar, examining for mod candidatesinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\net.java.dev.jna\jna\4.4.0\cb208278274bf12ebdb56c61bd7407e6f774d65a\jna-4.4.0.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\net.java.dev.jna\platform\3.4.0\e3f70017be8100d3d6923f50b3d2ee17714e9c13\platform-3.4.0.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\com.ibm.icu\icu4j-core-mojang\51.2\63d216a9311cca6be337c1e458e587f99d382b84\icu4j-core-mojang-51.2.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\net.minecraft\launchwrapper\1.12\111e7bea9c968cdb3d06ef4632bf7ff0824d0f36\launchwrapper-1.12.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\net.sf.jopt-simple\jopt-simple\5.0.3\cdd846cfc4e0f7eefafc02c0f5dce32b9303aa2a\jopt-simple-5.0.3.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\io.netty\netty-all\4.1.9.Final\97860965d6a0a6b98e7f569f3f966727b8db75\netty-all-4.1.9.Final.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\com.google.guava\guava\21.0\3a3d111be1be1b745edfa7d91678a12d7ed38709\guava-21.0.jarinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Found a minecraft related file at C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.apache.maven\maven-artifact\3.5.3\7dc72b6d6d8a6dced3d294ed54c2cc3515ade9f4\maven-artifact-3.5.3.jar, examining for mod candidatesinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.apache.commons\commons-lang3\3.5\6c6c702c89bfff3cd9e80b04d668c5e190d588c6\commons-lang3-3.5.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\commons-io\commons-io\2.5\2852e6e05fbb95076fc091f6d1780f1f8fe35e0f\commons-io-2.5.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\com.mojang\realms\1.10.22\bd0dccebdf3744c75f1ca20063f16e8f7d5e663f\realms-1.10.22.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.apache.httpcomponents\httpclient\4.3.3\18f4247ff4572a074444572cee34647c43e7c9c7\httpclient-4.3.3.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\commons-codec\commons-codec\1.10\4b95f4897fa13f2cd904aee711aeafc0c5295cd8\commons-codec-1.10.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\com.paulscode\librarylwjglopenal\20100824\73e80d0794c39665aec3f62eee88ca91676674ef\librarylwjglopenal-20100824.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.lwjgl.lwjgl\lwjgl_util\2.9.4-nightly-20150209\d51a7c040a721d13efdfbd34f8b257b2df882ad0\lwjgl_util-2.9.4-nightly-20150209.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.lwjgl.lwjgl\lwjgl\2.9.4-nightly-20150209\697517568c68e78ae0b4544145af031c81082dfe\lwjgl-2.9.4-nightly-20150209.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\net.java.jinput\jinput\2.0.5\39c7796b469a600f72380316f6b1f11db6c2c7c4\jinput-2.0.5.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\net.java.jutils\jutils\1.0.0\e12fe1fda814bd348c1579329c86943d2cd3c6a6\jutils-1.0.0.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\com.google.code.gson\gson\2.8.0\c4ba5371a29ac9b2ad6129b1d39ea38750043eff\gson-2.8.0.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.apache.commons\commons-compress\1.8.1\a698750c16740fd5b3871425f4cb3bbaa87f529d\commons-compress-1.8.1.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\commons-logging\commons-logging\1.1.3\f6f66e966c70a83ffbdb6f17a0919eaf7c8aca7f\commons-logging-1.1.3.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.apache.httpcomponents\httpcore\4.3.2\31fbbff1ddbf98f3aa7377c94d33b0447c646b6e\httpcore-4.3.2.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\it.unimi.dsi\fastutil\7.1.0\9835253257524c1be7ab50c057aa2d418fb72082\fastutil-7.1.0.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.apache.logging.log4j\log4j-core\2.8.1\4ac28ff2f1ddf05dae3043a190451e8c46b73c31\log4j-core-2.8.1.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.apache.logging.log4j\log4j-api\2.8.1\e801d13612e22cad62a3f4f3fe7fdbe6334a8e72\log4j-api-2.8.1.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.jline\jline\3.5.1\51800e9d7a13608894a5a28eed0f5c7fa2f300fb\jline-3.5.1.jarinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Found a minecraft related file at C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.ow2.asm\asm-debug-all\5.2\3354e11e2b34215f06dab629ab88e06aca477c19\asm-debug-all-5.2.jar, examining for mod candidatesinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\com.typesafe.akka\akka-actor_2.11\2.3.3\ed62e9fc709ca0f2ff1a3220daa8b70a2870078e\akka-actor_2.11-2.3.3.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\com.typesafe\config\1.2.1\f771f71fdae3df231bcd54d5ca2d57f0bf93f467\config-1.2.1.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.scala-lang\scala-actors-migration_2.11\1.1.0\dfa8bc42b181d5b9f1a5dd147f8ae308b893eb6f\scala-actors-migration_2.11-1.1.0.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.scala-lang.plugins\scala-continuations-plugin_2.11.1\1.0.2\f361a3283452c57fa30c1ee69448995de23c60f7\scala-continuations-plugin_2.11.1-1.0.2.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.scala-lang\scala-compiler\2.11.1\56ea2e6c025e0821f28d73ca271218b8dd04926a\scala-compiler-2.11.1.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.scala-lang.plugins\scala-continuations-library_2.11\1.0.2\e517c53a7e9acd6b1668c5a35eccbaa3bab9aac\scala-continuations-library_2.11-1.0.2.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.scala-lang.modules\scala-parser-combinators_2.11\1.0.1\f05d7345bf5a58924f2837c6c1f4d73a938e1ff0\scala-parser-combinators_2.11-1.0.1.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.scala-lang\scala-reflect\2.11.1\6580347e61cc7f8e802941e7fde40fa83b8badeb\scala-reflect-2.11.1.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.scala-lang.modules\scala-swing_2.11\1.0.1\b1cdd92bd47b1e1837139c1c53020e86bb9112ae\scala-swing_2.11-1.0.1.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.scala-lang.modules\scala-xml_2.11\1.0.2\820fbca7e524b530fdadc594c39d49a21ea0337e\scala-xml_2.11-1.0.2.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.scala-lang\scala-actors\2.11.0\8ccfb6541de179bb1c4d45cf414acee069b7f78b\scala-actors-2.11.0.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.scala-lang\scala-library\2.11.1\e11da23da3eabab9f4777b9220e60d44c1aab6a\scala-library-2.11.1.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\lzma\lzma\0.0.1\521616dc7487b42bef0e803bd2fa3faf668101d7\lzma-0.0.1.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\net.sf.trove4j\trove4j\3.0.3\42ccaf4761f0dfdfa805c9e340d99a755907e2dd\trove4j-3.0.3.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\com.paulscode\codecjorbis\20101023\c73b5636faf089d9f00e8732a829577de25237ee\codecjorbis-20101023.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\com.paulscode\codecwav\20101023\12f031cfe88fef5c1dd36c563c0a3a69bd7261da\codecwav-20101023.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\com.paulscode\libraryjavasound\20101123\5c5e304366f75f9eaa2e8cca546a1fb6109348b3\libraryjavasound-20101123.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\com.paulscode\soundsystem\20120107\419c05fe9be71f792b2d76cfc9b67f1ed0fec7f6\soundsystem-20120107.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\java3d\vecmath\1.5.2\79846ba34cbd89e2422d74d53752f993dcc2ccaf\vecmath-1.5.2.jarinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Found a minecraft related file at C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.codehaus.plexus\plexus-utils\3.1.0\60eecb6f15abdb1c653ad80abaac6fe188b3feaa\plexus-utils-3.1.0.jar, examining for mod candidatesinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\net.java.jinput\jinput-platform\2.0.5\7ff832a6eb9ab6a767f1ade2b548092d0fa64795\jinput-platform-2.0.5-natives-linux.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\net.java.jinput\jinput-platform\2.0.5\385ee093e01f587f30ee1c8a2ee7d408fd732e16\jinput-platform-2.0.5-natives-windows.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\net.java.jinput\jinput-platform\2.0.5\53f9c919f34d2ca9de8c51fc4e1e8282029a9232\jinput-platform-2.0.5-natives-osx.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.lwjgl.lwjgl\lwjgl-platform\2.9.4-nightly-20150209\b84d5102b9dbfabfeb5e43c7e2828d98a7fc80e0\lwjgl-platform-2.9.4-nightly-20150209-natives-windows.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.lwjgl.lwjgl\lwjgl-platform\2.9.4-nightly-20150209\931074f46c795d2f7b30ed6395df5715cfd7675b\lwjgl-platform-2.9.4-nightly-20150209-natives-linux.jarinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Skipping known library file C:\Users\xjyjack\.gradle\caches\modules-2\files-2.1\org.lwjgl.lwjgl\lwjgl-platform\2.9.4-nightly-20150209\bcab850f8f487c3f4c4dbabde778bb82bd1a40ed\lwjgl-platform-2.9.4-nightly-20150209-natives-osx.jarinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Found a minecraft related directory at C:\Users\xjyjack\.gradle\caches\minecraft\net\minecraftforge\forge\1.12.2-14.23.5.2847\start, examining for mod candidatesinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Found a minecraft related file at D:\document\extra\exporttic\build\libs\exporttic-1.0.0.jar, examining for mod candidatesinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Minecraft jar mods loaded successfullyinecraftFormatting
+[21:59:13] [Client thread/INFO] [FML]: Searching D:\document\extra\exporttic\run\.\mods for modsinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Examining file compileDummy.jar for potential modsinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: The mod container compileDummy.jar appears to be missing an mcmod.info fileinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Examining file providedDummy.jar for potential modsinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: The mod container providedDummy.jar appears to be missing an mcmod.info fileinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Examining file tinkers-antique-1242239-8089154.jar for potential modsinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Located mcmod.info file in file tinkers-antique-1242239-8089154.jarinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (slimeknights.tconstruct.TConstruct) - loadinginecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Parsed dependency info for tconstruct: Requirements: [mantle@[1.12-1.3.3.49,), forge@[14.23.1.2577,)] After:[forge@[14.23.1.2577,), mantle@[1.12-1.3.3.49,), jei@[4.8,), chisel, quark@[r1.6-177,)] Before:[taiga@(1.3.0,)]inecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Examining file mantle-74924-2713386.jar for potential modsinecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Located mcmod.info file in file mantle-74924-2713386.jarinecraftFormatting
+[21:59:13] [Client thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (slimeknights.mantle.Mantle) - loadinginecraftFormatting
+[21:59:13] [Client thread/TRACE] [FML]: Parsed dependency info for mantle: Requirements: [forge@[14.21.1.2387,)] After:[forge@[14.21.1.2387,)] Before:[]inecraftFormatting
+[21:59:14] [Client thread/DEBUG] [FML]: Examining file forgeBin-1.12.2-14.23.5.2847.jar for potential modsinecraftFormatting
+[21:59:14] [Client thread/DEBUG] [FML]: The mod container forgeBin-1.12.2-14.23.5.2847.jar appears to be missing an mcmod.info fileinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Examining file jsr305-3.0.1.jar for potential modsinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: The mod container jsr305-3.0.1.jar appears to be missing an mcmod.info fileinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Examining file patchy-1.3.9.jar for potential modsinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: The mod container patchy-1.3.9.jar appears to be missing an mcmod.info fileinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Examining file text2speech-1.10.3.jar for potential modsinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: The mod container text2speech-1.10.3.jar appears to be missing an mcmod.info fileinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Examining file java-objc-bridge-1.0.0.jar for potential modsinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: The mod container java-objc-bridge-1.0.0.jar appears to be missing an mcmod.info fileinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Examining file maven-artifact-3.5.3.jar for potential modsinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: The mod container maven-artifact-3.5.3.jar appears to be missing an mcmod.info fileinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Examining file asm-debug-all-5.2.jar for potential modsinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: The mod container asm-debug-all-5.2.jar appears to be missing an mcmod.info fileinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Examining file plexus-utils-3.1.0.jar for potential modsinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: The mod container plexus-utils-3.1.0.jar appears to be missing an mcmod.info fileinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Examining directory start for potential modsinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: No mcmod.info file found in directory startinecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Recursing into package netinecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Recursing into package net/minecraftforgeinecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Recursing into package net/minecraftforge/gradleinecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Recursing into package net/minecraftforge/gradle/tweakersinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Examining file exporttic-1.0.0.jar for potential modsinecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Located mcmod.info file in file exporttic-1.0.0.jarinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (exporttic.ExportTic) - loadinginecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Parsed dependency info for exporttic: Requirements: [tconstruct] After:[tconstruct] Before:[]inecraftFormatting
+[21:59:15] [Client thread/INFO] [FML]: Forge Mod Loader has identified 7 mods to loadinecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Received a system property request ''inecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: System property request managing the state of 0 modsinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: After merging, found state information for 0 modsinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Mod Forge Mod Loader is missing a pack.mcmeta file, substituting a dummy oneinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Mod Minecraft Forge is missing a pack.mcmeta file, substituting a dummy oneinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Enabling mod tconstructinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Enabling mod mantleinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Mod Mantle is missing a pack.mcmeta file, substituting a dummy oneinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Enabling mod exportticinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Mod Tinkers Material Exporter is missing a pack.mcmeta file, substituting a dummy oneinecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Verifying mod requirements are satisfiedinecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: All mod requirements are satisfiedinecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Sorting mods into an ordered listinecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Mod sorting completed successfullyinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Mod sorting datainecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: 	mantle(Mantle:1.12-1.3.3.55): mantle-74924-2713386.jar (required-after:forge@[14.21.1.2387,))inecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: 	tconstruct(Tinkers' Antique:1.12.2-2.13.0.207): tinkers-antique-1242239-8089154.jar (required-after:forge@[14.23.1.2577,);required-after:mantle@[1.12-1.3.3.49,);after:jei@[4.8,);before:taiga@(1.3.0,);after:chisel;after:quark@[r1.6-177,))inecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: 	exporttic(Tinkers Material Exporter:1.0.0): exporttic-1.0.0.jar (required-after:tconstruct)inecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Loading @Config anotation datainecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Sending event FMLConstructionEvent to mod minecraftinecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Sent event FMLConstructionEvent to mod minecraftinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Bar Step: Construction - Minecraft took 0.009sinecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Sending event FMLConstructionEvent to mod mcpinecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Sent event FMLConstructionEvent to mod mcpinecraftFormatting
+[21:59:15] [Client thread/DEBUG] [FML]: Bar Step: Construction - Minecraft Coder Pack took 0.001sinecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Sending event FMLConstructionEvent to mod FMLinecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Mod FML is using network checker : Invoking method checkModListsinecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: Testing mod FML to verify it accepts its own version in a remote connectioninecraftFormatting
+[21:59:15] [Client thread/TRACE] [FML]: The mod FML accepts its own version (8.0.99.99)inecraftFormatting
+[21:59:15] [Client thread/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, FML, forge, tconstruct, mantle, exporttic] at CLIENTinecraftFormatting
+[21:59:15] [Client thread/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, FML, forge, tconstruct, mantle, exporttic] at SERVERinecraftFormatting
+[21:59:16] [Client thread/TRACE] [FML]: Sent event FMLConstructionEvent to mod FMLinecraftFormatting
+[21:59:16] [Client thread/DEBUG] [FML]: Bar Step: Construction - Forge Mod Loader took 0.437sinecraftFormatting
+[21:59:16] [Client thread/TRACE] [FML]: Sending event FMLConstructionEvent to mod forgeinecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: Loading Vanilla annotations: nullinecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: Preloading CrashReport ClassesinecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/Minecraft$10inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/Minecraft$11inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/Minecraft$12inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/Minecraft$13inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/Minecraft$14inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/Minecraft$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/Minecraft$3inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/Minecraft$4inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/Minecraft$5inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/Minecraft$6inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/Minecraft$7inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/Minecraft$8inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/Minecraft$9inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/multiplayer/WorldClient$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/multiplayer/WorldClient$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/multiplayer/WorldClient$3inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/multiplayer/WorldClient$4inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/particle/ParticleManager$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/particle/ParticleManager$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/particle/ParticleManager$3inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/particle/ParticleManager$4inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/renderer/EntityRenderer$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/renderer/EntityRenderer$3inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/renderer/EntityRenderer$4inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/renderer/RenderGlobal$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/renderer/RenderItem$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/renderer/RenderItem$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/renderer/RenderItem$3inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/renderer/RenderItem$4inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/renderer/texture/TextureAtlasSprite$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/renderer/texture/TextureManager$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/renderer/texture/TextureMap$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/renderer/texture/TextureMap$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/client/renderer/texture/TextureMap$3inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/crash/CrashReport$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/crash/CrashReport$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/crash/CrashReport$3inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/crash/CrashReport$4inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/crash/CrashReport$5inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/crash/CrashReport$6inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/crash/CrashReport$7inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/crash/CrashReportCategory$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/crash/CrashReportCategory$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/crash/CrashReportCategory$3inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/crash/CrashReportCategory$4inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/crash/CrashReportCategory$5inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/crash/CrashReportCategory$6inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/crash/CrashReportCategory$7inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/entity/Entity$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/entity/Entity$3inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/entity/Entity$4inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/entity/Entity$5inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/entity/EntityTracker$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/entity/player/InventoryPlayer$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/nbt/NBTTagCompound$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/nbt/NBTTagCompound$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/network/NetHandlerPlayServer$3inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/network/NetworkSystem$6inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/server/MinecraftServer$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/server/MinecraftServer$3inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/server/dedicated/DedicatedServer$3inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/server/dedicated/DedicatedServer$4inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/server/integrated/IntegratedServer$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/server/integrated/IntegratedServer$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/tileentity/CommandBlockBaseLogic$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/tileentity/CommandBlockBaseLogic$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/tileentity/TileEntity$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/tileentity/TileEntity$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/tileentity/TileEntity$3inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/World$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/World$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/World$3inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/World$4inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/World$5inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/chunk/Chunk$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/gen/structure/MapGenStructure$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/gen/structure/MapGenStructure$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/gen/structure/MapGenStructure$3inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/storage/WorldInfo$10inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/storage/WorldInfo$2inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/storage/WorldInfo$3inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/storage/WorldInfo$4inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/storage/WorldInfo$5inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/storage/WorldInfo$6inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/storage/WorldInfo$7inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/storage/WorldInfo$8inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraft/world/storage/WorldInfo$9inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraftforge/common/util/TextTableinecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraftforge/common/util/TextTable$AlignmentinecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraftforge/common/util/TextTable$ColumninecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraftforge/common/util/TextTable$RowinecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraftforge/fml/client/SplashProgress$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraftforge/fml/common/FMLCommonHandler$1inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraftforge/fml/common/ICrashCallableinecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	net/minecraftforge/fml/common/Loader$1inecraftFormatting
+[21:59:16] [Client thread/TRACE] [FML]: Mod forge is using network checker : No network checking performedinecraftFormatting
+[21:59:16] [Client thread/TRACE] [FML]: Testing mod forge to verify it accepts its own version in a remote connectioninecraftFormatting
+[21:59:16] [Client thread/TRACE] [FML]: The mod forge accepts its own version (14.23.5.2847)inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [FML]: Attempting to inject @Config classes into forge for type INSTANCEinecraftFormatting
+[21:59:16] [Client thread/TRACE] [FML]: Sent event FMLConstructionEvent to mod forgeinecraftFormatting
+[21:59:16] [Client thread/DEBUG] [FML]: Bar Step: Construction - Minecraft Forge took 0.084sinecraftFormatting
+[21:59:16] [Client thread/TRACE] [FML]: Sending event FMLConstructionEvent to mod mantleinecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: Preloading CrashReport ClassesinecraftFormatting
+[21:59:16] [Client thread/DEBUG] [forge]: 	slimeknights/mantle/pulsar/internal/CrashHandlerinecraftFormatting
+[21:59:16] [Client thread/TRACE] [FML]: Mod mantle is using network checker : Accepting version 1.12-1.3.3.55inecraftFormatting
+[21:59:16] [Client thread/TRACE] [FML]: Testing mod mantle to verify it accepts its own version in a remote connectioninecraftFormatting
+[21:59:16] [Client thread/TRACE] [FML]: The mod mantle accepts its own version (1.12-1.3.3.55)inecraftFormatting
+[21:59:16] [Client thread/DEBUG] [FML]: Attempting to inject @SidedProxy classes into mantleinecraftFormatting
+[21:59:16] [Client thread/DEBUG] [FML]: Attempting to inject @EventBusSubscriber classes into the eventbus for mantleinecraftFormatting
+[21:59:16] [Client thread/DEBUG] [FML]: Attempting to inject @Config classes into mantle for type INSTANCEinecraftFormatting
+[21:59:16] [Client thread/TRACE] [FML]: Sent event FMLConstructionEvent to mod mantleinecraftFormatting
+[21:59:16] [Client thread/DEBUG] [FML]: Bar Step: Construction - Mantle took 0.037sinecraftFormatting
+[21:59:16] [Client thread/TRACE] [FML]: Sending event FMLConstructionEvent to mod tconstructinecraftFormatting
+[21:59:16] [Client thread/DEBUG] [Pulsar-tconstruct]: Attaching [PulseManager[tconstruct]] to event bus for container [FMLMod:tconstruct{1.12.2-2.13.0.207}]inecraftFormatting
+[21:59:17] [Client thread/INFO] [Pulsar-tconstruct]: Skipping Pulse chiselIntegration; missing dependency: chiselinecraftFormatting
+[21:59:17] [Client thread/INFO] [Pulsar-tconstruct]: Skipping Pulse chiselsandbitsIntegration; missing dependency: chiselsandbitsinecraftFormatting
+[21:59:17] [Client thread/INFO] [Pulsar-tconstruct]: Skipping Pulse craftingtweaksIntegration; missing dependency: craftingtweaksinecraftFormatting
+[21:59:17] [Client thread/INFO] [Pulsar-tconstruct]: Skipping Pulse wailaIntegration; missing dependency: wailainecraftFormatting
+[21:59:17] [Client thread/INFO] [Pulsar-tconstruct]: Skipping Pulse theoneprobeIntegration; missing dependency: theoneprobeinecraftFormatting
+[21:59:17] [Client thread/INFO] [Pulsar-tconstruct]: Skipping Pulse quarkIntegration; missing dependency: quarkinecraftFormatting
+[21:59:17] [Client thread/INFO] [tconstruct]: Preparing to take over the worldinecraftFormatting
+[21:59:17] [Client thread/TRACE] [FML]: Mod tconstruct is using network checker : Invoking method matchModVersionsinecraftFormatting
+[21:59:17] [Client thread/TRACE] [FML]: Testing mod tconstruct to verify it accepts its own version in a remote connectioninecraftFormatting
+[21:59:17] [Client thread/TRACE] [FML]: The mod tconstruct accepts its own version (1.12.2-2.13.0.207)inecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Attempting to inject @SidedProxy classes into tconstructinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Attempting to inject @EventBusSubscriber classes into the eventbus for tconstructinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Registering @EventBusSubscriber for slimeknights.tconstruct.tools.ranged.RangedEvents for mod tconstructinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Injected @EventBusSubscriber class slimeknights.tconstruct.tools.ranged.RangedEventsinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Registering @EventBusSubscriber for slimeknights.tconstruct.tools.common.inventory.ContainerCraftingStation for mod tconstructinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Injected @EventBusSubscriber class slimeknights.tconstruct.tools.common.inventory.ContainerCraftingStationinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Registering @EventBusSubscriber for slimeknights.tconstruct.common.Sounds for mod tconstructinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Injected @EventBusSubscriber class slimeknights.tconstruct.common.SoundsinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Registering @EventBusSubscriber for slimeknights.tconstruct.tools.ranged.RangedRenderEvents for mod tconstructinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Injected @EventBusSubscriber class slimeknights.tconstruct.tools.ranged.RangedRenderEventsinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Registering @EventBusSubscriber for slimeknights.tconstruct.gadgets.WoodenHopperGUIDrawEvent for mod tconstructinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Injected @EventBusSubscriber class slimeknights.tconstruct.gadgets.WoodenHopperGUIDrawEventinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Attempting to inject @Config classes into tconstruct for type INSTANCEinecraftFormatting
+[21:59:17] [Client thread/TRACE] [FML]: Sent event FMLConstructionEvent to mod tconstructinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Bar Step: Construction - Tinkers' Antique took 1.527sinecraftFormatting
+[21:59:17] [Client thread/TRACE] [FML]: Sending event FMLConstructionEvent to mod exportticinecraftFormatting
+[21:59:17] [Client thread/TRACE] [FML]: Mod exporttic is using network checker : Accepting version 1.0.0inecraftFormatting
+[21:59:17] [Client thread/TRACE] [FML]: Testing mod exporttic to verify it accepts its own version in a remote connectioninecraftFormatting
+[21:59:17] [Client thread/TRACE] [FML]: The mod exporttic accepts its own version (1.0.0)inecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Attempting to inject @SidedProxy classes into exportticinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Attempting to inject @EventBusSubscriber classes into the eventbus for exportticinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Registering @EventBusSubscriber for exporttic.ClientAutoTest for mod exportticinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Injected @EventBusSubscriber class exporttic.ClientAutoTestinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Attempting to inject @Config classes into exporttic for type INSTANCEinecraftFormatting
+[21:59:17] [Client thread/TRACE] [FML]: Sent event FMLConstructionEvent to mod exportticinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Bar Step: Construction - Tinkers Material Exporter took 0.028sinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Bar Finished: Construction took 2.123sinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Mod signature datainecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]:  	Valid Signatures:inecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]:  	Missing Signatures:inecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: 		minecraft	(Minecraft	1.12.2)	minecraft.jarinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: 		mcp	(Minecraft Coder Pack	9.42)	minecraft.jarinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: 		FML	(Forge Mod Loader	8.0.99.99)	forgeBin-1.12.2-14.23.5.2847.jarinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: 		forge	(Minecraft Forge	14.23.5.2847)	forgeBin-1.12.2-14.23.5.2847.jarinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: 		mantle	(Mantle	1.12-1.3.3.55)	mantle-74924-2713386.jarinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: 		tconstruct	(Tinkers' Antique	1.12.2-2.13.0.207)	tinkers-antique-1242239-8089154.jarinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: 		exporttic	(Tinkers Material Exporter	1.0.0)	exporttic-1.0.0.jarinecraftFormatting
+[21:59:17] [Client thread/INFO] [net.minecraft.client.resources.SimpleReloadableResourceManager]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:Tinkers' Antique, FMLFileResourcePack:Mantle, FMLFileResourcePack:Tinkers Material ExporterinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Bar Step: Loading Resources - Default took 0.005sinecraftFormatting
+[21:59:17] [Client thread/DEBUG] [FML]: Bar Step: Loading Resources - FMLFileResourcePack:Forge Mod Loader took 0.025sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Step: Loading Resources - FMLFileResourcePack:Minecraft Forge took 0.029sinecraftFormatting
+[21:59:18] [Thread-3/INFO] [FML]: Using alternative sync timing : 200 frames of Display.update took 4924854100 nanosinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Step: Loading Resources - FMLFileResourcePack:Tinkers' Antique took 0.013sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Step: Loading Resources - FMLFileResourcePack:Mantle took 0.003sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Step: Loading Resources - FMLFileResourcePack:Tinkers Material Exporter took 0.001sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Finished: Reloading - LanguageManager took 0.129sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Step: Loading Resources - Reloading listeners took 0.130sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resources took 0.206sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Mod Forge Mod Loader is missing a pack.mcmeta file, substituting a dummy oneinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Mod Minecraft Forge is missing a pack.mcmeta file, substituting a dummy oneinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Mod Mantle is missing a pack.mcmeta file, substituting a dummy oneinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Mod Tinkers Material Exporter is missing a pack.mcmeta file, substituting a dummy oneinecraftFormatting
+[21:59:18] [Client thread/INFO] [FML]: Processing ObjectHolder annotationsinecraftFormatting
+[21:59:18] [Client thread/INFO] [FML]: Found 1169 ObjectHolder annotationsinecraftFormatting
+[21:59:18] [Client thread/INFO] [FML]: Identifying ItemStackHolder annotationsinecraftFormatting
+[21:59:18] [Client thread/INFO] [FML]: Found 0 ItemStackHolder annotationsinecraftFormatting
+[21:59:18] [Client thread/TRACE] [FML]: Sending event FMLPreInitializationEvent to mod minecraftinecraftFormatting
+[21:59:18] [Client thread/TRACE] [FML]: Sent event FMLPreInitializationEvent to mod minecraftinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Step: PreInitialization - Minecraft took 0.001sinecraftFormatting
+[21:59:18] [Client thread/TRACE] [FML]: Sending event FMLPreInitializationEvent to mod mcpinecraftFormatting
+[21:59:18] [Client thread/TRACE] [FML]: Sent event FMLPreInitializationEvent to mod mcpinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Step: PreInitialization - Minecraft Coder Pack took 0.001sinecraftFormatting
+[21:59:18] [Client thread/TRACE] [FML]: Sending event FMLPreInitializationEvent to mod FMLinecraftFormatting
+[21:59:18] [Client thread/TRACE] [FML]: Sent event FMLPreInitializationEvent to mod FMLinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Step: PreInitialization - Forge Mod Loader took 0.001sinecraftFormatting
+[21:59:18] [Client thread/TRACE] [FML]: Sending event FMLPreInitializationEvent to mod forgeinecraftFormatting
+[21:59:18] [Client thread/INFO] [FML]: Configured a dormant chunk cache size of 0inecraftFormatting
+[21:59:18] [Client thread/TRACE] [FML]: Sent event FMLPreInitializationEvent to mod forgeinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Step: PreInitialization - Minecraft Forge took 0.067sinecraftFormatting
+[21:59:18] [Client thread/TRACE] [FML]: Sending event FMLPreInitializationEvent to mod mantleinecraftFormatting
+[21:59:18] [Forge Version Check/INFO] [forge.VersionCheck]: [forge] Starting version check at http://files.minecraftforge.net/maven/net/minecraftforge/forge/promotions_slim.jsoninecraftFormatting
+[21:59:18] [Client thread/TRACE] [FML]: Sent event FMLPreInitializationEvent to mod mantleinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Step: PreInitialization - Mantle took 0.023sinecraftFormatting
+[21:59:18] [Client thread/TRACE] [FML]: Sending event FMLPreInitializationEvent to mod tconstructinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - B3DLoader took 0.000sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - OBJLoader took 0.000sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - ModelFluid$FluidLoader took 0.000sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - ItemLayerModel$Loader took 0.000sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - MultiLayerModel$Loader took 0.000sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - ModelDynBucket$LoaderDynBucket took 0.000sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - ToolModelLoader took 0.000sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - MaterialModelLoader took 0.000sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - ModifierModelLoader took 0.000sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - SlimeColorizer took 0.072sinecraftFormatting
+[21:59:18] [Client thread/TRACE] [FML]: Sent event FMLPreInitializationEvent to mod tconstructinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Step: PreInitialization - Tinkers' Antique took 0.337sinecraftFormatting
+[21:59:18] [Client thread/TRACE] [FML]: Sending event FMLPreInitializationEvent to mod exportticinecraftFormatting
+[21:59:18] [Client thread/TRACE] [FML]: Sent event FMLPreInitializationEvent to mod exportticinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Step: PreInitialization - Tinkers Material Exporter took 0.001sinecraftFormatting
+[21:59:18] [Client thread/DEBUG] [FML]: Bar Finished: PreInitialization took 0.429sinecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.table`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.craftingstation`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.stenciltable`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.partbuilder`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.patternchest`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.partchest`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.toolstation`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.toolforge`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.smeltery_controller`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.smeltery_component`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.tank`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.faucet`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.channel`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.casting_table`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.casting_basin`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.smeltery_drain`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.seared_furnace`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:18] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.tinker_tank`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:19] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.item_rack`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:19] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.drying_rack`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:19] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.wooden_hopper`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:19] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `tconstruct.slime_channel`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Applying holder lookupsinecraftFormatting
+[21:59:19] [Client thread/DEBUG] [FML]: Unable to lookup quark:color_slime for public static net.minecraft.block.Block slimeknights.tconstruct.plugin.quark.QuarkPlugin.colorSlime. This means the object wasn't registered. It's likely just mod options.inecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Holder lookups appliedinecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Applying holder lookupsinecraftFormatting
+[21:59:19] [Client thread/DEBUG] [FML]: Unable to lookup quark:color_slime for public static net.minecraft.block.Block slimeknights.tconstruct.plugin.quark.QuarkPlugin.colorSlime. This means the object wasn't registered. It's likely just mod options.inecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Holder lookups appliedinecraftFormatting
+[21:59:19] [Client thread/TRACE] [FML]: Automatically registered mod tconstruct entity tconstruct.blueslime as tconstruct:blueslimeinecraftFormatting
+[21:59:19] [Client thread/TRACE] [FML]: Automatically registered mod tconstruct entity tconstruct.purpleslime as tconstruct:purpleslimeinecraftFormatting
+[21:59:19] [Client thread/TRACE] [FML]: Automatically registered mod tconstruct entity Indestructible Item as tconstruct:indestructibleinecraftFormatting
+[21:59:19] [Client thread/TRACE] [FML]: Automatically registered mod tconstruct entity arrow as tconstruct:arrowinecraftFormatting
+[21:59:19] [Client thread/TRACE] [FML]: Automatically registered mod tconstruct entity bolt as tconstruct:boltinecraftFormatting
+[21:59:19] [Client thread/TRACE] [FML]: Automatically registered mod tconstruct entity shuriken as tconstruct:shurikeninecraftFormatting
+[21:59:19] [Client thread/TRACE] [FML]: Automatically registered mod tconstruct entity Fancy Item Frame as tconstruct:fancy_frameinecraftFormatting
+[21:59:19] [Client thread/TRACE] [FML]: Automatically registered mod tconstruct entity Throwball as tconstruct:throwballinecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Applying holder lookupsinecraftFormatting
+[21:59:19] [Client thread/DEBUG] [FML]: Unable to lookup quark:color_slime for public static net.minecraft.block.Block slimeknights.tconstruct.plugin.quark.QuarkPlugin.colorSlime. This means the object wasn't registered. It's likely just mod options.inecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Holder lookups appliedinecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Applying holder lookupsinecraftFormatting
+[21:59:19] [Client thread/DEBUG] [FML]: Unable to lookup quark:color_slime for public static net.minecraft.block.Block slimeknights.tconstruct.plugin.quark.QuarkPlugin.colorSlime. This means the object wasn't registered. It's likely just mod options.inecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Holder lookups appliedinecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Injecting itemstacksinecraftFormatting
+[21:59:19] [Client thread/INFO] [FML]: Itemstack injection completeinecraftFormatting
+[21:59:19] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - TextureManager took 0.000sinecraftFormatting
+[21:59:22] [Forge Version Check/DEBUG] [forge.VersionCheck]: [forge] Received version check data:
+{
+  "homepage": "https://files.minecraftforge.net/net/minecraftforge/forge/",
+  "promos": {
+    "1.1-latest": "1.3.4.29",
+    "1.2.3-latest": "1.4.1.64",
+    "1.2.4-latest": "2.0.0.68",
+    "1.2.5-latest": "3.4.9.171",
+    "1.3.2-latest": "4.3.5.318",
+    "1.4.0-latest": "5.0.0.326",
+    "1.4.1-latest": "6.0.0.329",
+    "1.4.2-latest": "6.0.1.355",
+    "1.4.3-latest": "6.2.1.358",
+    "1.4.4-latest": "6.3.0.378",
+    "1.4.5-latest": "6.4.2.448",
+    "1.4.6-latest": "6.5.0.489",
+    "1.4.7-latest": "6.6.2.534",
+    "1.5-latest": "7.7.0.598",
+    "1.5.1-latest": "7.7.2.682",
+    "1.5.2-latest": "7.8.1.738",
+    "1.5.2-recommended": "7.8.1.738",
+    "1.6.1-latest": "8.9.0.775",
+    "1.6.2-latest": "9.10.1.871",
+    "1.6.2-recommended": "9.10.1.871",
+    "1.6.3-latest": "9.11.0.878",
+    "1.6.4-latest": "9.11.1.1345",
+    "1.6.4-recommended": "9.11.1.1345",
+    "1.7.2-latest": "10.12.2.1161",
+    "1.7.2-recommended": "10.12.2.1161",
+    "1.7.10-latest": "10.13.4.1614",
+    "1.7.10-recommended": "10.13.4.1614",
+    "1.8-latest": "11.14.4.1577",
+    "1.8-recommended": "11.14.4.1563",
+    "1.8.8-latest": "11.15.0.1655",
+    "1.8.9-latest": "11.15.1.2318",
+    "1.8.9-recommended": "11.15.1.2318",
+    "1.9-latest": "12.16.1.1938",
+    "1.9-recommended": "12.16.1.1887",
+    "1.9.4-latest": "12.17.0.2317",
+    "1.9.4-recommended": "12.17.0.2317",
+    "1.10-latest": "12.18.0.2000",
+    "1.10.2-latest": "12.18.3.2511",
+    "1.10.2-recommended": "12.18.3.2511",
+    "1.11-latest": "13.19.1.2199",
+    "1.11-recommended": "13.19.1.2189",
+    "1.11.2-latest": "13.20.1.2588",
+    "1.11.2-recommended": "13.20.1.2588",
+    "1.12-latest": "14.21.1.2443",
+    "1.12-recommended": "14.21.1.2387",
+    "1.12.1-latest": "14.22.1.2485",
+    "1.12.1-recommended": "14.22.1.2478",
+    "1.12.2-latest": "14.23.5.2864",
+    "1.12.2-recommended": "14.23.5.2859",
+    "1.13.2-latest": "25.0.223",
+    "1.14.2-latest": "26.0.63",
+    "1.14.3-latest": "27.0.60",
+    "1.14.4-latest": "28.2.30",
+    "1.14.4-recommended": "28.2.26",
+    "1.15-latest": "29.0.4",
+    "1.15.1-latest": "30.0.51",
+    "1.15.2-latest": "31.2.62",
+    "1.15.2-recommended": "31.2.57",
+    "1.16.1-latest": "32.0.108",
+    "1.16.2-latest": "33.0.61",
+    "1.16.3-latest": "34.1.42",
+    "1.16.3-recommended": "34.1.0",
+    "1.16.4-latest": "35.1.37",
+    "1.16.4-recommended": "35.1.4",
+    "1.16.5-latest": "36.2.42",
+    "1.16.5-recommended": "36.2.34",
+    "1.17.1-latest": "37.1.1",
+    "1.17.1-recommended": "37.1.1",
+    "1.18-latest": "38.0.17",
+    "1.18.1-latest": "39.1.2",
+    "1.18.1-recommended": "39.1.0",
+    "1.18.2-recommended": "40.3.0",
+    "1.18.2-latest": "40.3.12",
+    "1.19-latest": "41.1.0",
+    "1.19-recommended": "41.1.0",
+    "1.19.1-latest": "42.0.9",
+    "1.19.2-recommended": "43.5.0",
+    "1.19.2-latest": "43.5.2",
+    "1.19.3-latest": "44.1.23",
+    "1.19.3-recommended": "44.1.0",
+    "1.19.4-recommended": "45.4.0",
+    "1.19.4-latest": "45.4.5",
+    "1.20-latest": "46.0.14",
+    "1.20.1-recommended": "47.4.28",
+    "1.20.1-latest": "47.4.29",
+    "1.20.2-latest": "48.1.0",
+    "1.20.2-recommended": "48.1.0",
+    "1.20.3-latest": "49.0.2",
+    "1.20.4-latest": "49.2.13",
+    "1.20.4-recommended": "49.2.13",
+    "1.20.6-latest": "50.2.15",
+    "1.20.6-recommended": "50.2.14",
+    "1.21-latest": "51.0.33",
+    "1.21.1-latest": "52.1.21",
+    "1.21.1-recommended": "52.1.20",
+    "1.21.3-latest": "53.1.16",
+    "1.21.3-recommended": "53.1.16",
+    "1.21.4-latest": "54.1.22",
+    "1.21.4-recommended": "54.1.22",
+    "1.21.5-latest": "55.1.18",
+    "1.21.5-recommended": "55.1.18",
+    "1.21.6-latest": "56.0.9",
+    "1.21.7-latest": "57.0.3",
+    "1.21.8-latest": "58.1.26",
+    "1.21.8-recommended": "58.1.26",
+    "1.21.9-latest": "59.0.5",
+    "1.21.10-latest": "60.1.18",
+    "1.21.10-recommended": "60.1.18",
+    "1.21.11-latest": "61.2.5",
+    "1.21.11-recommended": "61.2.4",
+    "26.1-latest": "62.0.9",
+    "26.1.1-latest": "63.0.2",
+    "26.1.2-latest": "64.1.6",
+    "26.1.2-recommended": "64.1.5",
+    "26.2-latest": "65.1.6",
+    "26.2-recommended": "65.1.5",
+    "26.3-latest": "66.1.9",
+    "26.3-recommended": "66.1.9"
+  }
+}inecraftFormatting
+[21:59:22] [Forge Version Check/INFO] [forge.VersionCheck]: [forge] Found status: OUTDATED Target: 14.23.5.2859inecraftFormatting
+[21:59:24] [Client thread/DEBUG] [FML]: Bar Finished: Loading sounds took 4.341sinecraftFormatting
+[21:59:24] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - SoundHandler took 4.369sinecraftFormatting
+[21:59:24] [Sound Library Loader/INFO] [net.minecraft.client.audio.SoundManager]: Starting up SoundSystem...inecraftFormatting
+[21:59:24] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - FontRenderer took 0.003sinecraftFormatting
+[21:59:24] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - FontRenderer took 0.003sinecraftFormatting
+[21:59:24] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - GrassColorReloadListener took 0.005sinecraftFormatting
+[21:59:24] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - FoliageColorReloadListener took 0.007sinecraftFormatting
+[21:59:24] [Client thread/DEBUG] [FML]: Bar Step: Rendering Setup - GL Setup took 0.001sinecraftFormatting
+[21:59:24] [Client thread/DEBUG] [FML]: Bar Step: Rendering Setup - Loading Texture Map took 0.003sinecraftFormatting
+[21:59:24] [Thread-5/INFO] [net.minecraft.client.audio.SoundManager]: Initializing LWJGL OpenALinecraftFormatting
+[21:59:24] [Thread-5/INFO] [net.minecraft.client.audio.SoundManager]: (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)inecraftFormatting
+[21:59:25] [Thread-5/INFO] [net.minecraft.client.audio.SoundManager]: OpenAL initialized.inecraftFormatting
+[21:59:25] [Sound Library Loader/INFO] [net.minecraft.client.audio.SoundManager]: Sound engine startedinecraftFormatting
+[21:59:28] [Client thread/DEBUG] [FML]: Bar Finished: ModelLoader: blocks took 4.060sinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/arrow.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: luck Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: webbed Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: necrotic Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: mod_autosmelt Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: fiery Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: fins Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: smite Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: knockback Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: haste Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: mending_moss Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: reinforced Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: silktouch Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: beheading Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: blasting Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: diamond Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: bane_of_arthopods Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: fortify Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: glowing Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: soulbound Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: shulking Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: sharpness Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: emerald Modifiers model does not contain a default-entryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/arrow.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/arrow_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/arrow_head.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/arrow_shaft.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/arrow_shaft.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/axe_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/axe_head.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/battlesign.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/battlesign.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/binding.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/binding.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/bolt.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/bolt.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:parts/bolt_core.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/parts/bolt_core.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: Tried to load modifier models for bolt_corebut none were foundinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/bow_limb.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/bow_limb.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/bow_string.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/bow_string.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/broad_axe_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/broad_axe_head.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/broadsword.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/broadsword.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/cleaver.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/cleaver.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/cross_guard.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/cross_guard.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/crossbow.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/crossbow.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/crossbow1.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/crossbow2.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/crossbow3.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/excavator.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/excavator.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/excavator_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/excavator_head.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/fletching.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/fletching.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/frypan.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/frypan.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/hammer.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/hammer.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/hammer_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/hammer_head.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/hand_guard.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/hand_guard.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/hatchet.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/hatchet.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/kama.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/kama.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/kama_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/kama_head.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/knife_blade.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/knife_blade.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/large_plate.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/large_plate.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/large_sword_blade.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/large_sword_blade.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/longbow.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/longbow.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/longbow1.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/longbow2.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/longbow3.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/longsword.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/longsword.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/lumberaxe.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/lumberaxe.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/mattock.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/mattock.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:moms_spaghetti.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/pan_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/pan_head.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/pick_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/pick_head.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/pickaxe.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/pickaxe.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/rapier.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/rapier.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/scythe.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/scythe.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/scythe_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/scythe_head.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/shard.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/shard.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/sharpening_kit.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/sharpening_kit.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/shortbow.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/shortbow.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/shortbow1.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/shortbow2.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/shortbow3.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/shovel.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/shovel.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/shovel_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/shovel_head.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load multimodel tconstruct:tools/shuriken.tcon#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-modifier]: No tool modifier model found at tconstruct:models/item/tools/shuriken.mod, skippinginecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/sign_head.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/sign_head.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/sword_blade.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/sword_blade.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/tool_rod.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/tool_rod.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/tough_binding.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/tough_binding.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/tough_tool_rod.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/tough_tool_rod.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/ERROR] [tconstruct-API]: Could not load material model tconstruct:parts/wide_guard.tmat#inventoryinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-API]: java.io.FileNotFoundException: tconstruct:parts/wide_guard.tmat.jsoninecraftFormatting
+[21:59:30] [Client thread/DEBUG] [FML]: Bar Finished: ModelLoader: items took 2.223sinecraftFormatting
+[21:59:30] [Client thread/DEBUG] [tconstruct-TextureGen]: Generated 3755 Textures for MaterialsinecraftFormatting
+[21:59:30] [Client thread/INFO] [FML]: Max texture size: 16384inecraftFormatting
+[21:59:31] [Client thread/DEBUG] [FML]: Bar Finished: Texture stitching took 1.031sinecraftFormatting
+[21:59:32] [Client thread/DEBUG] [FML]: Bar Finished: Texture stitching took 0.273sinecraftFormatting
+[21:59:32] [Client thread/INFO] [net.minecraft.client.renderer.texture.TextureMap]: Created: 2048x1024 textures-atlasinecraftFormatting
+[21:59:32] [Client thread/DEBUG] [FML]: Bar Finished: Texture creation took 0.292sinecraftFormatting
+[21:59:32] [Client thread/DEBUG] [FML]: Bar Finished: Texture mipmap and upload took 0.058sinecraftFormatting
+[21:59:33] [Client thread/DEBUG] [FML]: Bar Finished: ModelLoader: baking took 1.657sinecraftFormatting
+[21:59:34] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - ModelManager took 9.817sinecraftFormatting
+[21:59:34] [Client thread/DEBUG] [FML]: Bar Step: Rendering Setup - Loading Model Manager took 9.839sinecraftFormatting
+[21:59:34] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - RenderItem took 0.008sinecraftFormatting
+[21:59:34] [Client thread/DEBUG] [FML]: Bar Step: Rendering Setup - Loading Item Renderer took 0.160sinecraftFormatting
+[21:59:34] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - EntityRenderer took 0.000sinecraftFormatting
+[21:59:34] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - BlockRendererDispatcher took 0.000sinecraftFormatting
+[21:59:34] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - RenderGlobal took 0.000sinecraftFormatting
+[21:59:34] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - SearchTreeManager took 0.239sinecraftFormatting
+[21:59:34] [Client thread/DEBUG] [FML]: Bar Step: Rendering Setup - Loading Entity Renderer took 0.720sinecraftFormatting
+[21:59:34] [Client thread/DEBUG] [FML]: Bar Finished: Rendering Setup took 10.722sinecraftFormatting
+[21:59:35] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `slime`, expected `tconstruct`. This could be a intended override, but in most cases indicates a broken mod.inecraftFormatting
+[21:59:35] [Client thread/INFO] [FML]: Applying holder lookupsinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Unable to lookup quark:color_slime for public static net.minecraft.block.Block slimeknights.tconstruct.plugin.quark.QuarkPlugin.colorSlime. This means the object wasn't registered. It's likely just mod options.inecraftFormatting
+[21:59:35] [Client thread/INFO] [FML]: Holder lookups appliedinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLInitializationEvent to mod minecraftinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLInitializationEvent to mod minecraftinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: Initialization - Minecraft took 0.001sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLInitializationEvent to mod mcpinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLInitializationEvent to mod mcpinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: Initialization - Minecraft Coder Pack took 0.001sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLInitializationEvent to mod FMLinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLInitializationEvent to mod FMLinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: Initialization - Forge Mod Loader took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLInitializationEvent to mod forgeinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLInitializationEvent to mod forgeinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: Initialization - Minecraft Forge took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLInitializationEvent to mod mantleinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLInitializationEvent to mod mantleinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: Initialization - Mantle took 0.001sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLInitializationEvent to mod tconstructinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLInitializationEvent to mod tconstructinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: Initialization - Tinkers' Antique took 0.137sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLInitializationEvent to mod exportticinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLInitializationEvent to mod exportticinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: Initialization - Tinkers Material Exporter took 0.001sinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Finished: Initialization took 0.140sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Attempting to deliver 0 IMC messages to mod minecraftinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event IMCEvent to mod minecraftinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event IMCEvent to mod minecraftinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: InterModComms$IMC - Minecraft took 0.002sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Attempting to deliver 0 IMC messages to mod mcpinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event IMCEvent to mod mcpinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event IMCEvent to mod mcpinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: InterModComms$IMC - Minecraft Coder Pack took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Attempting to deliver 0 IMC messages to mod FMLinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event IMCEvent to mod FMLinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event IMCEvent to mod FMLinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: InterModComms$IMC - Forge Mod Loader took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Attempting to deliver 0 IMC messages to mod forgeinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event IMCEvent to mod forgeinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event IMCEvent to mod forgeinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: InterModComms$IMC - Minecraft Forge took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Attempting to deliver 0 IMC messages to mod mantleinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event IMCEvent to mod mantleinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event IMCEvent to mod mantleinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: InterModComms$IMC - Mantle took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Attempting to deliver 0 IMC messages to mod tconstructinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event IMCEvent to mod tconstructinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event IMCEvent to mod tconstructinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: InterModComms$IMC - Tinkers' Antique took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Attempting to deliver 0 IMC messages to mod exportticinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event IMCEvent to mod exportticinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event IMCEvent to mod exportticinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: InterModComms$IMC - Tinkers Material Exporter took 0.000sinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Finished: InterModComms$IMC took 0.004sinecraftFormatting
+[21:59:35] [Client thread/INFO] [FML]: Injecting itemstacksinecraftFormatting
+[21:59:35] [Client thread/INFO] [FML]: Itemstack injection completeinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLPostInitializationEvent to mod minecraftinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLPostInitializationEvent to mod minecraftinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: PostInitialization - Minecraft took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLPostInitializationEvent to mod mcpinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLPostInitializationEvent to mod mcpinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: PostInitialization - Minecraft Coder Pack took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLPostInitializationEvent to mod FMLinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLPostInitializationEvent to mod FMLinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: PostInitialization - Forge Mod Loader took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLPostInitializationEvent to mod forgeinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLPostInitializationEvent to mod forgeinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: PostInitialization - Minecraft Forge took 0.011sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLPostInitializationEvent to mod mantleinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - BookLoader took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLPostInitializationEvent to mod mantleinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: PostInitialization - Mantle took 0.009sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLPostInitializationEvent to mod tconstructinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - MaterialRenderInfoLoader took 0.018sinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - CustomTextureCreator took 0.000sinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - CustomFontRenderer took 0.002sinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - RenderEvents took 0.000sinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntitySkeletoninecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:skeleton into minecraft:skull with metadata 0 (quantity <=1, subtypes: true)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityIronGoleminecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:villager_golem into minecraft:pumpkin with metadata 0 (quantity <=1, subtypes: false)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityCreeperinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:creeper into minecraft:skull with metadata 4 (quantity <=1, subtypes: true)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityPlayerMPinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:player into minecraft:skull with metadata 3 (quantity <=1, subtypes: false)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityWitherSkeletoninecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:wither_skeleton into minecraft:skull with metadata 1 (quantity <=1, subtypes: true)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityDragoninecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:ender_dragon into minecraft:skull with metadata 5 (quantity <=1, subtypes: true)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityStrayinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:stray into minecraft:skull with metadata 0 (quantity <=1, subtypes: true)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntitySnowmaninecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:snowman into minecraft:pumpkin with metadata 0 (quantity <=1, subtypes: false)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityHuskinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityZombieVillagerinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityZombieinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered head drop for EntityPigZombieinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerModifiers]: Registered mob head drop for minecraft:zombie into minecraft:skull with metadata 2 (quantity <=1, subtypes: true)inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityBlaze into 20 mB of ÁÒÑæÑªinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityEvoker into 6 mB of ÈÛÈÚÂÌ±¦Ê¯inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityElderGuardian into 50 mB of ÈÛÈÚ½¹ºÚÊ¯Í·inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityGuardian into 50 mB of ÈÛÈÚ½¹ºÚÊ¯Í·inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityIllusionIllager into 6 mB of ÈÛÈÚÂÌ±¦Ê¯inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntitySkeleton into 20 mB of ÒºÌ¬¸ÆÖÊinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntitySkeletonHorse into 20 mB of ÒºÌ¬¸ÆÖÊinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntitySilverfish into 25 mB of ÈÛÈÚ½¹ºÚÊ¯Í·inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntitySlime into 25 mB of ÒºÌ¬ÂÌÉ«Ê·À³Ä·inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntitySnowman into 100 mB of Ë®inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntitySpider into 20 mB of ¶¾ÒºinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityCaveSpider into 20 mB of ¶¾ÒºinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityStray into 20 mB of ÒºÌ¬¸ÆÖÊinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityVillager into 6 mB of ÈÛÈÚÂÌ±¦Ê¯inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityIronGolem into 18 mB of ÈÛÈÚÌúinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityVindicator into 6 mB of ÈÛÈÚÂÌ±¦Ê¯inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityWitherSkeleton into 20 mB of ÒºÌ¬¸ÆÖÊinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityPigZombie into 10 mB of ÈÛÈÚ½ðinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityBlueSlime into 25 mB of ÒºÌ¬À¶É«Ê·À³Ä·inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-API]: Registered entity melting for EntityPurpleSlime into 25 mB of ÒºÌ¬×ÏÉ«Ê·À³Ä·inecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerSmeltery]: Started adding oredict melting recipesinecraftFormatting
+[21:59:35] [Client thread/INFO] [tconstruct-TinkerSmeltery]: Loaded cached oredict melting recipes in 0.0269996 secondsinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLPostInitializationEvent to mod tconstructinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: PostInitialization - Tinkers' Antique took 0.287sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLPostInitializationEvent to mod exportticinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLPostInitializationEvent to mod exportticinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: PostInitialization - Tinkers Material Exporter took 0.001sinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Finished: PostInitialization took 0.309sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLLoadCompleteEvent to mod minecraftinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLLoadCompleteEvent to mod minecraftinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: LoadComplete - Minecraft took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLLoadCompleteEvent to mod mcpinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLLoadCompleteEvent to mod mcpinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: LoadComplete - Minecraft Coder Pack took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLLoadCompleteEvent to mod FMLinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLLoadCompleteEvent to mod FMLinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: LoadComplete - Forge Mod Loader took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLLoadCompleteEvent to mod forgeinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Forge RecipeSorter Baking:inecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]:   16: RecipeEntry("Before", UNKNOWN, )inecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]:   15: RecipeEntry("minecraft:shaped", SHAPED, net.minecraft.item.crafting.ShapedRecipes) Before: minecraft:shapelessinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]:   14: RecipeEntry("forge:shapedore", SHAPED, net.minecraftforge.oredict.ShapedOreRecipe) Before: minecraft:shapeless After: minecraft:shapedinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]:   13: RecipeEntry("minecraft:mapextending", SHAPED, net.minecraft.item.crafting.RecipesMapExtending) Before: minecraft:shapeless After: minecraft:shapedinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]:   12: RecipeEntry("minecraft:shapeless", SHAPELESS, net.minecraft.item.crafting.ShapelessRecipes) After: minecraft:shapedinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]:   11: RecipeEntry("minecraft:repair", SHAPELESS, net.minecraft.item.crafting.RecipeRepairItem) After: minecraft:shapelessinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]:   10: RecipeEntry("minecraft:shield_deco", SHAPELESS, net.minecraft.item.crafting.ShieldRecipes$Decoration) After: minecraft:shapelessinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]:   9: RecipeEntry("minecraft:armordyes", SHAPELESS, net.minecraft.item.crafting.RecipesArmorDyes) After: minecraft:shapelessinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]:   8: RecipeEntry("minecraft:fireworks", SHAPELESS, net.minecraft.item.crafting.RecipeFireworks) After: minecraft:shapelessinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]:   7: RecipeEntry("minecraft:pattern_dupe", SHAPELESS, net.minecraft.item.crafting.RecipesBanners$RecipeDuplicatePattern) After: minecraft:shapelessinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]:   6: RecipeEntry("minecraft:tippedarrow", SHAPELESS, net.minecraft.item.crafting.RecipeTippedArrow) After: minecraft:shapelessinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]:   5: RecipeEntry("minecraft:mapcloning", SHAPELESS, net.minecraft.item.crafting.RecipesMapCloning) After: minecraft:shapelessinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]:   4: RecipeEntry("forge:shapelessore", SHAPELESS, net.minecraftforge.oredict.ShapelessOreRecipe) After: minecraft:shapelessinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]:   3: RecipeEntry("minecraft:pattern_add", SHAPELESS, net.minecraft.item.crafting.RecipesBanners$RecipeAddPattern) After: minecraft:shapelessinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]:   2: RecipeEntry("minecraft:bookcloning", SHAPELESS, net.minecraft.item.crafting.RecipeBookCloning) After: minecraft:shapelessinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]:   1: RecipeEntry("After", UNKNOWN, )inecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Sorting recipesinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLLoadCompleteEvent to mod forgeinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: LoadComplete - Minecraft Forge took 0.014sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLLoadCompleteEvent to mod mantleinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLLoadCompleteEvent to mod mantleinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: LoadComplete - Mantle took 0.001sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLLoadCompleteEvent to mod tconstructinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLLoadCompleteEvent to mod tconstructinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: LoadComplete - Tinkers' Antique took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLLoadCompleteEvent to mod exportticinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLLoadCompleteEvent to mod exportticinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: LoadComplete - Tinkers Material Exporter took 0.000sinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Finished: LoadComplete took 0.016sinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Freezing registriesinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLModIdMappingEvent to mod minecraftinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLModIdMappingEvent to mod minecraftinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: ModIdMapping - Minecraft took 0.001sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLModIdMappingEvent to mod mcpinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLModIdMappingEvent to mod mcpinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: ModIdMapping - Minecraft Coder Pack took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLModIdMappingEvent to mod FMLinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sent event FMLModIdMappingEvent to mod FMLinecraftFormatting
+[21:59:35] [Client thread/DEBUG] [FML]: Bar Step: ModIdMapping - Forge Mod Loader took 0.000sinecraftFormatting
+[21:59:35] [Client thread/TRACE] [FML]: Sending event FMLModIdMappingEvent to mod forgeinecraftFormatting
+[21:59:36] [Client thread/TRACE] [FML]: Sent event FMLModIdMappingEvent to mod forgeinecraftFormatting
+[21:59:36] [Client thread/DEBUG] [FML]: Bar Step: ModIdMapping - Minecraft Forge took 0.719sinecraftFormatting
+[21:59:36] [Client thread/TRACE] [FML]: Sending event FMLModIdMappingEvent to mod mantleinecraftFormatting
+[21:59:36] [Client thread/TRACE] [FML]: Sent event FMLModIdMappingEvent to mod mantleinecraftFormatting
+[21:59:36] [Client thread/DEBUG] [FML]: Bar Step: ModIdMapping - Mantle took 0.000sinecraftFormatting
+[21:59:36] [Client thread/TRACE] [FML]: Sending event FMLModIdMappingEvent to mod tconstructinecraftFormatting
+[21:59:36] [Client thread/TRACE] [FML]: Sent event FMLModIdMappingEvent to mod tconstructinecraftFormatting
+[21:59:36] [Client thread/DEBUG] [FML]: Bar Step: ModIdMapping - Tinkers' Antique took 0.000sinecraftFormatting
+[21:59:36] [Client thread/TRACE] [FML]: Sending event FMLModIdMappingEvent to mod exportticinecraftFormatting
+[21:59:36] [Client thread/TRACE] [FML]: Sent event FMLModIdMappingEvent to mod exportticinecraftFormatting
+[21:59:36] [Client thread/DEBUG] [FML]: Bar Step: ModIdMapping - Tinkers Material Exporter took 0.000sinecraftFormatting
+[21:59:36] [Client thread/DEBUG] [FML]: Bar Finished: ModIdMapping took 0.721sinecraftFormatting
+[21:59:36] [Client thread/DEBUG] [FML]: All registries frozeninecraftFormatting
+[21:59:36] [Client thread/INFO] [FML]: Forge Mod Loader has successfully loaded 7 modsinecraftFormatting
+[21:59:36] [Client thread/WARN] [net.minecraft.client.settings.GameSettings]: Skipping bad option: lastServer:inecraftFormatting
+[21:59:36] [Client thread/DEBUG] [FML]: Bar Finished: Loading took 23.452sinecraftFormatting
+[21:59:36] [Client thread/INFO] [com.mojang.text2speech.NarratorWindows]: Narrator library for x64 successfully loadedinecraftFormatting
+[21:59:36] [Client thread/DEBUG] [FML]: Bar Finished: Loading Resource - CloudRenderer took 0.006sinecraftFormatting
+[21:59:37] [Realms Notification Availability checker #1/INFO] [com.mojang.realmsclient.client.RealmsClient]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: FMLinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] parts=29 materials=45inecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.tools.common.item.SharpeningKit@4bbb4b4 stack=tconstruct:sharpening_kit usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.Shard@515a3e3a stack=tconstruct:shard usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@50abbf54 stack=tconstruct:tool_rod usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@4503f47b stack=tconstruct:pick_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@1f78d2a7 stack=tconstruct:binding usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@45a8b90f stack=tconstruct:shovel_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@44baf189 stack=tconstruct:axe_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@5ac906d1 stack=tconstruct:kama_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@15b59258 stack=tconstruct:tough_tool_rod usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@54c252a4 stack=tconstruct:hammer_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@2e002852 stack=tconstruct:large_plate usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@26502b81 stack=tconstruct:excavator_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@6b787bd5 stack=tconstruct:tough_binding usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@1dfdf3be stack=tconstruct:broad_axe_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@237cd4e5 stack=tconstruct:scythe_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@47077c56 stack=tconstruct:sword_blade usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@662438f1 stack=tconstruct:wide_guard usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@5f3a413f stack=tconstruct:hand_guard usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@60e4d95 stack=tconstruct:cross_guard usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@65edf55c stack=tconstruct:pan_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@4246c643 stack=tconstruct:sign_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@4767d578 stack=tconstruct:large_sword_blade usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@641af961 stack=tconstruct:bow_limb usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@108c6292 stack=tconstruct:bow_string usable=falseinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@75f929a0 stack=tconstruct:arrow_shaft usable=falseinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@3fe19a69 stack=tconstruct:arrow_head usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@461b078f stack=tconstruct:fletching usable=falseinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.tools.ranged.item.BoltCore@6f18329 stack=tconstruct:bolt_core usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][debug] part slimeknights.tconstruct.library.tools.ToolPart@69a47ed3 stack=tconstruct:knife_blade usable=trueinecraftFormatting
+[21:59:39] [Client thread/INFO] [exporttic]: [exporttic][autotest] materials=40 textures=40 traits=67 trait_textures=30inecraftFormatting
+[21:59:39] [Client thread/INFO] [net.minecraft.client.Minecraft]: Stopping!inecraftFormatting
+[21:59:39] [Client thread/INFO] [net.minecraft.client.audio.SoundManager]: SoundSystem shutting down...inecraftFormatting
+[21:59:40] [Client thread/WARN] [net.minecraft.client.audio.SoundManager]: Author: Paul Lamb, www.paulscode.cominecraftFormatting

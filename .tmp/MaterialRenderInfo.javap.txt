@@ -1,0 +1,9 @@
+Compiled from "MaterialRenderInfo.java"
+public interface slimeknights.tconstruct.library.client.MaterialRenderInfo {
+  public abstract net.minecraft.client.renderer.texture.TextureAtlasSprite getTexture(net.minecraft.util.ResourceLocation, java.lang.String);
+  public abstract boolean isStitched();
+  public abstract boolean useVertexColoring();
+  public abstract int getVertexColor();
+  public abstract java.lang.String getTextureSuffix();
+  public abstract slimeknights.tconstruct.library.client.MaterialRenderInfo setTextureSuffix(java.lang.String);
+}

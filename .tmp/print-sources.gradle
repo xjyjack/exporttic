@@ -1,0 +1,7 @@
+allprojects {
+    afterEvaluate { p ->
+        if (p.plugins.hasPlugin('java')) {
+            println "SOURCE_DIRS=" + p.sourceSets.main.java.srcDirs.collect { it.absolutePath }.join(';')
+        }
+    }
+}
