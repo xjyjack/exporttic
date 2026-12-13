@@ -8,7 +8,7 @@ How to use:
 
 /exporttictrait
 
-3.Put all the documents in .minecraft/dumps into /空白手册.html
+3.Put all the documents in .minecraft/dumps into Blank Manual.html/空白手册.html
 
 License: MIT (see LICENSE)
 
